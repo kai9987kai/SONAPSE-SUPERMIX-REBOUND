@@ -1,0 +1,109 @@
+/* The cycle lab supplies the shared replay, table and contrast styles. */
+body{--bg:#f1f4f3;--fg:#102e3c;--line:#cbd8d7;--primary:#006c61}
+header{border-bottom:3px solid var(--mint)}
+.hed{letter-spacing:.02em}
+.intro{margin-block:16px 9px}
+.toolbar{margin:10px 0 12px}
+.workspace{grid-template-columns:minmax(0,2fr) minmax(365px,1fr)}
+.board{border-top:3px solid var(--theme)}
+.board svg{max-height:clamp(295px,40vh,397px);background:#eef3f4}
+aside{padding:17px 19px 15px;gap:9px}
+#progress,#memoryHead,#items{display:flex;justify-content:space-between;align-items:center}
+#items{gap:8px;padding-left:3px}
+#items i{display:block;width:12px;height:12px;transform:rotate(45deg);background:#162a38;border:1.5px solid #71909f;border-radius:2px}
+#items i.collected{background:#62ebd6;border-color:#b6ffee}
+#items i:nth-child(5){margin-left:4px}
+#phase{font-size:13px;color:var(--mint);font-weight:650}
+#memoryHead{margin-top:4px;font-size:12px;letter-spacing:.02em;color:#c0d8de}
+#memoryHead span:last-child{width:23%;text-align:center}
+#observations{gap:6px}
+#observations .tile{min-width:0;line-height:1.1}
+.tile strong{font-size:15px}
+.tile.match{border:2px solid #ffc080;background:#443b30;padding-block:5px}
+.tile.current{border:2px solid var(--mint);padding-block:5px}
+.tile:hover:not(.current,.empty){background:#245873;border-color:white}
+.tile.empty{border-style:dashed;color:#a3b8c4;display:grid;place-items:center;min-height:97px}
+#decision{padding-block:7px}
+#explanation{font-size:13px;line-height:1.4;min-height:3.7em}
+#obslegend{gap:6px 12px;font-size:11px}
+#pickupPins{position:absolute;inset:0 7px;pointer-events:none}
+#pickupPins i{position:absolute;top:-1px;width:6px;height:6px;border-radius:50%;background:#819b9e;transform:translateX(-50%)}
+#pickupPins i.fourth{background:#007363;width:8px;height:8px;top:-3px}
+#fourth{margin-left:auto}
+#turn{margin:0}
+.controls{gap:5px}.controls button,.controls select{padding:6px 9px;font-size:13px}
+#pairs p+p{margin-top:6px}
+#notice{line-height:1.4}
+#eventRows{max-height:440px}
+#eventGroup{background:var(--card);color:var(--fg);margin-left:6px;font-size:14px;min-width:0;width:98px;border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:36px}
+@media(max-width:760px){#eventGroup{margin-left:0;width:100%}}
+#effects{margin:18px 0 24px}
+#effects h3{font-size:18px}
+#effects p{font-size:13px;margin:4px 0 10px}
+#forest{display:grid;gap:0}
+.effect{display:grid;grid-template-columns:220px minmax(90px,1fr) 110px 210px;align-items:center;gap:10px;border-bottom:1px solid #dfebeb;font-size:14px;min-height:37px}
+.effect small{color:var(--muted);font-family:var(--mono);white-space:nowrap}
+.effect strong,.effect .range{text-align:right;font-variant-numeric:tabular-nums}
+.effect .range{color:var(--muted);font-size:13px}
+.axis{display:block;position:relative;min-height:36px;background:linear-gradient(90deg,#fbf3ee 0 50%,#edf8f6 50% 100%)}
+.axis:after{content:"";height:100%;width:1px;left:50%;position:absolute;background:#708995}
+.axis i,.axis b{display:block;position:absolute;z-index:1;top:50%;background:var(--fg)}
+.axis i{height:2px;transform:translateY(-50%)}
+.axis b{background:var(--primary);box-shadow:0 0 0 1.5px #fff;transform:translate(-50%,-50%);border-radius:100%;width:10px;height:10px}
+@media(max-width:850px){
+  .effect{grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;padding:8px 0}
+  .axis{grid-row:2;grid-column:1/3;min-height:22px}
+  .effect .range{grid-column:1/3;grid-row:3;text-align:left}
+}
+@media(max-width:1120px){#fourth{margin-left:0}}
+@media(max-width:1050px){
+  .workspace{grid-template-columns:1fr}
+  .board svg{max-height:350px}
+  aside{grid-template-columns:1fr 1fr;align-items:center;gap:8px 22px}
+  #readout{grid-row:4/8;grid-column:2}
+  #explanation{grid-row:2/4;grid-column:2;margin:0}
+  #decision{grid-row:1;grid-column:2}
+}
+@media(max-width:760px){
+  aside{display:flex;align-items:stretch}
+  .board svg{max-height:none}
+  #fourth{margin:0}
+  #decision{order:0}
+  .controls{gap:5px}
+  .controls button,.controls select{padding:6px 8px}
+  .boardhead h3{font-size:14px}
+  .choose{gap:6px}
+  .tile strong{font-size:14px}
+}
+/* On a narrow display each table row keeps the decision or outcome in view. */
+@media(max-width:980px){
+  :is(#eventRows,#gates,#resultsTable) table{display:block;min-width:0}
+  :is(#eventRows,#gates,#resultsTable) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  :is(#eventRows,#gates,#resultsTable) tbody{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,286px),1fr))}
+  :is(#eventRows,#gates,#resultsTable) tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;align-items:start;gap:7px 10px;border:1px solid var(--line);border-radius:10px;padding:11px}
+  :is(#eventRows,#gates,#resultsTable) td{border:0;text-align:left;white-space:normal;padding:0;overflow-wrap:anywhere;font-size:14px;line-height:1.25}
+  :is(#eventRows,#gates,#resultsTable) td:first-child{font-weight:700}
+  #eventRows td:nth-child(9),#gates td:nth-child(6),#resultsTable td:nth-child(3){
+    grid-area:1/2;text-align:right;font-weight:700
+  }
+  :is(#eventRows,#gates,#resultsTable) td:before{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-bottom:1px}
+  #resultsTable td:nth-child(2):before{content:"Wins"}
+  #resultsTable td:nth-child(4):before{content:"Paid turns"}
+  #resultsTable td:nth-child(5):before{content:"Lost vs own base"}
+  #resultsTable td:nth-child(6):before{content:"Mean moves"}
+  #gates td:nth-child(2):before{content:"Difference"}
+  #gates td:nth-child(3):before{content:"Adjusted lower"}
+  #gates td:nth-child(4):before{content:"Minimum gain"}
+  #gates td:nth-child(5):before{content:"Lower must exceed"}
+  #eventRows td:nth-child(2):before{content:"Panel"}
+  #eventRows td:nth-child(3):before{content:"Condition"}
+  #eventRows td:nth-child(4):before{content:"Controller"}
+  #eventRows td:nth-child(5):before{content:"Move"}
+  #eventRows td:nth-child(6):before{content:"Proposal"}
+  #eventRows td:nth-child(7):before{content:"Turn"}
+  #eventRows td:nth-child(8){grid-column:1/-1}
+  #eventRows td:nth-child(8):before{content:"Location";display:inline;margin-right:.5em}
+  #eventRows tr{content-visibility:auto;contain-intrinsic-size:auto 196px}
+  #gates table{max-height:480px;overflow:auto}
+}
+@media(max-width:360px){aside{padding:13px 12px}.tile strong{font-size:12px}.boardhead h3{font-size:12px}}

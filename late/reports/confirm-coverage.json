@@ -1,0 +1,133 @@
+{
+  "panel": "confirm",
+  "parents": {
+    "C": {
+      "feasible": {
+        "changed": 1001,
+        "four": 1078,
+        "free": 1040,
+        "hidden": 1040,
+        "junction": 1001,
+        "next": 1078,
+        "retained": 594,
+        "seen": 801,
+        "tried": 27
+      },
+      "fewer_than_four": 851,
+      "missions": 8192,
+      "reached": {
+        "changed": {
+          "expired_timeout": 320,
+          "viable_timeout": 1037,
+          "won": 3589
+        },
+        "four": {
+          "expired_timeout": 446,
+          "viable_timeout": 1078,
+          "won": 5817
+        },
+        "free": {
+          "expired_timeout": 386,
+          "viable_timeout": 1040,
+          "won": 5641
+        },
+        "hidden": {
+          "expired_timeout": 361,
+          "viable_timeout": 1040,
+          "won": 4016
+        },
+        "junction": {
+          "expired_timeout": 320,
+          "viable_timeout": 1037,
+          "won": 3589
+        },
+        "next": {
+          "expired_timeout": 404,
+          "viable_timeout": 1078,
+          "won": 5817
+        },
+        "retained": {
+          "expired_timeout": 181,
+          "viable_timeout": 833,
+          "won": 1563
+        },
+        "seen": {
+          "expired_timeout": 234,
+          "viable_timeout": 1009,
+          "won": 1870
+        },
+        "tried": {
+          "expired_timeout": 7,
+          "viable_timeout": 46,
+          "won": 50
+        }
+      }
+    },
+    "M": {
+      "feasible": {
+        "changed": 998,
+        "four": 1087,
+        "free": 1034,
+        "hidden": 1034,
+        "junction": 998,
+        "next": 1087,
+        "retained": 595,
+        "seen": 795,
+        "tried": 26
+      },
+      "fewer_than_four": 853,
+      "missions": 8192,
+      "reached": {
+        "changed": {
+          "expired_timeout": 320,
+          "viable_timeout": 1031,
+          "won": 3561
+        },
+        "four": {
+          "expired_timeout": 449,
+          "viable_timeout": 1087,
+          "won": 5803
+        },
+        "free": {
+          "expired_timeout": 383,
+          "viable_timeout": 1034,
+          "won": 5604
+        },
+        "hidden": {
+          "expired_timeout": 359,
+          "viable_timeout": 1034,
+          "won": 3986
+        },
+        "junction": {
+          "expired_timeout": 320,
+          "viable_timeout": 1031,
+          "won": 3561
+        },
+        "next": {
+          "expired_timeout": 407,
+          "viable_timeout": 1087,
+          "won": 5803
+        },
+        "retained": {
+          "expired_timeout": 183,
+          "viable_timeout": 833,
+          "won": 1546
+        },
+        "seen": {
+          "expired_timeout": 236,
+          "viable_timeout": 1005,
+          "won": 1854
+        },
+        "tried": {
+          "expired_timeout": 5,
+          "viable_timeout": 49,
+          "won": 51
+        }
+      }
+    }
+  },
+  "primary_only": true,
+  "registered": false,
+  "rule": "full-return",
+  "seal": "d875a75dba58d7b8b60b7a671d0538b85a98fe7de80f526f5bb1d613631df15d"
+}

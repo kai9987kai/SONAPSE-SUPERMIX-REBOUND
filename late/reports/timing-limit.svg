@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="446" viewBox="0 0 960 446" role="img" aria-labelledby="title description">
+<title id="title">One search turn after four pickups</title>
+<desc id="description">Confirmation had 4 rescues, 2 lost wins and at most 7 extra wins with hindsight. Internal repeat had 13 rescues, 4 lost wins and at most 14 extra wins with hindsight.</desc>
+<rect width="960" height="446" rx="18" fill="#f5f8f8"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="30" y="40" fill="#102e40" font-size="26" font-weight="700" text-anchor="start">One search turn after four pickups</text>
+<text x="30" y="68" fill="#465e6c" font-size="16" font-weight="400" text-anchor="start">Extra wins over the earlier rules · 8,192 paired structured missions per panel</text>
+<text x="270.0" y="103" fill="#465e6c" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="803.5" y="103" fill="#102e40" font-size="14" font-weight="700" text-anchor="middle">82 needed</text>
+<rect x="20" y="112" width="920" height="122" rx="11" fill="white"/>
+<text x="36" y="139" fill="#102e40" font-size="18" font-weight="700" text-anchor="start">Confirmation</text>
+<text x="248" y="139" fill="#465e6c" font-size="15" font-weight="400" text-anchor="start">103 late turns   ·   53 earlier failures   ·   4 rescued   ·   2 wins lost</text>
+<path d="M270.0 152L270.0 220" stroke="#94a8ae" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M803.5 152L803.5 220" stroke="#94a8ae" stroke-width="1.5" stroke-linecap="round"/>
+<text x="36" y="174" fill="#465e6c" font-size="16" font-weight="600" text-anchor="start">Observed net</text>
+<path d="M244 168L836 168" stroke="#dce7e7" stroke-width="2" stroke-linecap="round"/>
+<path d="M270.0 168L283.0 168" stroke="#00766a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="283.0" cy="168" r="6" fill="#00766a"/>
+<text x="909" y="174" fill="#00766a" font-size="18" font-weight="700" text-anchor="end">+2</text>
+<text x="36" y="209" fill="#465e6c" font-size="16" font-weight="600" text-anchor="start">Best with hindsight</text>
+<path d="M244 203L836 203" stroke="#dce7e7" stroke-width="2" stroke-linecap="round"/>
+<path d="M270.0 203L315.6 203" stroke="#9c5700" stroke-width="7" stroke-linecap="round"/>
+<circle cx="315.6" cy="203" r="6" fill="#9c5700"/>
+<text x="909" y="209" fill="#9c5700" font-size="18" font-weight="700" text-anchor="end">+7</text>
+<rect x="20" y="242" width="920" height="122" rx="11" fill="white"/>
+<text x="36" y="269" fill="#102e40" font-size="18" font-weight="700" text-anchor="start">Internal repeat</text>
+<text x="248" y="269" fill="#465e6c" font-size="15" font-weight="400" text-anchor="start">181 late turns   ·   137 earlier failures   ·   13 rescued   ·   4 wins lost</text>
+<path d="M270.0 282L270.0 350" stroke="#94a8ae" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M803.5 282L803.5 350" stroke="#94a8ae" stroke-width="1.5" stroke-linecap="round"/>
+<text x="36" y="304" fill="#465e6c" font-size="16" font-weight="600" text-anchor="start">Observed net</text>
+<path d="M244 298L836 298" stroke="#dce7e7" stroke-width="2" stroke-linecap="round"/>
+<path d="M270.0 298L328.6 298" stroke="#00766a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="328.6" cy="298" r="6" fill="#00766a"/>
+<text x="909" y="304" fill="#00766a" font-size="18" font-weight="700" text-anchor="end">+9</text>
+<text x="36" y="339" fill="#465e6c" font-size="16" font-weight="600" text-anchor="start">Best with hindsight</text>
+<path d="M244 333L836 333" stroke="#dce7e7" stroke-width="2" stroke-linecap="round"/>
+<path d="M270.0 333L361.1 333" stroke="#9c5700" stroke-width="7" stroke-linecap="round"/>
+<circle cx="361.1" cy="333" r="6" fill="#9c5700"/>
+<text x="909" y="339" fill="#9c5700" font-size="18" font-weight="700" text-anchor="end">+14</text>
+<text x="30" y="400" fill="#465e6c" font-size="16" font-weight="400" text-anchor="start">The hindsight bound lets a reviewer choose any of four commands or defer to the earlier rule.</text>
+<text x="30" y="425" fill="#465e6c" font-size="16" font-weight="400" text-anchor="start">It uses completed outcomes and applies only at the recorded late turns.</text>
+</g></svg>

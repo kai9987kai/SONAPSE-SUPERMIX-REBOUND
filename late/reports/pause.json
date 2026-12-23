@@ -1,0 +1,22 @@
+{
+  "ac_connected": false,
+  "completed": {
+    "confirm": {
+      "count": 313,
+      "evidence": "marker",
+      "prefix_sha256": "0026ac594e4d41b46451ec4506f0fa55855daad6d66675ad31e8881085a92aee"
+    },
+    "development": {
+      "count": 72,
+      "evidence": "stream",
+      "prefix_sha256": "af808fc7013d64449367853f6c2fb1f2baffd3b4e0fc07aa77d846d2499ab4f6"
+    },
+    "repeat": {
+      "count": 323,
+      "evidence": "marker",
+      "prefix_sha256": "493e0fc590a5af1e69b65dea47fbcbcdb8c7788dd43dbb0ad5391a66507e9331"
+    }
+  },
+  "observed_utc": "2026-12-23T10:16:50+00:00",
+  "reason": "mains interruption during original deployment"
+}

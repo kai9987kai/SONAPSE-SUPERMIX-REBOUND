@@ -1,0 +1,459 @@
+{
+  "deployable": false,
+  "distributions": {
+    "C": {
+      "changed_move": {
+        "high": 60,
+        "low": 16,
+        "median": 43
+      },
+      "delay": {
+        "high": 43,
+        "low": 0,
+        "median": 15
+      },
+      "fourth_move": {
+        "high": 50,
+        "low": 7,
+        "median": 24
+      },
+      "gap": {
+        "high": 30,
+        "low": 2,
+        "median": 8
+      },
+      "slack": {
+        "high": 38,
+        "low": -18,
+        "median": 6
+      }
+    },
+    "M": {
+      "changed_move": {
+        "high": 60,
+        "low": 16,
+        "median": 43
+      },
+      "delay": {
+        "high": 43,
+        "low": 0,
+        "median": 15
+      },
+      "fourth_move": {
+        "high": 50,
+        "low": 7,
+        "median": 23
+      },
+      "gap": {
+        "high": 30,
+        "low": 2,
+        "median": 8
+      },
+      "slack": {
+        "high": 38,
+        "low": -18,
+        "median": 6
+      }
+    }
+  },
+  "overlap": {
+    "n": 8192,
+    "only_candidate_losses": 0,
+    "only_candidate_rescues": 0,
+    "only_mapper_losses": 2,
+    "only_mapper_rescues": 0,
+    "same_trace": 6897,
+    "shared_losses": 4,
+    "shared_rescues": 13
+  },
+  "panel": "repeat",
+  "post_score": true,
+  "primary_only": true,
+  "seal": "662fb0233c3ec74a3b6ffe56ae81805123e8df41fc66afc9f1435e12a7295323",
+  "strata": {
+    "C": {
+      "late_alias": {
+        "any_command_wins": 13,
+        "blocked": 32,
+        "closer": 2,
+        "goal_visible_next": 0,
+        "lost": 1,
+        "n": 35,
+        "old_win": 12,
+        "possible_extra": 1,
+        "rescued": 0,
+        "viable": 20,
+        "win": 11
+      },
+      "late_all": {
+        "any_command_wins": 58,
+        "blocked": 58,
+        "closer": 114,
+        "goal_visible_next": 0,
+        "lost": 4,
+        "n": 181,
+        "old_win": 44,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 124,
+        "win": 53
+      },
+      "late_blocked": {
+        "any_command_wins": 15,
+        "blocked": 58,
+        "closer": 0,
+        "goal_visible_next": 0,
+        "lost": 2,
+        "n": 58,
+        "old_win": 15,
+        "possible_extra": 0,
+        "rescued": 0,
+        "viable": 34,
+        "win": 13
+      },
+      "late_closer": {
+        "any_command_wins": 35,
+        "blocked": 0,
+        "closer": 114,
+        "goal_visible_next": 0,
+        "lost": 1,
+        "n": 114,
+        "old_win": 22,
+        "possible_extra": 13,
+        "rescued": 13,
+        "viable": 81,
+        "win": 34
+      },
+      "late_expired": {
+        "any_command_wins": 0,
+        "blocked": 24,
+        "closer": 33,
+        "goal_visible_next": 0,
+        "lost": 0,
+        "n": 57,
+        "old_win": 0,
+        "possible_extra": 0,
+        "rescued": 0,
+        "viable": 0,
+        "win": 0
+      },
+      "late_familiar_full": {
+        "any_command_wins": 58,
+        "blocked": 58,
+        "closer": 114,
+        "goal_visible_next": 0,
+        "lost": 4,
+        "n": 181,
+        "old_win": 44,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 124,
+        "win": 53
+      },
+      "late_farther": {
+        "any_command_wins": 8,
+        "blocked": 0,
+        "closer": 0,
+        "goal_visible_next": 0,
+        "lost": 1,
+        "n": 9,
+        "old_win": 7,
+        "possible_extra": 1,
+        "rescued": 0,
+        "viable": 9,
+        "win": 6
+      },
+      "late_goal_seen_before": {
+        "any_command_wins": 2,
+        "blocked": 4,
+        "closer": 9,
+        "goal_visible_next": 0,
+        "lost": 0,
+        "n": 14,
+        "old_win": 1,
+        "possible_extra": 1,
+        "rescued": 1,
+        "viable": 8,
+        "win": 2
+      },
+      "late_goal_unknown": {
+        "any_command_wins": 56,
+        "blocked": 54,
+        "closer": 105,
+        "goal_visible_next": 0,
+        "lost": 4,
+        "n": 167,
+        "old_win": 43,
+        "possible_extra": 13,
+        "rescued": 12,
+        "viable": 116,
+        "win": 51
+      },
+      "late_proposal_tried": {
+        "any_command_wins": 58,
+        "blocked": 58,
+        "closer": 114,
+        "goal_visible_next": 0,
+        "lost": 4,
+        "n": 181,
+        "old_win": 44,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 124,
+        "win": 53
+      },
+      "late_same_place": {
+        "any_command_wins": 45,
+        "blocked": 26,
+        "closer": 112,
+        "goal_visible_next": 0,
+        "lost": 3,
+        "n": 146,
+        "old_win": 32,
+        "possible_extra": 13,
+        "rescued": 13,
+        "viable": 104,
+        "win": 42
+      },
+      "late_viable": {
+        "any_command_wins": 58,
+        "blocked": 34,
+        "closer": 81,
+        "goal_visible_next": 0,
+        "lost": 4,
+        "n": 124,
+        "old_win": 44,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 124,
+        "win": 53
+      },
+      "miss": {
+        "all": 2323,
+        "fewer_than_four": 630,
+        "reached": 137,
+        "spent": 49,
+        "unreached": 1507
+      },
+      "reached": {
+        "n": 137,
+        "never_in_view_anytime": 120,
+        "no_further_command": 0,
+        "no_further_view": 122,
+        "possible": 130,
+        "possible_but_never_in_view": 116,
+        "seen_in_time": 12
+      },
+      "spent": {
+        "n": 49,
+        "never_in_view_anytime": 38,
+        "no_further_command": 0,
+        "no_further_view": 41,
+        "possible": 42,
+        "possible_but_never_in_view": 35,
+        "seen_in_time": 2
+      },
+      "unreached": {
+        "n": 1507,
+        "never_in_view_anytime": 1159,
+        "no_further_command": 15,
+        "no_further_view": 1267,
+        "possible": 1234,
+        "possible_but_never_in_view": 1041,
+        "seen_in_time": 73
+      }
+    },
+    "M": {
+      "late_alias": {
+        "any_command_wins": 10,
+        "blocked": 29,
+        "closer": 2,
+        "goal_visible_next": 0,
+        "lost": 1,
+        "n": 32,
+        "old_win": 9,
+        "possible_extra": 1,
+        "rescued": 0,
+        "viable": 17,
+        "win": 8
+      },
+      "late_all": {
+        "any_command_wins": 55,
+        "blocked": 54,
+        "closer": 105,
+        "goal_visible_next": 0,
+        "lost": 6,
+        "n": 169,
+        "old_win": 41,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 118,
+        "win": 48
+      },
+      "late_blocked": {
+        "any_command_wins": 11,
+        "blocked": 54,
+        "closer": 0,
+        "goal_visible_next": 0,
+        "lost": 2,
+        "n": 54,
+        "old_win": 11,
+        "possible_extra": 0,
+        "rescued": 0,
+        "viable": 30,
+        "win": 9
+      },
+      "late_closer": {
+        "any_command_wins": 35,
+        "blocked": 0,
+        "closer": 105,
+        "goal_visible_next": 0,
+        "lost": 2,
+        "n": 105,
+        "old_win": 22,
+        "possible_extra": 13,
+        "rescued": 13,
+        "viable": 78,
+        "win": 33
+      },
+      "late_expired": {
+        "any_command_wins": 0,
+        "blocked": 24,
+        "closer": 27,
+        "goal_visible_next": 0,
+        "lost": 0,
+        "n": 51,
+        "old_win": 0,
+        "possible_extra": 0,
+        "rescued": 0,
+        "viable": 0,
+        "win": 0
+      },
+      "late_familiar_full": {
+        "any_command_wins": 55,
+        "blocked": 54,
+        "closer": 105,
+        "goal_visible_next": 0,
+        "lost": 6,
+        "n": 169,
+        "old_win": 41,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 118,
+        "win": 48
+      },
+      "late_farther": {
+        "any_command_wins": 9,
+        "blocked": 0,
+        "closer": 0,
+        "goal_visible_next": 0,
+        "lost": 2,
+        "n": 10,
+        "old_win": 8,
+        "possible_extra": 1,
+        "rescued": 0,
+        "viable": 10,
+        "win": 6
+      },
+      "late_goal_seen_before": {
+        "any_command_wins": 3,
+        "blocked": 4,
+        "closer": 7,
+        "goal_visible_next": 0,
+        "lost": 1,
+        "n": 12,
+        "old_win": 2,
+        "possible_extra": 1,
+        "rescued": 1,
+        "viable": 8,
+        "win": 2
+      },
+      "late_goal_unknown": {
+        "any_command_wins": 52,
+        "blocked": 50,
+        "closer": 98,
+        "goal_visible_next": 0,
+        "lost": 5,
+        "n": 157,
+        "old_win": 39,
+        "possible_extra": 13,
+        "rescued": 12,
+        "viable": 110,
+        "win": 46
+      },
+      "late_proposal_tried": {
+        "any_command_wins": 55,
+        "blocked": 54,
+        "closer": 105,
+        "goal_visible_next": 0,
+        "lost": 6,
+        "n": 169,
+        "old_win": 41,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 118,
+        "win": 48
+      },
+      "late_same_place": {
+        "any_command_wins": 45,
+        "blocked": 25,
+        "closer": 103,
+        "goal_visible_next": 0,
+        "lost": 5,
+        "n": 137,
+        "old_win": 32,
+        "possible_extra": 13,
+        "rescued": 13,
+        "viable": 101,
+        "win": 40
+      },
+      "late_viable": {
+        "any_command_wins": 55,
+        "blocked": 30,
+        "closer": 78,
+        "goal_visible_next": 0,
+        "lost": 6,
+        "n": 118,
+        "old_win": 41,
+        "possible_extra": 14,
+        "rescued": 13,
+        "viable": 118,
+        "win": 48
+      },
+      "miss": {
+        "all": 2332,
+        "fewer_than_four": 626,
+        "reached": 128,
+        "spent": 53,
+        "unreached": 1525
+      },
+      "reached": {
+        "n": 128,
+        "never_in_view_anytime": 113,
+        "no_further_command": 0,
+        "no_further_view": 114,
+        "possible": 121,
+        "possible_but_never_in_view": 108,
+        "seen_in_time": 10
+      },
+      "spent": {
+        "n": 53,
+        "never_in_view_anytime": 35,
+        "no_further_command": 2,
+        "no_further_view": 42,
+        "possible": 42,
+        "possible_but_never_in_view": 32,
+        "seen_in_time": 3
+      },
+      "unreached": {
+        "n": 1525,
+        "never_in_view_anytime": 1174,
+        "no_further_command": 17,
+        "no_further_view": 1282,
+        "possible": 1244,
+        "possible_but_never_in_view": 1044,
+        "seen_in_time": 77
+      }
+    }
+  }
+}

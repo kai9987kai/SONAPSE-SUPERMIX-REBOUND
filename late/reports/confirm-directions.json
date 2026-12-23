@@ -1,0 +1,192 @@
+{
+  "continuations": 2736,
+  "counts": {
+    "healthy": {
+      "CL": {
+        "actual": 32,
+        "additional_over_prior": 2,
+        "all_fail": 16,
+        "best": 37,
+        "best_forced_net": 2,
+        "first": 53,
+        "max_gain_with_deferral_pp": 0.048828125,
+        "n": 4096,
+        "net_fixed": -3,
+        "prior": 35
+      },
+      "ML": {
+        "actual": 35,
+        "additional_over_prior": 2,
+        "all_fail": 19,
+        "best": 40,
+        "best_forced_net": 2,
+        "first": 59,
+        "max_gain_with_deferral_pp": 0.048828125,
+        "n": 4096,
+        "net_fixed": -3,
+        "prior": 38
+      }
+    },
+    "missing": {
+      "CL": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 192,
+        "net_fixed": 0,
+        "prior": 0
+      },
+      "ML": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 192,
+        "net_fixed": 0,
+        "prior": 0
+      }
+    },
+    "persistent": {
+      "CL": {
+        "actual": 13,
+        "additional_over_prior": 0,
+        "all_fail": 8,
+        "best": 13,
+        "best_forced_net": 0,
+        "first": 21,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 13
+      },
+      "ML": {
+        "actual": 12,
+        "additional_over_prior": 1,
+        "all_fail": 9,
+        "best": 12,
+        "best_forced_net": 1,
+        "first": 21,
+        "max_gain_with_deferral_pp": 0.06510416666666667,
+        "n": 1536,
+        "net_fixed": 1,
+        "prior": 11
+      }
+    },
+    "random": {
+      "CL": {
+        "actual": 13,
+        "additional_over_prior": 1,
+        "all_fail": 12,
+        "best": 14,
+        "best_forced_net": 1,
+        "first": 26,
+        "max_gain_with_deferral_pp": 0.06510416666666667,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 13
+      },
+      "ML": {
+        "actual": 13,
+        "additional_over_prior": 1,
+        "all_fail": 13,
+        "best": 14,
+        "best_forced_net": 1,
+        "first": 27,
+        "max_gain_with_deferral_pp": 0.06510416666666667,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 13
+      }
+    },
+    "scene": {
+      "CL": {
+        "actual": 15,
+        "additional_over_prior": 1,
+        "all_fail": 11,
+        "best": 15,
+        "best_forced_net": 1,
+        "first": 26,
+        "max_gain_with_deferral_pp": 0.06510416666666667,
+        "n": 1536,
+        "net_fixed": 1,
+        "prior": 14
+      },
+      "ML": {
+        "actual": 16,
+        "additional_over_prior": 2,
+        "all_fail": 10,
+        "best": 16,
+        "best_forced_net": 2,
+        "first": 26,
+        "max_gain_with_deferral_pp": 0.13020833333333334,
+        "n": 1536,
+        "net_fixed": 2,
+        "prior": 14
+      }
+    },
+    "structured": {
+      "CL": {
+        "actual": 52,
+        "additional_over_prior": 7,
+        "all_fail": 46,
+        "best": 57,
+        "best_forced_net": 7,
+        "first": 103,
+        "max_gain_with_deferral_pp": 0.08544921875,
+        "n": 8192,
+        "net_fixed": 2,
+        "prior": 50
+      },
+      "ML": {
+        "actual": 53,
+        "additional_over_prior": 7,
+        "all_fail": 47,
+        "best": 58,
+        "best_forced_net": 7,
+        "first": 105,
+        "max_gain_with_deferral_pp": 0.08544921875,
+        "n": 8192,
+        "net_fixed": 2,
+        "prior": 51
+      }
+    },
+    "transfer": {
+      "CL": {
+        "actual": 83,
+        "additional_over_prior": 6,
+        "all_fail": 20,
+        "best": 89,
+        "best_forced_net": 6,
+        "first": 109,
+        "max_gain_with_deferral_pp": 0.5859375,
+        "n": 1024,
+        "net_fixed": 0,
+        "prior": 83
+      },
+      "ML": {
+        "actual": 79,
+        "additional_over_prior": 6,
+        "all_fail": 22,
+        "best": 86,
+        "best_forced_net": 6,
+        "first": 108,
+        "max_gain_with_deferral_pp": 0.5859375,
+        "n": 1024,
+        "net_fixed": -1,
+        "prior": 80
+      }
+    }
+  },
+  "data": "5c03c440906fdcb6b5b40c39321adf55ea19d7b8f8c500b1853715bf9ea93dda",
+  "deployable": false,
+  "opportunities": 684,
+  "post_score": true,
+  "seal": "d875a75dba58d7b8b60b7a671d0538b85a98fe7de80f526f5bb1d613631df15d"
+}

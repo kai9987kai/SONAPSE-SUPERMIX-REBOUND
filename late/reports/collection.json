@@ -1,0 +1,18 @@
+{
+  "intervals": [
+    [
+      0,
+      48
+    ],
+    [
+      48,
+      96
+    ]
+  ],
+  "local_simulation": true,
+  "panel": "development",
+  "rejected_duplicate": true,
+  "rejected_missing": true,
+  "same_seal_both_orders": true,
+  "seal": "8797a9def4381fa5ebb759dff42d815075f1ec1f17e56f1d65f78a7fec336910"
+}

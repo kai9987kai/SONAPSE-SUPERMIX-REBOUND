@@ -1,0 +1,15 @@
+{
+  "blocks": 464,
+  "complete": true,
+  "episodes": 199232,
+  "groups": 14848,
+  "max_worker_bytes": 64921600,
+  "new_episodes": 72448,
+  "new_ticks": 3358504,
+  "new_turns": 4574,
+  "rows": "7d999bada24702beae0964d69a7175d1a7ebe8849cbdf85d1ec5504b66b67e64",
+  "seal": "d875a75dba58d7b8b60b7a671d0538b85a98fe7de80f526f5bb1d613631df15d",
+  "stream": "ae5feb2c687be9f660b077fc8d0df64696b03ab74b11c3da8c005f8500e61c04",
+  "summed_shard_seconds": 4139.565346399933,
+  "ticks": 9246199
+}

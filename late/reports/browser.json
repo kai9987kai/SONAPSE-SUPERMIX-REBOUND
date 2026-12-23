@@ -1,0 +1,91 @@
+{
+  "browser": "159.0.8154.110",
+  "checks": [
+    {
+      "arrows": true,
+      "cases": 821,
+      "checks": 480042,
+      "compact_tables": [
+        320,
+        360,
+        390,
+        420,
+        560,
+        700,
+        800,
+        960
+      ],
+      "conditions": 11,
+      "console_errors": [],
+      "contrast": true,
+      "displayed_alternatives": 3236,
+      "group_filter": true,
+      "late_turns": 1493,
+      "linked_examples": 5,
+      "live": true,
+      "offline": true,
+      "panels": 2,
+      "play_pause": true,
+      "sha256": "92a46c2e3ed97ded20364ef37929688388bf51b0bdcf6fc1f7a9d1d1b02ed675",
+      "snapshot": "restored and compared, tamper and injected future rejected",
+      "wall_and_shuffle": true,
+      "widths": [
+        320,
+        360,
+        390,
+        420,
+        560,
+        700,
+        800,
+        960,
+        1050,
+        1100,
+        1280,
+        1440
+      ]
+    },
+    {
+      "arrows": true,
+      "cases": 821,
+      "checks": 480042,
+      "compact_tables": [
+        320,
+        360,
+        390,
+        420,
+        560,
+        700,
+        800,
+        960
+      ],
+      "conditions": 11,
+      "console_errors": [],
+      "contrast": true,
+      "displayed_alternatives": 3236,
+      "group_filter": true,
+      "late_turns": 1493,
+      "linked_examples": 5,
+      "live": false,
+      "offline": true,
+      "panels": 2,
+      "play_pause": true,
+      "sha256": "23a4a27b1ee701cea0cfdf45ca2fa6220063ee01ca5d4c07ac20cf6a6b453fa9",
+      "snapshot": "restored and compared, tamper and injected future rejected",
+      "wall_and_shuffle": false,
+      "widths": [
+        320,
+        360,
+        390,
+        420,
+        560,
+        700,
+        800,
+        960,
+        1050,
+        1100,
+        1280,
+        1440
+      ]
+    }
+  ]
+}

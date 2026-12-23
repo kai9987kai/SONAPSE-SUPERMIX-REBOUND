@@ -1,0 +1,13 @@
+{
+  "layouts": 65600,
+  "masks": 11296,
+  "matched_files": {
+    "confirm.jsonl.gz": "bc2d1ad48b605838538a745569f8e19992afbc95abb54949c91dcb79094243c4",
+    "development.jsonl.gz": "2f7acd339ae9b312e2a035bd2e664f5907f2f76997b7a66781d5102466f56674",
+    "devices.json": "b52d3a6f19df79eddb9ff65556d067878ee8c170728b31b4f21e8ba0e5fc0d86",
+    "repeat.jsonl.gz": "16121a140d01a67dba6fe4aa61ec113892682a768f2ee5b152a13f090030b218",
+    "smoke.jsonl.gz": "79af956d6d12ee0c01cbeb95cc3d0241298e8c10278300a2fd18ce1f36c61bc3",
+    "splits.json": "698d5919517bc99bd9837ef76a6f56a94f1145ec1c37b89fa9d874333069c89e"
+  },
+  "method": "second allocation from seeds and a separate initially empty cache, resumed after the power pause"
+}

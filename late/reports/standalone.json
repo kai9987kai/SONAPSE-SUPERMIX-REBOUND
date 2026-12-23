@@ -1,0 +1,54 @@
+{
+  "architecture": "arm64",
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "flags": [
+    "--target=wasm32",
+    "-std=c99",
+    "-Oz",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wconversion",
+    "-Wshadow",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-nostdlib",
+    "-Wl,--no-entry,--strip-all,--export-memory,--export=__heap_base,--export=rb_late_reset,--export=rb_late_restore,--export=rb_late_step,-z,stack-size=4096,--initial-memory=65536,--max-memory=65536"
+  ],
+  "imports": 0,
+  "memory": 65536,
+  "node": "v24.13.1",
+  "panels": {
+    "confirm": {
+      "episodes": 72448,
+      "seal": "d875a75dba58d7b8b60b7a671d0538b85a98fe7de80f526f5bb1d613631df15d",
+      "stream": "ae5feb2c687be9f660b077fc8d0df64696b03ab74b11c3da8c005f8500e61c04",
+      "ticks": 3358504,
+      "turns": 4574
+    },
+    "repeat": {
+      "episodes": 72448,
+      "seal": "662fb0233c3ec74a3b6ffe56ae81805123e8df41fc66afc9f1435e12a7295323",
+      "stream": "f0a91f6a733e87d73f10ff42c71fddcc2870f8be207f423bba139c3e8bcdd9c3",
+      "ticks": 3170539,
+      "turns": 4234
+    }
+  },
+  "sha256": "1fea10672a524cbce170551958c3f1756727fd2ed6c5311a6fdb22e232b82773",
+  "size": 4075,
+  "source": {
+    "cycle/native/cycle.c": "34fa4e5b9277719806cc80a80f3b4be0fe828cc73bb6d609b0f85cd0115cc23d",
+    "cycle/native/cycle.h": "9c39088250125e2e67d0820a97f7374670becd68d5250bea621f98c7085e0fdc",
+    "late/native/guard-vectors.gz": "b34cd56894fda14b64717c7a0be66d987e1082ad395a844da50085fd132cd6e8",
+    "late/native/late.c": "f580dc3a215403aef57f8ceca2f057aa9af6d8c5df2bff31a23f71b0358e46c0",
+    "late/native/late.h": "50f436bd1a59582e3f0faaec1f4068023f9040901b9ae648c6c42db3b1d565b2",
+    "late/native/portable.mjs": "b573b3598724541e710d842e9f5a42c27937c9b9a9a2712553e3c4f0386150ee",
+    "late/native/test_portable.mjs": "f77c33a94eb30fec791864553dc8959d961545ac37696bc6fb2b22f6d8f21f8e",
+    "late/portable.py": "36d5b8e4df448226dbaeb97125a0b752645c52c86eeccec63078f35271382fbe",
+    "runtime/c99/rebound.c": "d8ce882e753c5320757bcab837cc080f5e1e4b8f33e105f1f7f386cb76180a85",
+    "runtime/c99/rebound.h": "6b05cd44de467b860259aa62d00ef6b1486126918cbe810705ea35fe72b455d5"
+  },
+  "state_bytes": 32,
+  "vector_sha256": "6879b5ecfef761f47527bb34319e5732c3cca065a8300328c9f035a36d457089",
+  "vectors": 67710
+}

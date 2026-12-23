@@ -1,0 +1,37 @@
+{
+  "fresh": 65600,
+  "panels": {
+    "confirm": {
+      "cluster_sizes": {
+        "1": 5632,
+        "9": 1024
+      },
+      "groups": 14848
+    },
+    "development": {
+      "cluster_sizes": {
+        "1": 1280,
+        "7": 256
+      },
+      "groups": 3072
+    },
+    "repeat": {
+      "cluster_sizes": {
+        "1": 5632,
+        "9": 1024
+      },
+      "groups": 14848
+    },
+    "smoke": {
+      "cluster_sizes": {
+        "1": 16,
+        "2": 8
+      },
+      "groups": 32
+    }
+  },
+  "poses": 8,
+  "radius": 2,
+  "retired": 121936,
+  "rosters": "698d5919517bc99bd9837ef76a6f56a94f1145ec1c37b89fa9d874333069c89e"
+}

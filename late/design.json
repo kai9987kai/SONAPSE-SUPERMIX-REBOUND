@@ -1,0 +1,222 @@
+{
+  "schema": "rebound-late-1",
+  "parent": "7e79a4f24037001a19e40024917c518c89fb8960",
+  "parent_lock": "e128dfc01a3267968d86bcbef6ef0f38c22e8d60c7adba16cf2c99b0ff63da70",
+  "arms": [
+    "M0",
+    "C0",
+    "C1",
+    "M1",
+    "C2",
+    "MX",
+    "CX",
+    "MF",
+    "CF",
+    "ML",
+    "CL"
+  ],
+  "chosen": "CL",
+  "threshold": 4,
+  "cycle": "ABAB",
+  "pickups": 4,
+  "deadline": 60,
+  "interventions": 1,
+  "guard_bytes": 32,
+  "width": 32,
+  "panels": {
+    "smoke": {
+      "seed": 32599427,
+      "structured": 8,
+      "repeats": 2,
+      "healthy": 8,
+      "ordinary": 8,
+      "stripes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "distance": 4,
+      "topology": "zigzag",
+      "transfer": null
+    },
+    "development": {
+      "seed": 43611533,
+      "structured": 256,
+      "repeats": 6,
+      "healthy": 1024,
+      "ordinary": 256,
+      "stripes": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "distance": 6,
+      "topology": "stairs",
+      "transfer": "fins"
+    },
+    "confirm": {
+      "seed": 67284319,
+      "structured": 1024,
+      "repeats": 8,
+      "healthy": 4096,
+      "ordinary": 1536,
+      "stripes": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "distance": 8,
+      "topology": "terraces",
+      "transfer": "galleries"
+    },
+    "repeat": {
+      "seed": 81953761,
+      "structured": 1024,
+      "repeats": 8,
+      "healthy": 4096,
+      "ordinary": 1536,
+      "stripes": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "distance": 10,
+      "topology": "arcades",
+      "transfer": "spokes"
+    }
+  },
+  "analysis": {
+    "seed": 39062581,
+    "draws": 50000,
+    "alpha": 0.05,
+    "panels": [
+      "confirm",
+      "repeat"
+    ],
+    "tests": [
+      [
+        "structured",
+        "CL-CX",
+        1,
+        0,
+        "timing"
+      ],
+      [
+        "structured",
+        "CL-CF",
+        null,
+        0,
+        "direction"
+      ],
+      [
+        "structured",
+        "CL-C0",
+        3,
+        0,
+        "repair"
+      ],
+      [
+        "structured",
+        "CL-C1",
+        null,
+        0,
+        "prior"
+      ],
+      [
+        "structured",
+        "CL-C2",
+        null,
+        0,
+        "simple"
+      ],
+      [
+        "structured",
+        "CL-M0",
+        null,
+        0,
+        "reference"
+      ],
+      [
+        "structured",
+        "CL-M1",
+        null,
+        0,
+        "simple_mapper"
+      ],
+      [
+        "structured",
+        "CL-ML",
+        null,
+        0,
+        "matched_mapper"
+      ],
+      [
+        "structured",
+        "interaction",
+        null,
+        0,
+        "interaction"
+      ],
+      [
+        "structured",
+        "ML-MX",
+        null,
+        0,
+        "mapper_timing"
+      ],
+      [
+        "structured",
+        "ML-MF",
+        null,
+        0,
+        "mapper_direction"
+      ],
+      [
+        "healthy",
+        "CL-CX",
+        null,
+        -0.5,
+        "healthy_timing"
+      ],
+      [
+        "healthy",
+        "CL-M0",
+        null,
+        -1,
+        "healthy"
+      ],
+      [
+        "persistent",
+        "CL-M0",
+        null,
+        -2,
+        "retained"
+      ],
+      [
+        "random",
+        "CL-M0",
+        null,
+        -2,
+        "random"
+      ],
+      [
+        "scene",
+        "CL-M0",
+        null,
+        -2,
+        "opening"
+      ]
+    ],
+    "secondary_only": [
+      "mapper_timing",
+      "mapper_direction"
+    ],
+    "sparse_sign_min": 12,
+    "p95_us": 5000,
+    "peak_worker_mib": 512
+  }
+}

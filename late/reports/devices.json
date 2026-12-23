@@ -1,0 +1,32 @@
+{
+  "device_list": "b52d3a6f19df79eddb9ff65556d067878ee8c170728b31b4f21e8ba0e5fc0d86",
+  "fresh_masks": 11296,
+  "joint_poses_and_orders": 16,
+  "panels": {
+    "confirm": {
+      "column": 512,
+      "ordinary": 1536,
+      "row": 512
+    },
+    "development": {
+      "column": 128,
+      "ordinary": 256,
+      "row": 128
+    },
+    "repeat": {
+      "column": 512,
+      "ordinary": 1536,
+      "row": 512
+    },
+    "smoke": {
+      "column": 4,
+      "ordinary": 8,
+      "row": 4
+    }
+  },
+  "published_pairs": 7094,
+  "published_radius": 2,
+  "rebound_pairs": 8872,
+  "rebound_radius": 4,
+  "retired_masks": 32441
+}

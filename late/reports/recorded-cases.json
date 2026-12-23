@@ -1,0 +1,26 @@
+{
+  "decisions": 480042,
+  "development": 1,
+  "historical": 7,
+  "html": "23a4a27b1ee701cea0cfdf45ca2fa6220063ee01ca5d4c07ac20cf6a6b453fa9",
+  "panels": {
+    "confirm": {
+      "arms": 4059,
+      "cases": 369,
+      "conditions": 11,
+      "events": 684,
+      "gates": 16,
+      "guard_checks": 201360,
+      "seal": "d875a75dba58d7b8b60b7a671d0538b85a98fe7de80f526f5bb1d613631df15d"
+    },
+    "repeat": {
+      "arms": 4884,
+      "cases": 444,
+      "conditions": 11,
+      "events": 809,
+      "gates": 16,
+      "guard_checks": 274074,
+      "seal": "662fb0233c3ec74a3b6ffe56ae81805123e8df41fc66afc9f1435e12a7295323"
+    }
+  }
+}

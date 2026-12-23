@@ -1,0 +1,118 @@
+{
+  "devices": "17e890307f225a814ff08f712c933271b6d82f5304f4c69762c7897db4681894",
+  "generation": "98e1692cd7096e3f5129982cecff4ce1eb7963ac1d6da8a80134420ff05fe6d7",
+  "historical_layouts": 121936,
+  "historical_sha256": "444640032b1a12e4645490ca841fa2b555685ce103197aed781f38c4dd23a2fc",
+  "panels": {
+    "confirm": {
+      "groups": 14848,
+      "logical": "9760fce513deaf6c7df0f8edb9c399bcfe3ef5ae27954076aca2c6a2954fec2a",
+      "sha256": "bc2d1ad48b605838538a745569f8e19992afbc95abb54949c91dcb79094243c4",
+      "shapes": [
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          13,
+          13
+        ]
+      ]
+    },
+    "development": {
+      "groups": 3072,
+      "logical": "919987edb8883e0438b3a87ae423285c78ce36cb36b27e448aceae5e2efaaa74",
+      "sha256": "2f7acd339ae9b312e2a035bd2e664f5907f2f76997b7a66781d5102466f56674",
+      "shapes": [
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          14
+        ]
+      ]
+    },
+    "repeat": {
+      "groups": 14848,
+      "logical": "cbe5d64d85fb8af4a199e19c986e7a8fc6b24b494ca8dc76d7ab9dd4314fe44e",
+      "sha256": "16121a140d01a67dba6fe4aa61ec113892682a768f2ee5b152a13f090030b218",
+      "shapes": [
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          14
+        ]
+      ]
+    },
+    "smoke": {
+      "groups": 32,
+      "logical": "51152e5bde6d3854ac31796bb909d17d7cabcd939e9df412c7afe42ec91b957a",
+      "sha256": "79af956d6d12ee0c01cbeb95cc3d0241298e8c10278300a2fd18ce1f36c61bc3",
+      "shapes": [
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ]
+    }
+  },
+  "rejected_near": 473,
+  "total_layouts": 187536
+}

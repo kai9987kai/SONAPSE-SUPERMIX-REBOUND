@@ -1,0 +1,964 @@
+{
+  "commitment": "17ea0e7c6b930b01d6b443b7c4fd01d814f22be83807d4f6b2395ecfb3711095",
+  "convolution": "Sensitivity only. The locked Monte Carlo decisions are retained.",
+  "engineering_pass": true,
+  "max_p95_us": 707.6049999999997,
+  "panels": {
+    "confirm": {
+      "continuations": 2736,
+      "eligible": false,
+      "episodes": 199232,
+      "gates": {
+        "direction": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.5210790487163117,
+          "locked_lower": -1.5210790487163064,
+          "lower": -1.5210790487163117,
+          "lower_bootstrap": 0.0,
+          "n": 8192,
+          "net": 2,
+          "passed": false,
+          "percentile95": [
+            0.0,
+            0.06103515625
+          ],
+          "point": 0.0244140625,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 0,
+              "positive": 1
+            },
+            "row": {
+              "n": 512,
+              "negative": 0,
+              "positive": 1
+            }
+          }
+        },
+        "healthy": {
+          "agrees": true,
+          "clusters": 4096,
+          "convolution_passed": false,
+          "finite": -2.1327807204507976,
+          "locked_lower": -1.46484375,
+          "lower": -1.46484375,
+          "lower_bootstrap": -1.46484375,
+          "n": 4096,
+          "net": -26,
+          "passed": false,
+          "percentile95": [
+            -1.1962890625,
+            -0.0732421875
+          ],
+          "point": -0.634765625,
+          "sparse": false,
+          "support": {
+            "healthy": {
+              "n": 4096,
+              "negative": 80,
+              "positive": 54
+            }
+          }
+        },
+        "healthy_timing": {
+          "agrees": true,
+          "clusters": 4096,
+          "convolution_passed": true,
+          "finite": -0.45693259620347537,
+          "locked_lower": -0.45693259620348087,
+          "lower": -0.45693259620347537,
+          "lower_bootstrap": -0.2685546875,
+          "n": 4096,
+          "net": -3,
+          "passed": true,
+          "percentile95": [
+            -0.1953125,
+            0.048828125
+          ],
+          "point": -0.0732421875,
+          "sparse": true,
+          "support": {
+            "healthy": {
+              "n": 4096,
+              "negative": 5,
+              "positive": 2
+            }
+          }
+        },
+        "interaction": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -3.0421580974326234,
+          "locked_lower": -3.042158097432613,
+          "lower": -3.0421580974326234,
+          "lower_bootstrap": 0.0,
+          "n": 8192,
+          "net": 0,
+          "passed": false,
+          "percentile95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 0,
+              "positive": 0
+            },
+            "row": {
+              "n": 512,
+              "negative": 0,
+              "positive": 0
+            }
+          }
+        },
+        "mapper_direction": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.5210790487163117,
+          "locked_lower": -1.5210790487163064,
+          "lower": -1.5210790487163117,
+          "lower_bootstrap": 0.0,
+          "n": 8192,
+          "net": 2,
+          "passed": false,
+          "percentile95": [
+            0.0,
+            0.06103515625
+          ],
+          "point": 0.0244140625,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 0,
+              "positive": 1
+            },
+            "row": {
+              "n": 512,
+              "negative": 0,
+              "positive": 1
+            }
+          }
+        },
+        "mapper_timing": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.6466904162219207,
+          "locked_lower": -1.6466904162219271,
+          "lower": -1.6466904162219207,
+          "lower_bootstrap": -0.06103515625,
+          "n": 8192,
+          "net": 2,
+          "passed": false,
+          "percentile95": [
+            -0.03662109375,
+            0.08544921875
+          ],
+          "point": 0.0244140625,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 1,
+              "positive": 1
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 3
+            }
+          }
+        },
+        "matched_mapper": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -3.9664490160175814,
+          "locked_lower": -0.390625,
+          "lower": -0.390625,
+          "lower_bootstrap": -0.390625,
+          "n": 8192,
+          "net": 14,
+          "passed": false,
+          "percentile95": [
+            -0.1953125,
+            0.537109375
+          ],
+          "point": 0.1708984375,
+          "sparse": false,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 39,
+              "positive": 37
+            },
+            "row": {
+              "n": 512,
+              "negative": 53,
+              "positive": 67
+            }
+          }
+        },
+        "opening": {
+          "agrees": true,
+          "clusters": 1536,
+          "convolution_passed": true,
+          "finite": 0.6796746762088058,
+          "locked_lower": 2.34375,
+          "lower": 2.34375,
+          "lower_bootstrap": 2.34375,
+          "n": 1536,
+          "net": 69,
+          "passed": true,
+          "percentile95": [
+            3.0598958333333335,
+            5.989583333333333
+          ],
+          "point": 4.4921875,
+          "sparse": false,
+          "support": {
+            "ordinary": {
+              "n": 1536,
+              "negative": 32,
+              "positive": 101
+            }
+          }
+        },
+        "prior": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -2.199395066178731,
+          "locked_lower": -2.19939506617872,
+          "lower": -2.199395066178731,
+          "lower_bootstrap": -0.2685546875,
+          "n": 8192,
+          "net": -5,
+          "passed": false,
+          "percentile95": [
+            -0.1953125,
+            0.0732421875
+          ],
+          "point": -0.06103515625,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 5,
+              "positive": 5
+            },
+            "row": {
+              "n": 512,
+              "negative": 12,
+              "positive": 5
+            }
+          }
+        },
+        "random": {
+          "agrees": true,
+          "clusters": 1536,
+          "convolution_passed": true,
+          "finite": -1.1026466709255935,
+          "locked_lower": 0.4557291666666667,
+          "lower": 0.4557291666666667,
+          "lower_bootstrap": 0.4557291666666667,
+          "n": 1536,
+          "net": 37,
+          "passed": true,
+          "percentile95": [
+            1.1067708333333333,
+            3.7109375
+          ],
+          "point": 2.4088541666666665,
+          "sparse": false,
+          "support": {
+            "ordinary": {
+              "n": 1536,
+              "negative": 35,
+              "positive": 72
+            }
+          }
+        },
+        "reference": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": true,
+          "finite": -2.602698504359559,
+          "locked_lower": 1.84326171875,
+          "lower": 1.84326171875,
+          "lower_bootstrap": 1.84326171875,
+          "n": 8192,
+          "net": 215,
+          "passed": true,
+          "percentile95": [
+            2.099609375,
+            3.1494140625
+          ],
+          "point": 2.62451171875,
+          "sparse": false,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 35,
+              "positive": 94
+            },
+            "row": {
+              "n": 512,
+              "negative": 45,
+              "positive": 145
+            }
+          }
+        },
+        "repair": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.1313641354926371,
+          "locked_lower": -1.1313641354926425,
+          "lower": -1.1313641354926371,
+          "lower_bootstrap": 1.5869140625,
+          "n": 8192,
+          "net": 171,
+          "passed": false,
+          "percentile95": [
+            1.74560546875,
+            2.44140625
+          ],
+          "point": 2.08740234375,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 1,
+              "positive": 45
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 97
+            }
+          }
+        },
+        "retained": {
+          "agrees": true,
+          "clusters": 1536,
+          "convolution_passed": true,
+          "finite": 1.3379462404292741,
+          "locked_lower": 2.994791666666667,
+          "lower": 2.9947916666666665,
+          "lower_bootstrap": 2.9947916666666665,
+          "n": 1536,
+          "net": 80,
+          "passed": true,
+          "percentile95": [
+            3.7109375,
+            6.705729166666667
+          ],
+          "point": 5.208333333333333,
+          "sparse": false,
+          "support": {
+            "ordinary": {
+              "n": 1536,
+              "negative": 30,
+              "positive": 110
+            }
+          }
+        },
+        "simple": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.6466896462592466,
+          "locked_lower": -1.6466896462592528,
+          "lower": -1.6466896462592466,
+          "lower_bootstrap": -0.03662109375,
+          "n": 8192,
+          "net": 7,
+          "passed": false,
+          "percentile95": [
+            0.0,
+            0.18310546875
+          ],
+          "point": 0.08544921875,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 1,
+              "positive": 4
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 3
+            }
+          }
+        },
+        "simple_mapper": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -3.9456783012959087,
+          "locked_lower": -0.3173828125,
+          "lower": -0.3173828125,
+          "lower_bootstrap": -0.3173828125,
+          "n": 8192,
+          "net": 21,
+          "passed": false,
+          "percentile95": [
+            -0.1220703125,
+            0.634765625
+          ],
+          "point": 0.25634765625,
+          "sparse": false,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 40,
+              "positive": 40
+            },
+            "row": {
+              "n": 512,
+              "negative": 52,
+              "positive": 68
+            }
+          }
+        },
+        "timing": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.6466904162219207,
+          "locked_lower": -1.6466904162219271,
+          "lower": -1.6466904162219207,
+          "lower_bootstrap": -0.06103515625,
+          "n": 8192,
+          "net": 2,
+          "passed": false,
+          "percentile95": [
+            -0.03662109375,
+            0.08544921875
+          ],
+          "point": 0.0244140625,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 1,
+              "positive": 1
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 3
+            }
+          }
+        }
+      },
+      "groups": 14848,
+      "max_worker_bytes": 64921600,
+      "new_episodes": 72448,
+      "new_ticks": 3358504,
+      "new_turns": 4574,
+      "opportunities": 684,
+      "required_passed": 5,
+      "seal": "d875a75dba58d7b8b60b7a671d0538b85a98fe7de80f526f5bb1d613631df15d",
+      "tasks": 18112,
+      "ticks": 9246199,
+      "unchanged": 16,
+      "worker_pass": true
+    },
+    "repeat": {
+      "continuations": 3236,
+      "eligible": false,
+      "episodes": 199232,
+      "gates": {
+        "direction": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.5838847324636216,
+          "locked_lower": -1.583884732463622,
+          "lower": -1.5838847324636216,
+          "lower_bootstrap": -0.03662109375,
+          "n": 8192,
+          "net": 3,
+          "passed": false,
+          "percentile95": [
+            -0.01220703125,
+            0.09765625
+          ],
+          "point": 0.03662109375,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 0,
+              "positive": 3
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 1
+            }
+          }
+        },
+        "healthy": {
+          "agrees": true,
+          "clusters": 4096,
+          "convolution_passed": false,
+          "finite": -2.1474444673390973,
+          "locked_lower": -1.5380859375,
+          "lower": -1.5380859375,
+          "lower_bootstrap": -1.5380859375,
+          "n": 4096,
+          "net": -30,
+          "passed": false,
+          "percentile95": [
+            -1.26953125,
+            -0.2197265625
+          ],
+          "point": -0.732421875,
+          "sparse": false,
+          "support": {
+            "healthy": {
+              "n": 4096,
+              "negative": 75,
+              "positive": 45
+            }
+          }
+        },
+        "healthy_timing": {
+          "agrees": true,
+          "clusters": 4096,
+          "convolution_passed": false,
+          "finite": -0.6105091493372772,
+          "locked_lower": -0.6105091493372483,
+          "lower": -0.6105091493372772,
+          "lower_bootstrap": -0.390625,
+          "n": 4096,
+          "net": -4,
+          "passed": false,
+          "percentile95": [
+            -0.2685546875,
+            0.0732421875
+          ],
+          "point": -0.09765625,
+          "sparse": true,
+          "support": {
+            "healthy": {
+              "n": 4096,
+              "negative": 9,
+              "positive": 5
+            }
+          }
+        },
+        "interaction": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -3.0421580974326234,
+          "locked_lower": -3.042158097432613,
+          "lower": -3.0421580974326234,
+          "lower_bootstrap": 0.0,
+          "n": 8192,
+          "net": 2,
+          "passed": false,
+          "percentile95": [
+            0.0,
+            0.06103515625
+          ],
+          "point": 0.0244140625,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 0,
+              "positive": 0
+            },
+            "row": {
+              "n": 512,
+              "negative": 0,
+              "positive": 2
+            }
+          }
+        },
+        "mapper_direction": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.5838847324636216,
+          "locked_lower": -1.583884732463622,
+          "lower": -1.5838847324636216,
+          "lower_bootstrap": -0.03662109375,
+          "n": 8192,
+          "net": 3,
+          "passed": false,
+          "percentile95": [
+            -0.01220703125,
+            0.09765625
+          ],
+          "point": 0.03662109375,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 0,
+              "positive": 3
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 1
+            }
+          }
+        },
+        "mapper_timing": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.8260045681109616,
+          "locked_lower": -1.8260045681109671,
+          "lower": -1.8260045681109616,
+          "lower_bootstrap": -0.0732421875,
+          "n": 8192,
+          "net": 7,
+          "passed": false,
+          "percentile95": [
+            -0.01220703125,
+            0.1953125
+          ],
+          "point": 0.08544921875,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 3,
+              "positive": 7
+            },
+            "row": {
+              "n": 512,
+              "negative": 3,
+              "positive": 6
+            }
+          }
+        },
+        "matched_mapper": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -3.9895733682152823,
+          "locked_lower": -0.42724609375,
+          "lower": -0.42724609375,
+          "lower_bootstrap": -0.42724609375,
+          "n": 8192,
+          "net": 11,
+          "passed": false,
+          "percentile95": [
+            -0.23193359375,
+            0.50048828125
+          ],
+          "point": 0.13427734375,
+          "sparse": false,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 27,
+              "positive": 43
+            },
+            "row": {
+              "n": 512,
+              "negative": 66,
+              "positive": 61
+            }
+          }
+        },
+        "opening": {
+          "agrees": true,
+          "clusters": 1536,
+          "convolution_passed": true,
+          "finite": -1.1715641165210469,
+          "locked_lower": 0.390625,
+          "lower": 0.3255208333333333,
+          "lower_bootstrap": 0.3255208333333333,
+          "n": 1536,
+          "net": 35,
+          "passed": true,
+          "percentile95": [
+            0.9765625,
+            3.5807291666666665
+          ],
+          "point": 2.2786458333333335,
+          "sparse": false,
+          "support": {
+            "ordinary": {
+              "n": 1536,
+              "negative": 34,
+              "positive": 69
+            }
+          }
+        },
+        "prior": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -2.4641702131643175,
+          "locked_lower": -2.4641702131643175,
+          "lower": -2.4641702131643175,
+          "lower_bootstrap": -0.2685546875,
+          "n": 8192,
+          "net": 0,
+          "passed": false,
+          "percentile95": [
+            -0.18310546875,
+            0.18310546875
+          ],
+          "point": 0.0,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 8,
+              "positive": 13
+            },
+            "row": {
+              "n": 512,
+              "negative": 16,
+              "positive": 13
+            }
+          }
+        },
+        "random": {
+          "agrees": true,
+          "clusters": 1536,
+          "convolution_passed": true,
+          "finite": 0.21956923343282309,
+          "locked_lower": 1.8880208333333333,
+          "lower": 1.8229166666666667,
+          "lower_bootstrap": 1.8229166666666667,
+          "n": 1536,
+          "net": 61,
+          "passed": true,
+          "percentile95": [
+            2.5390625,
+            5.403645833333333
+          ],
+          "point": 3.9713541666666665,
+          "sparse": false,
+          "support": {
+            "ordinary": {
+              "n": 1536,
+              "negative": 33,
+              "positive": 94
+            }
+          }
+        },
+        "reference": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": true,
+          "finite": -3.0722201921584458,
+          "locked_lower": 1.025390625,
+          "lower": 1.025390625,
+          "lower_bootstrap": 1.025390625,
+          "n": 8192,
+          "net": 141,
+          "passed": true,
+          "percentile95": [
+            1.25732421875,
+            2.18505859375
+          ],
+          "point": 1.72119140625,
+          "sparse": false,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 27,
+              "positive": 72
+            },
+            "row": {
+              "n": 512,
+              "negative": 51,
+              "positive": 120
+            }
+          }
+        },
+        "repair": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.360276952862981,
+          "locked_lower": -1.360276952862987,
+          "lower": -1.360276952862981,
+          "lower_bootstrap": 1.25732421875,
+          "n": 8192,
+          "net": 139,
+          "passed": false,
+          "percentile95": [
+            1.40380859375,
+            2.001953125
+          ],
+          "point": 1.69677734375,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 3,
+              "positive": 36
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 89
+            }
+          }
+        },
+        "retained": {
+          "agrees": true,
+          "clusters": 1536,
+          "convolution_passed": true,
+          "finite": -0.34196913484193797,
+          "locked_lower": 1.2369791666666665,
+          "lower": 1.2369791666666667,
+          "lower_bootstrap": 1.2369791666666667,
+          "n": 1536,
+          "net": 51,
+          "passed": true,
+          "percentile95": [
+            1.953125,
+            4.6875
+          ],
+          "point": 3.3203125,
+          "sparse": false,
+          "support": {
+            "ordinary": {
+              "n": 1536,
+              "negative": 34,
+              "positive": 85
+            }
+          }
+        },
+        "simple": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.7363350607952976,
+          "locked_lower": -1.7363350607953034,
+          "lower": -1.7363350607952976,
+          "lower_bootstrap": -0.0244140625,
+          "n": 8192,
+          "net": 10,
+          "passed": false,
+          "percentile95": [
+            0.0244140625,
+            0.23193359375
+          ],
+          "point": 0.1220703125,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 3,
+              "positive": 8
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 6
+            }
+          }
+        },
+        "simple_mapper": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -4.0182670654302655,
+          "locked_lower": -0.341796875,
+          "lower": -0.341796875,
+          "lower_bootstrap": -0.341796875,
+          "n": 8192,
+          "net": 19,
+          "passed": false,
+          "percentile95": [
+            -0.146484375,
+            0.6103515625
+          ],
+          "point": 0.23193359375,
+          "sparse": false,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 30,
+              "positive": 51
+            },
+            "row": {
+              "n": 512,
+              "negative": 66,
+              "positive": 64
+            }
+          }
+        },
+        "timing": {
+          "agrees": true,
+          "clusters": 1024,
+          "convolution_passed": false,
+          "finite": -1.7363451043616196,
+          "locked_lower": -1.7363451043616251,
+          "lower": -1.7363451043616196,
+          "lower_bootstrap": -0.03662109375,
+          "n": 8192,
+          "net": 9,
+          "passed": false,
+          "percentile95": [
+            0.01220703125,
+            0.20751953125
+          ],
+          "point": 0.10986328125,
+          "sparse": true,
+          "support": {
+            "column": {
+              "n": 512,
+              "negative": 3,
+              "positive": 7
+            },
+            "row": {
+              "n": 512,
+              "negative": 1,
+              "positive": 6
+            }
+          }
+        }
+      },
+      "groups": 14848,
+      "max_worker_bytes": 64704512,
+      "new_episodes": 72448,
+      "new_ticks": 3170539,
+      "new_turns": 4234,
+      "opportunities": 809,
+      "required_passed": 4,
+      "seal": "662fb0233c3ec74a3b6ffe56ae81805123e8df41fc66afc9f1435e12a7295323",
+      "tasks": 18112,
+      "ticks": 8730292,
+      "unchanged": 16,
+      "worker_pass": true
+    }
+  },
+  "statistical_pass": false,
+  "targets": [
+    "arm64",
+    "arm64-ubsan",
+    "wasm",
+    "x64",
+    "x64-ubsan"
+  ]
+}
