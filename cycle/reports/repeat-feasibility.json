@@ -1,0 +1,207 @@
+{
+  "controllers": {
+    "C": {
+      "base": {
+        "cycle_misses": 6,
+        "four_collected": 1290,
+        "initially_impossible": 4,
+        "missed_after_turn": 160,
+        "misses": 2087,
+        "none_misses": 1785,
+        "repeat_misses": 296,
+        "saved": 142,
+        "too_late_on_base_miss": 0
+      },
+      "cycle": {
+        "failed_despite_feasible_turn": 3,
+        "late": 0,
+        "n": 6,
+        "prior_miss": 6,
+        "prior_miss_feasible_after": 6,
+        "prior_miss_still_feasible": 6,
+        "prior_win_lost": 0,
+        "prior_win_lost_on_turn": 0,
+        "proposal_closed_last_route": 0,
+        "saved_vs_prior": 3,
+        "solvable_after": 6,
+        "turn_closed_last_route": 0
+      },
+      "distributions": {
+        "cycle_command": {
+          "max": 30,
+          "median": 4.5,
+          "min": 4,
+          "n": 6
+        },
+        "cycle_slack_before": {
+          "max": 29,
+          "median": 26.0,
+          "min": 18,
+          "n": 6
+        },
+        "reached_first_infeasible_after": {
+          "max": 50,
+          "median": 31.0,
+          "min": 9,
+          "n": 302
+        },
+        "repeat_command": {
+          "max": 12,
+          "median": 4.0,
+          "min": 4,
+          "n": 300
+        },
+        "repeat_slack_before": {
+          "max": 44,
+          "median": 27.0,
+          "min": 5,
+          "n": 300
+        },
+        "unreached_collected": {
+          "max": 4,
+          "median": 4,
+          "min": 0,
+          "n": 1785
+        },
+        "unreached_first_infeasible_after": {
+          "max": 57,
+          "median": 43,
+          "min": 0,
+          "n": 1785
+        },
+        "unreached_visited": {
+          "max": 60,
+          "median": 42,
+          "min": 4,
+          "n": 1785
+        }
+      },
+      "repeat": {
+        "failed_despite_feasible_turn": 157,
+        "late": 0,
+        "n": 300,
+        "prior_miss": 157,
+        "prior_miss_feasible_after": 157,
+        "prior_miss_still_feasible": 157,
+        "prior_win_lost": 0,
+        "prior_win_lost_on_turn": 0,
+        "proposal_closed_last_route": 0,
+        "saved_vs_prior": 0,
+        "solvable_after": 300,
+        "turn_closed_last_route": 0
+      },
+      "unreached_suffix": {
+        "longer": 81,
+        "no_match": 1701,
+        "stationary": 3
+      }
+    },
+    "M": {
+      "base": {
+        "cycle_misses": 6,
+        "four_collected": 1271,
+        "initially_impossible": 4,
+        "missed_after_turn": 192,
+        "misses": 2150,
+        "none_misses": 1781,
+        "repeat_misses": 363,
+        "saved": 177,
+        "too_late_on_base_miss": 0
+      },
+      "cycle": {
+        "failed_despite_feasible_turn": 2,
+        "late": 0,
+        "n": 6,
+        "prior_miss": 6,
+        "prior_miss_feasible_after": 6,
+        "prior_miss_still_feasible": 6,
+        "prior_win_lost": 0,
+        "prior_win_lost_on_turn": 0,
+        "proposal_closed_last_route": 0,
+        "saved_vs_prior": 4,
+        "solvable_after": 6,
+        "turn_closed_last_route": 0
+      },
+      "distributions": {
+        "cycle_command": {
+          "max": 6,
+          "median": 4.0,
+          "min": 4,
+          "n": 6
+        },
+        "cycle_slack_before": {
+          "max": 31,
+          "median": 28.0,
+          "min": 18,
+          "n": 6
+        },
+        "reached_first_infeasible_after": {
+          "max": 47,
+          "median": 30,
+          "min": 8,
+          "n": 369
+        },
+        "repeat_command": {
+          "max": 12,
+          "median": 4,
+          "min": 4,
+          "n": 363
+        },
+        "repeat_slack_before": {
+          "max": 43,
+          "median": 26,
+          "min": 4,
+          "n": 363
+        },
+        "unreached_collected": {
+          "max": 4,
+          "median": 4,
+          "min": 0,
+          "n": 1781
+        },
+        "unreached_first_infeasible_after": {
+          "max": 57,
+          "median": 43,
+          "min": 0,
+          "n": 1781
+        },
+        "unreached_visited": {
+          "max": 58,
+          "median": 42,
+          "min": 4,
+          "n": 1781
+        }
+      },
+      "repeat": {
+        "failed_despite_feasible_turn": 190,
+        "late": 0,
+        "n": 363,
+        "prior_miss": 190,
+        "prior_miss_feasible_after": 190,
+        "prior_miss_still_feasible": 190,
+        "prior_win_lost": 0,
+        "prior_win_lost_on_turn": 0,
+        "proposal_closed_last_route": 0,
+        "saved_vs_prior": 0,
+        "solvable_after": 363,
+        "turn_closed_last_route": 0
+      },
+      "unreached_suffix": {
+        "longer": 86,
+        "no_match": 1691,
+        "stationary": 4
+      }
+    }
+  },
+  "events": {
+    "cycle": 12,
+    "repeat": 663
+  },
+  "note": "An optimistic path with perfect knowledge and unlimited later choices. No route, position or distance is sent to the policy.",
+  "panel": "repeat",
+  "post_score": true,
+  "primary": 8192,
+  "seal": "896202a9b1f6eace63243d44a371c475d2edba3d838ef8ffa87d02ca91bc9d95",
+  "static_only": true,
+  "used_for_gates": false
+}

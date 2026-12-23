@@ -1,0 +1,12 @@
+{
+  "count": 441,
+  "markers": "b6679a490a5f7e9a2bf699d1cb923e583d91d728b55787438deae600d572cf7b",
+  "panel": "repeat",
+  "plan": "b3dfb239525dcfb9a9925203548833ba41198e641b560465098aa02d55235487",
+  "range": [
+    0,
+    441
+  ],
+  "reason": "Mains power disconnected. Fingerprint of the verified prefix before resumption.",
+  "utc": "2026-12-22T21:31:01+00:00"
+}

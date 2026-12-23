@@ -1,0 +1,14 @@
+{
+  "browser": "159.0.8154.110",
+  "chart_labels": 17,
+  "count": 14649,
+  "errors": [],
+  "files": {
+    "guard-vectors.gz": "76f2a7b2880307954c09616843e9f8c369e1e01335199a37f6f90e1dcd6ebceb",
+    "guard.wasm": "3b4e50ce93155931864d071684e6a2340ffafa8400224dca39e3884959a3f31a",
+    "portable.mjs": "b8b77e6effb07d4322c3cc43c302456f82b48217e38873ac40eb7c06a81daedb",
+    "timing-limit.svg": "d97a173cb785fd8c92bf5e6b038e5c21cb3ad0c7241044d3dbdeeb57a2cfa2cc"
+  },
+  "invalid": 219,
+  "offline": true
+}

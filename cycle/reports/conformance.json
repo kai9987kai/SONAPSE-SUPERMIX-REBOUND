@@ -1,0 +1,956 @@
+{
+  "checkpoint": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+  "commitment": "e128dfc01a3267968d86bcbef6ef0f38c22e8d60c7adba16cf2c99b0ff63da70",
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "complete": true,
+  "engines": {
+    "arm64": {
+      "binary": "arm64.exe",
+      "emulated": false,
+      "object_sizes": {
+        "cycle": "cycle.obj  :\nsection           size   addr\n.text             1356      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1508",
+        "rebound": "rebound.obj  :\nsection           size   addr\n.text              928      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1080",
+        "receiver": "receiver.obj  :\nsection           size   addr\n.text              216      0\n.data                0      0\n.bss                 0      0\n.drectve            20      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal              388"
+      },
+      "sanitized": false,
+      "sha256": "8bd0cedb81a95e5803fafde7a64e566ffaa5be83cf0fc08656f546a4463872af",
+      "stack_frames": {
+        "cycle": [
+          "rb_cycle_reset\t0\tstatic",
+          "rb_cycle_restore\t32\tstatic",
+          "admissible\t0\tstatic",
+          "rb_cycle_step\t64\tstatic"
+        ],
+        "rebound": [
+          "rb_reset_v1\t0\tstatic",
+          "rb_restore_v1\t0\tstatic",
+          "rb_step_v1\t16\tstatic"
+        ],
+        "receiver": [
+          "rb_px_cycle\t64\tstatic"
+        ]
+      }
+    },
+    "arm64-ubsan": {
+      "binary": "arm64-ubsan.exe",
+      "emulated": false,
+      "sanitized": true,
+      "sha256": "d176b9009d950a944bcda4951c957b7850f03231aadc0b295c2922b8a59b8985"
+    },
+    "wasm": {
+      "arch": "arm64",
+      "binary": "cycle-private.wasm",
+      "node": "v24.13.1",
+      "sha256": "8aaa244287cd4243955eb4479ffd637683909bad3c34e956aefed89204d8abb9"
+    },
+    "x64": {
+      "binary": "x64.exe",
+      "emulated": true,
+      "object_sizes": {
+        "cycle": "cycle.obj  :\nsection           size   addr\n.text             1281      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1433",
+        "rebound": "rebound.obj  :\nsection           size   addr\n.text              940      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1092",
+        "receiver": "receiver.obj  :\nsection           size   addr\n.text              281      0\n.data                0      0\n.bss                 0      0\n.drectve            20      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal              453"
+      },
+      "sanitized": false,
+      "sha256": "fdbf5f77938415c97abde2be76ca037cca254dd265d965518d6315c13bc30c92",
+      "stack_frames": {
+        "cycle": [
+          "rb_cycle_reset\t0\tstatic",
+          "rb_cycle_restore\t56\tstatic",
+          "admissible\t24\tstatic",
+          "rb_cycle_step\t104\tstatic"
+        ],
+        "rebound": [
+          "rb_reset_v1\t0\tstatic",
+          "rb_restore_v1\t0\tstatic",
+          "rb_step_v1\t104\tstatic"
+        ],
+        "receiver": [
+          "rb_px_cycle\t104\tstatic"
+        ]
+      }
+    },
+    "x64-ubsan": {
+      "binary": "x64-ubsan.exe",
+      "emulated": true,
+      "sanitized": true,
+      "sha256": "2f5638d8b0f23f4f7a303a2b50d2f2341df3e5ce00864f31980f4d76fc18e166"
+    }
+  },
+  "host": {
+    "cpu_count": 8,
+    "free_bytes": 9167409152,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 132386816,
+    "power": true,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-23T07:19:55+00:00"
+  },
+  "machine": {
+    "os": "arm64",
+    "python_target": "win-amd64",
+    "wow_machine": "unspecified"
+  },
+  "native_restores_each_step": true,
+  "panels": {
+    "confirm": {
+      "batches": [
+        {
+          "elapsed": {
+            "arm64": 2.276042099999813,
+            "arm64-ubsan": 3.493397499999901,
+            "wasm": 2.603863199999978,
+            "x64": 3.0097685999999158,
+            "x64-ubsan": 5.351241300000083
+          },
+          "new_episodes": 2464,
+          "new_ticks": 105802,
+          "new_turns": 54,
+          "sha256": "fced671e602211d24d67abdd8a922f95e2f192dba3553d5b1bed63ffaa966714",
+          "start": 0
+        },
+        {
+          "elapsed": {
+            "arm64": 2.217126700000108,
+            "arm64-ubsan": 4.0562927000000855,
+            "wasm": 2.8159206999998787,
+            "x64": 3.4491751999998996,
+            "x64-ubsan": 6.1395330000000286
+          },
+          "new_episodes": 2512,
+          "new_ticks": 109313,
+          "new_turns": 39,
+          "sha256": "c70b8e4738cc08c86b26cb78dc09161a8035d04953b563b5a0866d4773f958c6",
+          "start": 16
+        },
+        {
+          "elapsed": {
+            "arm64": 2.307074099999909,
+            "arm64-ubsan": 4.08398810000017,
+            "wasm": 2.6584331999999904,
+            "x64": 3.089565499999935,
+            "x64-ubsan": 5.54413680000016
+          },
+          "new_episodes": 2536,
+          "new_ticks": 109671,
+          "new_turns": 48,
+          "sha256": "7ad1e68c882c3c5862d3456ccd27a652a52d70a4cbceefde06bf69b9f025ea24",
+          "start": 32
+        },
+        {
+          "elapsed": {
+            "arm64": 2.001493400000072,
+            "arm64-ubsan": 2.642549800000097,
+            "wasm": 2.2837661999999455,
+            "x64": 2.3191503999998986,
+            "x64-ubsan": 3.6445510000000922
+          },
+          "new_episodes": 2644,
+          "new_ticks": 114018,
+          "new_turns": 42,
+          "sha256": "a0dbede42db80d6463a0db416cde20dae12e15eabf8a138d201bdc8ae1f400c7",
+          "start": 48
+        },
+        {
+          "elapsed": {
+            "arm64": 1.6492177000000083,
+            "arm64-ubsan": 2.5403510999999526,
+            "wasm": 2.287699900000007,
+            "x64": 2.197466899999881,
+            "x64-ubsan": 4.272566700000198
+          },
+          "new_episodes": 2524,
+          "new_ticks": 108030,
+          "new_turns": 25,
+          "sha256": "883eee153760caf512fb86e59b21ea9765bddc2eedbd1e45eb0123bff90fd461",
+          "start": 64
+        },
+        {
+          "elapsed": {
+            "arm64": 1.7512845000001107,
+            "arm64-ubsan": 2.5367661000000226,
+            "wasm": 2.4915269999999055,
+            "x64": 2.1679685999999947,
+            "x64-ubsan": 3.5299150000000736
+          },
+          "new_episodes": 2488,
+          "new_ticks": 105796,
+          "new_turns": 34,
+          "sha256": "b2fe5d2954635d854368f67f06e0635e6c1daa27e765ffac829e74ac8fa08e6c",
+          "start": 80
+        },
+        {
+          "elapsed": {
+            "arm64": 2.185086100000035,
+            "arm64-ubsan": 2.665362899999991,
+            "wasm": 1.6266100000000279,
+            "x64": 2.191946299999927,
+            "x64-ubsan": 3.925394600000118
+          },
+          "new_episodes": 2400,
+          "new_ticks": 104145,
+          "new_turns": 37,
+          "sha256": "b8a8056fcb64238de75697113c17c6679ee526ee4357cabe2dfd8cbdeada7cbb",
+          "start": 96
+        },
+        {
+          "elapsed": {
+            "arm64": 1.8539891000000353,
+            "arm64-ubsan": 2.8475877999999284,
+            "wasm": 2.433397600000035,
+            "x64": 2.4545409999998355,
+            "x64-ubsan": 3.9608918999999787
+          },
+          "new_episodes": 2496,
+          "new_ticks": 109833,
+          "new_turns": 27,
+          "sha256": "9a1a2779cb47cf747bf9be2a77331b29ccf1e9cd3004e21fd924954cd8b4121d",
+          "start": 112
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1163996000000225,
+            "arm64-ubsan": 3.3995577999999114,
+            "wasm": 2.5116771999998946,
+            "x64": 2.940377099999978,
+            "x64-ubsan": 4.915836399999989
+          },
+          "new_episodes": 2516,
+          "new_ticks": 109842,
+          "new_turns": 25,
+          "sha256": "8cb68a9d6f61318ec41b75040a263a727eb1f8351ead18cdc4fbb816413e986c",
+          "start": 128
+        },
+        {
+          "elapsed": {
+            "arm64": 2.067372299999988,
+            "arm64-ubsan": 3.3807078000002093,
+            "wasm": 2.448759999999993,
+            "x64": 2.9925278999999136,
+            "x64-ubsan": 4.605496499999845
+          },
+          "new_episodes": 2492,
+          "new_ticks": 106959,
+          "new_turns": 29,
+          "sha256": "02a8717e329b86d48546b53321f26531d4e40449e0a37a6d7e2ffdf44244b9f8",
+          "start": 144
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1672304999999596,
+            "arm64-ubsan": 3.5137661999999636,
+            "wasm": 3.5998845999999958,
+            "x64": 3.2999863000000005,
+            "x64-ubsan": 5.374317799999972
+          },
+          "new_episodes": 2472,
+          "new_ticks": 106778,
+          "new_turns": 38,
+          "sha256": "5600a362b3d9eb88699080093eb4b3f1be00ab852e030f614a994a840f6cdd77",
+          "start": 160
+        },
+        {
+          "elapsed": {
+            "arm64": 2.8937721000002057,
+            "arm64-ubsan": 3.565113399999973,
+            "wasm": 2.5499591999998756,
+            "x64": 3.0610300999999254,
+            "x64-ubsan": 4.757729700000027
+          },
+          "new_episodes": 2532,
+          "new_ticks": 108988,
+          "new_turns": 46,
+          "sha256": "0f6b88d2b616603a59e17eb9bb2708516b2f1c98bace99cc229d26528fb393c1",
+          "start": 176
+        },
+        {
+          "elapsed": {
+            "arm64": 2.2512249000001248,
+            "arm64-ubsan": 3.751659600000039,
+            "wasm": 2.5532762000000275,
+            "x64": 3.0355904000000464,
+            "x64-ubsan": 4.91208759999995
+          },
+          "new_episodes": 2600,
+          "new_ticks": 111858,
+          "new_turns": 36,
+          "sha256": "6efaf8a531059759e91a10c7d08269d6c080dacba94575bb09efe9f7b878b17f",
+          "start": 192
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1322843000000375,
+            "arm64-ubsan": 3.3696858000000702,
+            "wasm": 2.4392700000000787,
+            "x64": 3.1955052999999225,
+            "x64-ubsan": 4.714559599999802
+          },
+          "new_episodes": 2464,
+          "new_ticks": 105613,
+          "new_turns": 32,
+          "sha256": "9e158c15dd02fd22c07bf05ee905509fe2946bc93cf7bcd66f7f929c0428d413",
+          "start": 208
+        },
+        {
+          "elapsed": {
+            "arm64": 2.496238000000176,
+            "arm64-ubsan": 3.699991100000034,
+            "wasm": 2.49932560000002,
+            "x64": 3.038908499999934,
+            "x64-ubsan": 4.996653900000183
+          },
+          "new_episodes": 2548,
+          "new_ticks": 111207,
+          "new_turns": 37,
+          "sha256": "070eaad52e78b3f09602561b6c01a7779c39fc0c505bdea78f672361328a0e59",
+          "start": 224
+        },
+        {
+          "elapsed": {
+            "arm64": 2.5434885999998187,
+            "arm64-ubsan": 3.886681600000202,
+            "wasm": 2.540401299999985,
+            "x64": 2.885724600000003,
+            "x64-ubsan": 5.065999899999952
+          },
+          "new_episodes": 2468,
+          "new_ticks": 107645,
+          "new_turns": 22,
+          "sha256": "c29ab48b02851c0f8e245a48e752612060086dca95633b8824af3787e34ad26f",
+          "start": 240
+        },
+        {
+          "elapsed": {
+            "arm64": 2.243506699999898,
+            "arm64-ubsan": 3.683158100000128,
+            "wasm": 2.6870011000000886,
+            "x64": 3.322863899999902,
+            "x64-ubsan": 5.47560569999996
+          },
+          "new_episodes": 2532,
+          "new_ticks": 113255,
+          "new_turns": 25,
+          "sha256": "5e90bb8ea32189c6e3ff7e93f5131f4bab662ec62161402a014b6f6ffcf78098",
+          "start": 256
+        },
+        {
+          "elapsed": {
+            "arm64": 2.140814199999795,
+            "arm64-ubsan": 3.360023299999966,
+            "wasm": 2.50273059999995,
+            "x64": 2.8858646000001045,
+            "x64-ubsan": 4.714376000000129
+          },
+          "new_episodes": 2448,
+          "new_ticks": 108728,
+          "new_turns": 42,
+          "sha256": "a0981b6bf8c865db4882efab0ce4386274f64b1e2682e10ed7b5083de19b86ab",
+          "start": 272
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1684927000001153,
+            "arm64-ubsan": 3.4357467999998335,
+            "wasm": 2.463769399999819,
+            "x64": 2.9211861000001136,
+            "x64-ubsan": 4.835119599999871
+          },
+          "new_episodes": 2484,
+          "new_ticks": 107878,
+          "new_turns": 29,
+          "sha256": "5c85733c459e87f644578a2d663f8fb17bf8d91f557b9f1cb8ea1b321437b7d1",
+          "start": 288
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1119456000001264,
+            "arm64-ubsan": 3.2492207000000235,
+            "wasm": 2.468482099999619,
+            "x64": 3.1442407999998068,
+            "x64-ubsan": 4.479206099999828
+          },
+          "new_episodes": 2384,
+          "new_ticks": 103135,
+          "new_turns": 39,
+          "sha256": "b7826efefe355558114e3337b8aaffa7140073bb4832edb329dc0d24d78acabd",
+          "start": 304
+        },
+        {
+          "elapsed": {
+            "arm64": 2.264017099999819,
+            "arm64-ubsan": 3.582187299999987,
+            "wasm": 2.470483999999942,
+            "x64": 2.9479808999999477,
+            "x64-ubsan": 5.040619900000365
+          },
+          "new_episodes": 2452,
+          "new_ticks": 107767,
+          "new_turns": 32,
+          "sha256": "5bbef9c96cc677ec397a28c8d4a3a90ab996df7aec3f42cee237782e4e51d175",
+          "start": 320
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1150785999998334,
+            "arm64-ubsan": 3.324776099999781,
+            "wasm": 2.6549286999998003,
+            "x64": 3.233654900000147,
+            "x64-ubsan": 4.70721100000037
+          },
+          "new_episodes": 2512,
+          "new_ticks": 106562,
+          "new_turns": 40,
+          "sha256": "0ff5df3a8f0ef08306fe93fb10e17d59ff188c6ba01ece9bc613203fa2a3f1b5",
+          "start": 336
+        },
+        {
+          "elapsed": {
+            "arm64": 2.203773700000056,
+            "arm64-ubsan": 3.3890501999999287,
+            "wasm": 2.4503138000000035,
+            "x64": 3.2925474000003305,
+            "x64-ubsan": 4.694301799999721
+          },
+          "new_episodes": 2448,
+          "new_ticks": 106856,
+          "new_turns": 48,
+          "sha256": "d4b9eb0616e1bfd452a7730a2519e6623163b317644f1c0b84fb2861f2a4f6a4",
+          "start": 352
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1589814999997543,
+            "arm64-ubsan": 3.6448927000001277,
+            "wasm": 1.9941862000000583,
+            "x64": 3.113106499999958,
+            "x64-ubsan": 4.624937500000215
+          },
+          "new_episodes": 2468,
+          "new_ticks": 109553,
+          "new_turns": 43,
+          "sha256": "0e9c0f16ff56921e61d9e09881c03a872b578361f37b342609c73ed42470e663",
+          "start": 368
+        },
+        {
+          "elapsed": {
+            "arm64": 1.8806540000000496,
+            "arm64-ubsan": 2.8971824000000197,
+            "wasm": 2.1932910000000447,
+            "x64": 2.910832600000049,
+            "x64-ubsan": 4.106939499999953
+          },
+          "new_episodes": 2648,
+          "new_ticks": 117699,
+          "new_turns": 57,
+          "sha256": "9e2389768e63a86be003ff5923a1fadfc307672d86cd9213393412f04ab0131c",
+          "start": 384
+        },
+        {
+          "elapsed": {
+            "arm64": 1.8068106000000625,
+            "arm64-ubsan": 2.753923400000076,
+            "wasm": 2.4996484999996937,
+            "x64": 2.345765599999595,
+            "x64-ubsan": 4.618088599999737
+          },
+          "new_episodes": 2452,
+          "new_ticks": 106867,
+          "new_turns": 34,
+          "sha256": "41fd825ec0c390092b17cc147d4516f5e379811a6644655223d1263ecfa48e8e",
+          "start": 400
+        },
+        {
+          "elapsed": {
+            "arm64": 2.1706238000001576,
+            "arm64-ubsan": 3.5130592000000433,
+            "wasm": 2.5036537000000862,
+            "x64": 2.95099590000018,
+            "x64-ubsan": 5.3240310999999565
+          },
+          "new_episodes": 2552,
+          "new_ticks": 112118,
+          "new_turns": 43,
+          "sha256": "287d408ff5b4601ed78b3b189e6cf7f84760baaf56f5f18c4012685fbc2e90b9",
+          "start": 416
+        },
+        {
+          "elapsed": {
+            "arm64": 2.094629800000348,
+            "arm64-ubsan": 3.153845799999999,
+            "wasm": 2.0417570999998134,
+            "x64": 2.8984965999998167,
+            "x64-ubsan": 4.514339800000016
+          },
+          "new_episodes": 2388,
+          "new_ticks": 105854,
+          "new_turns": 49,
+          "sha256": "9990f1d38411cac560de96d1d5c78748443abda4692fb31d5459bbabf4318ef0",
+          "start": 432
+        },
+        {
+          "elapsed": {
+            "arm64": 1.800482600000123,
+            "arm64-ubsan": 2.821746399999938,
+            "wasm": 2.0995277000001806,
+            "x64": 2.496911600000203,
+            "x64-ubsan": 3.95819019999999
+          },
+          "new_episodes": 2524,
+          "new_ticks": 110608,
+          "new_turns": 36,
+          "sha256": "41b4576b45256ad94a0ccfd14de38490fbf9ce879bc8994ab8e4fc59379fd23f",
+          "start": 448
+        }
+      ],
+      "new_episodes": 72448,
+      "new_ticks": 3152378,
+      "new_turns": 1088,
+      "seal": "7bd3c759041f9914ab454eeeb767bb9d8ea245b7b611910a3e1ade81ac80667a"
+    },
+    "repeat": {
+      "batches": [
+        {
+          "elapsed": {
+            "arm64": 1.671811499999876,
+            "arm64-ubsan": 2.7159630999999536,
+            "wasm": 1.7576344999997673,
+            "x64": 2.2434159999997974,
+            "x64-ubsan": 2.9948045000001002
+          },
+          "new_episodes": 2468,
+          "new_ticks": 106765,
+          "new_turns": 39,
+          "sha256": "7a0ae7be1b5af5a4702c2db65ddb43f44b1fa8a0887699ed5b8cda2bc61fb9de",
+          "start": 0
+        },
+        {
+          "elapsed": {
+            "arm64": 1.6555811999996877,
+            "arm64-ubsan": 1.8008576000001995,
+            "wasm": 1.3043109000000186,
+            "x64": 1.7526144000003114,
+            "x64-ubsan": 3.7293517999996766
+          },
+          "new_episodes": 2536,
+          "new_ticks": 114589,
+          "new_turns": 45,
+          "sha256": "62126e6a110a081988fa7dc48fa2a1253a051e468f2872ec254f67c900f917a0",
+          "start": 16
+        },
+        {
+          "elapsed": {
+            "arm64": 1.212150699999711,
+            "arm64-ubsan": 1.9751534000001811,
+            "wasm": 1.7383463999999549,
+            "x64": 1.882435799999712,
+            "x64-ubsan": 2.4796329000000696
+          },
+          "new_episodes": 2484,
+          "new_ticks": 109067,
+          "new_turns": 24,
+          "sha256": "0d228e025319a90be26b9b4a7b396a6b002a31ec7c12493e3eeb17bf7b90b12e",
+          "start": 32
+        },
+        {
+          "elapsed": {
+            "arm64": 1.0667665000000852,
+            "arm64-ubsan": 1.8237836999996944,
+            "wasm": 1.3529082000000017,
+            "x64": 1.7689996999997675,
+            "x64-ubsan": 3.2132002000003013
+          },
+          "new_episodes": 2424,
+          "new_ticks": 108765,
+          "new_turns": 39,
+          "sha256": "f4efd113e06971cd4ad767abf4e1d1d1c651003e1cfa19e8e7c36c808c7a3357",
+          "start": 48
+        },
+        {
+          "elapsed": {
+            "arm64": 1.2243287999999666,
+            "arm64-ubsan": 2.073776600000201,
+            "wasm": 1.6823575999997047,
+            "x64": 1.8667279999999664,
+            "x64-ubsan": 2.7772116000001006
+          },
+          "new_episodes": 2536,
+          "new_ticks": 115583,
+          "new_turns": 36,
+          "sha256": "722e9090fcd90ccbea951b6058b6568f3bdcf5b852747ee59a91a8b16a6bf211",
+          "start": 64
+        },
+        {
+          "elapsed": {
+            "arm64": 1.3557805000000371,
+            "arm64-ubsan": 2.0370060999998714,
+            "wasm": 2.1853353999999854,
+            "x64": 2.848818300000403,
+            "x64-ubsan": 4.403165899999749
+          },
+          "new_episodes": 2516,
+          "new_ticks": 113582,
+          "new_turns": 53,
+          "sha256": "71e1d972ded0a9a67f1a743686c98c434399d2a1d460cf2fce166f8e074e68a6",
+          "start": 80
+        },
+        {
+          "elapsed": {
+            "arm64": 1.4698354000001927,
+            "arm64-ubsan": 1.985262000000148,
+            "wasm": 1.3878566000003048,
+            "x64": 1.734627900000305,
+            "x64-ubsan": 2.809386999999788
+          },
+          "new_episodes": 2424,
+          "new_ticks": 109038,
+          "new_turns": 36,
+          "sha256": "e61b8cf0965e21014555e8306b41597cd5b0b51973c77aff74cc6df1b5c71b75",
+          "start": 96
+        },
+        {
+          "elapsed": {
+            "arm64": 1.4875993999999082,
+            "arm64-ubsan": 2.349157699999978,
+            "wasm": 1.354794000000311,
+            "x64": 2.2121068000001287,
+            "x64-ubsan": 3.119145600000138
+          },
+          "new_episodes": 2560,
+          "new_ticks": 116787,
+          "new_turns": 56,
+          "sha256": "b66073baa72e849e4bb7f19dfd5013584f3c45a37b407f7afb67e2eaa6838564",
+          "start": 112
+        },
+        {
+          "elapsed": {
+            "arm64": 1.4151811000001544,
+            "arm64-ubsan": 2.508924499999921,
+            "wasm": 1.2972163999997974,
+            "x64": 1.7325152000003072,
+            "x64-ubsan": 2.43898820000004
+          },
+          "new_episodes": 2464,
+          "new_ticks": 110204,
+          "new_turns": 42,
+          "sha256": "35dd4bc1dacef68de929a8925e6d269bccc3d531a69da7d1f2130ee16202d282",
+          "start": 128
+        },
+        {
+          "elapsed": {
+            "arm64": 1.5857120999999097,
+            "arm64-ubsan": 2.1757486000001336,
+            "wasm": 1.4435805999996774,
+            "x64": 1.8823357999999644,
+            "x64-ubsan": 2.79962549999982
+          },
+          "new_episodes": 2520,
+          "new_ticks": 114132,
+          "new_turns": 47,
+          "sha256": "1179403d564462e92b8912ca0c8e37a3d601c9a6d56473ccf033ca75d8846d62",
+          "start": 144
+        },
+        {
+          "elapsed": {
+            "arm64": 1.066130300000168,
+            "arm64-ubsan": 1.968439799999942,
+            "wasm": 1.3280224999998609,
+            "x64": 1.5714757000000645,
+            "x64-ubsan": 2.4630976999997074
+          },
+          "new_episodes": 2504,
+          "new_ticks": 112198,
+          "new_turns": 36,
+          "sha256": "9013ee684a77bf6ca1fdca0431e6f4892898d025d59a32d9fe238ae3334b02ce",
+          "start": 160
+        },
+        {
+          "elapsed": {
+            "arm64": 1.2239141000000018,
+            "arm64-ubsan": 1.9879123000000618,
+            "wasm": 1.335000300000047,
+            "x64": 1.97116189999997,
+            "x64-ubsan": 2.5060763000001316
+          },
+          "new_episodes": 2384,
+          "new_ticks": 107305,
+          "new_turns": 51,
+          "sha256": "02ce71c81db12fcb4ac0bb3248e36acb2ee4eea6a40d5ca594acc9d095c24672",
+          "start": 176
+        },
+        {
+          "elapsed": {
+            "arm64": 1.3706499999998414,
+            "arm64-ubsan": 1.8190788000001703,
+            "wasm": 1.4006368999998813,
+            "x64": 1.6827152000000751,
+            "x64-ubsan": 2.650164499999846
+          },
+          "new_episodes": 2536,
+          "new_ticks": 114069,
+          "new_turns": 46,
+          "sha256": "2f73be79ffc229dba0fe34c80c888eb1169fe65e98c8ad9f2b0ae79658542930",
+          "start": 192
+        },
+        {
+          "elapsed": {
+            "arm64": 1.3373851000001196,
+            "arm64-ubsan": 2.0415055999997094,
+            "wasm": 1.3481065000000854,
+            "x64": 2.0713559999999234,
+            "x64-ubsan": 3.060270400000263
+          },
+          "new_episodes": 2628,
+          "new_ticks": 121813,
+          "new_turns": 45,
+          "sha256": "1b5bd4fe38cd16df473c536ccfbd66f2ac9d52c2e9535cee0efe4408abcf738c",
+          "start": 208
+        },
+        {
+          "elapsed": {
+            "arm64": 1.2360944000001837,
+            "arm64-ubsan": 1.959748899999795,
+            "wasm": 1.411219500000243,
+            "x64": 1.6440535000001546,
+            "x64-ubsan": 2.613769599999614
+          },
+          "new_episodes": 2372,
+          "new_ticks": 108041,
+          "new_turns": 63,
+          "sha256": "e62d2367fccfa18321d4e2a2cc77cead5e78a4c0abff6600fbd4a5ad64120c65",
+          "start": 224
+        },
+        {
+          "elapsed": {
+            "arm64": 1.3082526999996844,
+            "arm64-ubsan": 1.917251700000179,
+            "wasm": 1.2511327000001984,
+            "x64": 1.5563049000002138,
+            "x64-ubsan": 2.8027658999999403
+          },
+          "new_episodes": 2492,
+          "new_ticks": 111080,
+          "new_turns": 38,
+          "sha256": "91ed49a2a02c996754dcaa22c60f418acebae71e443685b9a650beb3bd532e92",
+          "start": 240
+        },
+        {
+          "elapsed": {
+            "arm64": 1.2757931000001008,
+            "arm64-ubsan": 1.9913047000000006,
+            "wasm": 1.4700242000003527,
+            "x64": 1.5578371999999945,
+            "x64-ubsan": 2.8103046000001086
+          },
+          "new_episodes": 2528,
+          "new_ticks": 111792,
+          "new_turns": 49,
+          "sha256": "b2c3bbfdf742ccb7f4ed35f3cf06698ecc75640d00bbdb1ff2870acd6f9bc2c8",
+          "start": 256
+        },
+        {
+          "elapsed": {
+            "arm64": 1.2366164000000026,
+            "arm64-ubsan": 1.9233138999998118,
+            "wasm": 1.6016621000003397,
+            "x64": 1.9654522999999244,
+            "x64-ubsan": 2.973735399999896
+          },
+          "new_episodes": 2488,
+          "new_ticks": 111922,
+          "new_turns": 58,
+          "sha256": "da472a388e4196c9453eea36e7a7f969aaa6824c4aee1b322a162225847e79cf",
+          "start": 272
+        },
+        {
+          "elapsed": {
+            "arm64": 1.2579999999998108,
+            "arm64-ubsan": 2.108624200000122,
+            "wasm": 1.4228112999999212,
+            "x64": 1.7288908000000447,
+            "x64-ubsan": 2.915870199999972
+          },
+          "new_episodes": 2504,
+          "new_ticks": 113526,
+          "new_turns": 62,
+          "sha256": "44cccfaa7b5c60dec569c72869afe21dfbd7026a7e05aafc38a964e65d82f1f1",
+          "start": 288
+        },
+        {
+          "elapsed": {
+            "arm64": 1.275161399999888,
+            "arm64-ubsan": 2.105970300000081,
+            "wasm": 1.6075365000001511,
+            "x64": 1.5501181999998153,
+            "x64-ubsan": 2.610555199999908
+          },
+          "new_episodes": 2516,
+          "new_ticks": 114093,
+          "new_turns": 45,
+          "sha256": "b90d80435e22e6c9bb97928f46d63323d195dc0d19b68e680384b3b18932a26b",
+          "start": 304
+        },
+        {
+          "elapsed": {
+            "arm64": 1.3428627000002962,
+            "arm64-ubsan": 2.1377422999999,
+            "wasm": 1.409034199999951,
+            "x64": 2.001898500000152,
+            "x64-ubsan": 2.815049799999997
+          },
+          "new_episodes": 2484,
+          "new_ticks": 109755,
+          "new_turns": 42,
+          "sha256": "5fbda767d6a49595c732a2efaabf5991445cf4f9fed44c9b3d20661f3b833c74",
+          "start": 320
+        },
+        {
+          "elapsed": {
+            "arm64": 1.360407099999975,
+            "arm64-ubsan": 1.8032052000003205,
+            "wasm": 1.5063412999998036,
+            "x64": 1.6963016999998217,
+            "x64-ubsan": 2.9386312999999973
+          },
+          "new_episodes": 2524,
+          "new_ticks": 112725,
+          "new_turns": 46,
+          "sha256": "cc42d795f1be20339472df65b707e7b41cc536d5854185b0a81232defc8bcb4c",
+          "start": 336
+        },
+        {
+          "elapsed": {
+            "arm64": 1.1523870999999417,
+            "arm64-ubsan": 1.970611100000042,
+            "wasm": 1.1993459000000257,
+            "x64": 1.5451261000002887,
+            "x64-ubsan": 2.4320952000002762
+          },
+          "new_episodes": 2532,
+          "new_ticks": 112614,
+          "new_turns": 43,
+          "sha256": "b56b790c3b81286ad9dcf822b8708973493a4ccc46ea1cec452b6ec2b379e8f4",
+          "start": 352
+        },
+        {
+          "elapsed": {
+            "arm64": 1.0867788000000473,
+            "arm64-ubsan": 1.8681354000000283,
+            "wasm": 1.6475519000000531,
+            "x64": 1.604559700000209,
+            "x64-ubsan": 2.712200400000256
+          },
+          "new_episodes": 2496,
+          "new_ticks": 112728,
+          "new_turns": 49,
+          "sha256": "749db428a029590d82c33f497b702f7e5119e77f51b0a1b8d7584f796b83783c",
+          "start": 368
+        },
+        {
+          "elapsed": {
+            "arm64": 1.3612272000000303,
+            "arm64-ubsan": 1.8502579999999398,
+            "wasm": 1.1736532999998417,
+            "x64": 1.941066999999748,
+            "x64-ubsan": 2.659591999999975
+          },
+          "new_episodes": 2536,
+          "new_ticks": 114638,
+          "new_turns": 51,
+          "sha256": "42d8838cd3df569bb5635a182584e8061d98bb95bae3782f2437734ed1c8850b",
+          "start": 384
+        },
+        {
+          "elapsed": {
+            "arm64": 1.0071029000000635,
+            "arm64-ubsan": 1.565442300000086,
+            "wasm": 1.2266122000000905,
+            "x64": 1.3531815999999708,
+            "x64-ubsan": 2.1837648999999146
+          },
+          "new_episodes": 2480,
+          "new_ticks": 109505,
+          "new_turns": 48,
+          "sha256": "5d5735f60f521279b5d92b420ae2183adb713339eecdbc8a1913cb3d882ad4b6",
+          "start": 400
+        },
+        {
+          "elapsed": {
+            "arm64": 1.171512299999904,
+            "arm64-ubsan": 1.8956163000002562,
+            "wasm": 1.3098870999997416,
+            "x64": 1.5597548999999162,
+            "x64-ubsan": 2.541289499999948
+          },
+          "new_episodes": 2448,
+          "new_ticks": 111366,
+          "new_turns": 67,
+          "sha256": "a2300595fc4e69ecce424bbffee6a99b8bd74d121acc4a8683ed20093bf7a51c",
+          "start": 416
+        },
+        {
+          "elapsed": {
+            "arm64": 1.4584509000001162,
+            "arm64-ubsan": 2.37618429999975,
+            "wasm": 1.3132660999999644,
+            "x64": 1.7553523999999925,
+            "x64-ubsan": 2.613428499999827
+          },
+          "new_episodes": 2600,
+          "new_ticks": 117856,
+          "new_turns": 61,
+          "sha256": "2442dd9112f6368451fc132276c125521baddfa2183030f32dc78d46ccc7fdba",
+          "start": 432
+        },
+        {
+          "elapsed": {
+            "arm64": 1.0300489000001107,
+            "arm64-ubsan": 1.6723095000002104,
+            "wasm": 1.1294544000002134,
+            "x64": 1.3398901000000478,
+            "x64-ubsan": 2.154000300000007
+          },
+          "new_episodes": 2464,
+          "new_ticks": 109331,
+          "new_turns": 45,
+          "sha256": "a4b5e8a9e4306e62a896f6fb65353cc149b6db02f532a6d22bdb943992581be5",
+          "start": 448
+        }
+      ],
+      "new_episodes": 72448,
+      "new_ticks": 3254869,
+      "new_turns": 1362,
+      "seal": "896202a9b1f6eace63243d44a371c475d2edba3d838ef8ffa87d02ca91bc9d95"
+    }
+  },
+  "sources": {
+    "adapter.c": "99b8e9709cb13481ace63339c998d4ab7efe666428d9400247a152da88e89fcc",
+    "adapter.h": "e23a7149086d0cc904409ef5679cd8c13323491c9e67d82060366a8ba7d51823",
+    "check.cjs": "a0613946ba33ca8e3d839a22bca81f252dbdb1d0a01a89a9d00f0f4f7c8e1bf3",
+    "conformance.py": "32b69fb131d91efb31ad8dbc799e06f6a4062d6846b07b898e10942a039c0a4a",
+    "cycle.c": "34fa4e5b9277719806cc80a80f3b4be0fe828cc73bb6d609b0f85cd0115cc23d",
+    "cycle.h": "9c39088250125e2e67d0820a97f7374670becd68d5250bea621f98c7085e0fdc",
+    "parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8",
+    "rebound.c": "d8ce882e753c5320757bcab837cc080f5e1e4b8f33e105f1f7f386cb76180a85",
+    "rebound.h": "6b05cd44de467b860259aa62d00ef6b1486126918cbe810705ea35fe72b455d5",
+    "receiver.c": "62b269e77154d02d4ce7abb6806a8fa12fe0ac1e35b27f527c5f30efc9a54e0d",
+    "receiver.h": "f835498d579faeaafd59e4d05e8e4753b4b845fd71fb91e48268e51740916b48",
+    "trial.py": "103bb4b8eca85ee50243c9895b534cd54d68244d0962fd5128b1b01671ea4ba4",
+    "verify.c": "d2c496ac988c06fa583c0eef26f6ce63ff4d7ac0784b2d60081bc7441627088d"
+  },
+  "state_bytes": 19,
+  "vector_sha256": "79cc68f784354455eefd19568be1ac4234f79845e44d4f5fe3bdd9a7ff903b28",
+  "vectors": {
+    "cycle": 32,
+    "invalid": 219,
+    "records": 14649,
+    "repeat": 9,
+    "spent": 3008,
+    "unknown": 1785,
+    "wait": 9596
+  }
+}

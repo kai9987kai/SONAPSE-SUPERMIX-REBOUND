@@ -1,0 +1,49 @@
+{
+  "groups": {
+    "all": {
+      "four_collected": 1290,
+      "fourth_on_last_move": 23,
+      "missed_timeouts": 1785,
+      "never_visible_after_fourth": 762,
+      "never_visible_anytime": 910,
+      "still_feasible": 966,
+      "too_late_at_fourth": 324,
+      "visible_after_fourth": 289,
+      "visible_before_fourth": 188,
+      "visible_in_time": 77,
+      "visible_only_too_late": 127
+    },
+    "column": {
+      "four_collected": 638,
+      "fourth_on_last_move": 12,
+      "missed_timeouts": 876,
+      "never_visible_after_fourth": 379,
+      "never_visible_anytime": 465,
+      "still_feasible": 467,
+      "too_late_at_fourth": 171,
+      "visible_after_fourth": 125,
+      "visible_before_fourth": 91,
+      "visible_in_time": 32,
+      "visible_only_too_late": 56
+    },
+    "row": {
+      "four_collected": 652,
+      "fourth_on_last_move": 11,
+      "missed_timeouts": 909,
+      "never_visible_after_fourth": 383,
+      "never_visible_anytime": 445,
+      "still_feasible": 499,
+      "too_late_at_fourth": 153,
+      "visible_after_fourth": 164,
+      "visible_before_fourth": 97,
+      "visible_in_time": 45,
+      "visible_only_too_late": 71
+    }
+  },
+  "median_fourth": 33.0,
+  "median_remaining_slack": 11.0,
+  "panel": "repeat",
+  "post_score": true,
+  "scope": "Static primary C0 timeouts with four pickups and neither guard firing. Fifth target selected by hindsight. No policy access or gate use.",
+  "seal": "896202a9b1f6eace63243d44a371c475d2edba3d838ef8ffa87d02ca91bc9d95"
+}

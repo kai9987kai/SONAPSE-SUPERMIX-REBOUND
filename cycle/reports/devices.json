@@ -1,0 +1,27 @@
+{
+  "device_list": "6ab5082e8ac78b60d67abe69d11d5b0aace2ab60a388a7cc025dcffebfacf44b",
+  "fresh_masks": 10272,
+  "joint_poses_and_orders": 16,
+  "panels": {
+    "confirm": {
+      "column": 512,
+      "ordinary": 1536,
+      "row": 512
+    },
+    "repeat": {
+      "column": 512,
+      "ordinary": 1536,
+      "row": 512
+    },
+    "smoke": {
+      "column": 4,
+      "ordinary": 8,
+      "row": 4
+    }
+  },
+  "published_pairs": 7094,
+  "published_radius": 2,
+  "rebound_pairs": 3736,
+  "rebound_radius": 4,
+  "retired_masks": 22169
+}

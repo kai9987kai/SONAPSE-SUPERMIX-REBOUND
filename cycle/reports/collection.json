@@ -1,0 +1,17 @@
+{
+  "inputs": 2,
+  "panel": "confirm",
+  "physical_hosts": 1,
+  "purpose": "Reassemble identical sealed files from disjoint local directories. No additional deployments or devices.",
+  "ranges": [
+    [
+      232,
+      464
+    ],
+    [
+      0,
+      232
+    ]
+  ],
+  "seal": "7bd3c759041f9914ab454eeeb767bb9d8ea245b7b611910a3e1ade81ac80667a"
+}

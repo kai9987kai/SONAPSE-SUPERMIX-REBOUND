@@ -1,0 +1,41 @@
+{
+  "arms": [
+    "M0",
+    "C0",
+    "C1",
+    "M1",
+    "C2",
+    "MX",
+    "CX",
+    "MY",
+    "CY"
+  ],
+  "design": "f0d05d1af99eca0a9b0cde74ee4669cbb86445e86f1c0c88cf067bb690584d6a",
+  "groups": 32,
+  "imported": "3a8dd6f65424def3ff7df334fa9614f8949c5db084586aece39e544e2b73f008",
+  "lock": null,
+  "name": "smoke",
+  "original": "16fe8bcb9ffe78378a9d8649cbc8db7d46b8dcf46bb6add9a705f090db36198b",
+  "schema": "rebound-cycle-1",
+  "shards": 1,
+  "sources": {
+    "bench/agent_run.py": "e21915c06fe363e84e7c4e2a19ecf4133e2ee3b1f105b77459f005aa06d7e796",
+    "bench/files.py": "2e73d3753024d978c69b0d8753da638d3df62e8e3427e24f54e8de73f5985ffb",
+    "bench/layout.py": "b4a8a0ed5fba23b356ad70f41d5245fc1890086cf2f1c245ccfe1dd29ef4a186",
+    "bench/shards.py": "38e94a6019b72200caf109ec933ecbd5337ca4cd74cb4c7c4c8cfcbccf75e95e",
+    "cycle/boards.py": "320ef5f97f897821fa74140587c3762e5d8a83cbfafa6aeb9961ea6cf7165686",
+    "cycle/common.py": "b3844067557a6bee95268201903c256a16a08747fb7e8275bdea3eabdf2cfee1",
+    "cycle/design.json": "f0d05d1af99eca0a9b0cde74ee4669cbb86445e86f1c0c88cf067bb690584d6a",
+    "cycle/guard.py": "dc17e083c244c042e5077c159f4caf4cf915a9bfccc496e94e4c87423d0e1475",
+    "cycle/lock.py": "461c9e10e6138a8d8a2d8d369aa9f99834441003c09e534f4abfc41856f1841d",
+    "cycle/policy.py": "edaf06a06857eb50b1be8aa9172d42232f0e1b9250a33c43d2cb389e3e320abc",
+    "cycle/runner.py": "73e6bb178b3fc7c7b7fc72cf1dff2df1ebfe1e4106fff5fc3a311c57b25b0259",
+    "cycle/trial.py": "103bb4b8eca85ee50243c9895b534cd54d68244d0962fd5128b1b01671ea4ba4",
+    "src/controller.py": "c1c873a0f74dbef5a695e05011b71cf1fd94fcaaf55a607d5dd300270bcdc251",
+    "src/guard.py": "cb2fc067b0962ea84b21d5cb80b83c5e1942e6c6b315217cdc47a391074b2380",
+    "src/vendor.py": "0eda71e0f14f79f7f66db9dd6a2b38211f3bba215acc4ea4be49afe1feebe072"
+  },
+  "split": "9c9432fa20205ceac9a46600155df72694903db476f3ed936bd16485c44176d3",
+  "threshold": 4,
+  "width": 32
+}

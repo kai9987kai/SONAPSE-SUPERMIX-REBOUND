@@ -1,0 +1,52 @@
+{
+  "architecture": "arm64",
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "flags": [
+    "--target=wasm32",
+    "-std=c99",
+    "-Oz",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wconversion",
+    "-Wshadow",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-nostdlib",
+    "-Wl,--no-entry,--strip-all,--export-memory,--export=__heap_base,--export=rb_cycle_reset,--export=rb_cycle_restore,--export=rb_cycle_step,-z,stack-size=4096,--initial-memory=65536,--max-memory=65536"
+  ],
+  "imports": 0,
+  "memory": 65536,
+  "node": "v24.13.1",
+  "panels": {
+    "confirm": {
+      "episodes": 72448,
+      "seal": "7bd3c759041f9914ab454eeeb767bb9d8ea245b7b611910a3e1ade81ac80667a",
+      "stream": "96ef1481b916a83bfa3480a1dfe9a539a3e3b0dd7b0b7196ecda2a51fadcce89",
+      "ticks": 3152378,
+      "turns": 1088
+    },
+    "repeat": {
+      "episodes": 72448,
+      "seal": "896202a9b1f6eace63243d44a371c475d2edba3d838ef8ffa87d02ca91bc9d95",
+      "stream": "805d5302b876021b760c9b7d2acf9bd6c226325cc2568b667f72590eeb9927d9",
+      "ticks": 3254869,
+      "turns": 1362
+    }
+  },
+  "sha256": "3b4e50ce93155931864d071684e6a2340ffafa8400224dca39e3884959a3f31a",
+  "size": 1867,
+  "source": {
+    "cycle/native/cycle.c": "34fa4e5b9277719806cc80a80f3b4be0fe828cc73bb6d609b0f85cd0115cc23d",
+    "cycle/native/cycle.h": "9c39088250125e2e67d0820a97f7374670becd68d5250bea621f98c7085e0fdc",
+    "cycle/native/guard-vectors.gz": "76f2a7b2880307954c09616843e9f8c369e1e01335199a37f6f90e1dcd6ebceb",
+    "cycle/native/portable.mjs": "b8b77e6effb07d4322c3cc43c302456f82b48217e38873ac40eb7c06a81daedb",
+    "cycle/native/test_portable.mjs": "13096f859b72fe281a08884fd759251353553957c27fb2e479609d0faabbb310",
+    "cycle/portable.py": "3e73ea110d4e35c7160169b306a12b3610340810e80c0a0729da0c1fbc232622",
+    "runtime/c99/rebound.c": "d8ce882e753c5320757bcab837cc080f5e1e4b8f33e105f1f7f386cb76180a85",
+    "runtime/c99/rebound.h": "6b05cd44de467b860259aa62d00ef6b1486126918cbe810705ea35fe72b455d5"
+  },
+  "state_bytes": 19,
+  "vector_sha256": "79cc68f784354455eefd19568be1ac4234f79845e44d4f5fe3bdd9a7ff903b28",
+  "vectors": 14649
+}

@@ -1,0 +1,29 @@
+{
+  "episodes": 468,
+  "index": 10,
+  "logical": "94290f5725f5a8a20891c914ba9cfd6072e92ee18e5a213c912e91d54fb23f26",
+  "new_episodes": 208,
+  "new_ticks": 9032,
+  "new_turns": 0,
+  "plan": "95471b930db21ebc7d68460ed0669c7993aeb58886d343c9e7d38486d5e9efff",
+  "range": [
+    320,
+    352
+  ],
+  "seconds": 10.93361030000051,
+  "sha256": "d1137edb86cb9d9edfba79ab9038a6450a299e6c068cb42a836cff998f3c79a7",
+  "system": {
+    "cpu_count": 8,
+    "free_bytes": 5535981568,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 61329408,
+    "power": true,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T20:51:26+00:00"
+  },
+  "ticks": 20322
+}

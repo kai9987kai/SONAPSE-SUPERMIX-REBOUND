@@ -1,0 +1,192 @@
+{
+  "continuations": 160,
+  "counts": {
+    "healthy": {
+      "CX": {
+        "actual": 6,
+        "additional_over_prior": 4,
+        "all_fail": 1,
+        "best": 8,
+        "best_forced_net": 4,
+        "first": 9,
+        "max_gain_with_deferral_pp": 0.09765625,
+        "n": 4096,
+        "net_fixed": 2,
+        "prior": 4
+      },
+      "MX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 4096,
+        "net_fixed": 0,
+        "prior": 0
+      }
+    },
+    "missing": {
+      "CX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 192,
+        "net_fixed": 0,
+        "prior": 0
+      },
+      "MX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 192,
+        "net_fixed": 0,
+        "prior": 0
+      }
+    },
+    "persistent": {
+      "CX": {
+        "actual": 3,
+        "additional_over_prior": 3,
+        "all_fail": 4,
+        "best": 4,
+        "best_forced_net": 3,
+        "first": 8,
+        "max_gain_with_deferral_pp": 0.1953125,
+        "n": 1536,
+        "net_fixed": 2,
+        "prior": 1
+      },
+      "MX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 0
+      }
+    },
+    "random": {
+      "CX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 0
+      },
+      "MX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 0
+      }
+    },
+    "scene": {
+      "CX": {
+        "actual": 2,
+        "additional_over_prior": 2,
+        "all_fail": 2,
+        "best": 3,
+        "best_forced_net": 2,
+        "first": 5,
+        "max_gain_with_deferral_pp": 0.13020833333333334,
+        "n": 1536,
+        "net_fixed": 1,
+        "prior": 1
+      },
+      "MX": {
+        "actual": 0,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 0,
+        "best_forced_net": 0,
+        "first": 0,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1536,
+        "net_fixed": 0,
+        "prior": 0
+      }
+    },
+    "structured": {
+      "CX": {
+        "actual": 3,
+        "additional_over_prior": 3,
+        "all_fail": 3,
+        "best": 3,
+        "best_forced_net": 3,
+        "first": 6,
+        "max_gain_with_deferral_pp": 0.03662109375,
+        "n": 8192,
+        "net_fixed": 3,
+        "prior": 0
+      },
+      "MX": {
+        "actual": 4,
+        "additional_over_prior": 4,
+        "all_fail": 2,
+        "best": 4,
+        "best_forced_net": 4,
+        "first": 6,
+        "max_gain_with_deferral_pp": 0.048828125,
+        "n": 8192,
+        "net_fixed": 4,
+        "prior": 0
+      }
+    },
+    "transfer": {
+      "CX": {
+        "actual": 3,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 3,
+        "best_forced_net": 0,
+        "first": 3,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1024,
+        "net_fixed": 0,
+        "prior": 3
+      },
+      "MX": {
+        "actual": 3,
+        "additional_over_prior": 0,
+        "all_fail": 0,
+        "best": 3,
+        "best_forced_net": 0,
+        "first": 3,
+        "max_gain_with_deferral_pp": 0.0,
+        "n": 1024,
+        "net_fixed": 0,
+        "prior": 3
+      }
+    }
+  },
+  "data": "7f70392274533f8bdd6eaafcebf57debb55b5d9f5cfe49daed65014b76d08d63",
+  "deployable": false,
+  "opportunities": 40,
+  "post_score": true,
+  "seal": "896202a9b1f6eace63243d44a371c475d2edba3d838ef8ffa87d02ca91bc9d95"
+}

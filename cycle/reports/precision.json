@@ -1,0 +1,171 @@
+{
+  "cutoff_z": 2.890511560691739,
+  "lower_tail": 0.0019230769230769232,
+  "panels": {
+    "confirm": {
+      "all_tie_adjusted_harm_pp": 1.4811332528766596,
+      "all_tie_healthy_harm_pp": 0.16946015991107788,
+      "assignments": 8192,
+      "devices": 1024,
+      "layouts_per_device": 8,
+      "scenarios": [
+        {
+          "design_effect": 1.0,
+          "discordance": 0.01,
+          "icc": 0.0,
+          "normal_80pct_sign_pp": 0.41234631361144286,
+          "normal_sign_power_if_one_pp": 0.9999999996373194,
+          "se_pp": 0.11048543456039805
+        },
+        {
+          "design_effect": 1.7000000000000002,
+          "discordance": 0.01,
+          "icc": 0.1,
+          "normal_80pct_sign_pp": 0.5376338158944328,
+          "normal_sign_power_if_one_pp": 0.9999745290555374,
+          "se_pp": 0.14405538214520136
+        },
+        {
+          "design_effect": 2.75,
+          "discordance": 0.01,
+          "icc": 0.25,
+          "normal_80pct_sign_pp": 0.6837990029676869,
+          "normal_sign_power_if_one_pp": 0.994877178732557,
+          "se_pp": 0.18321936561810273
+        },
+        {
+          "design_effect": 1.0,
+          "discordance": 0.03,
+          "icc": 0.0,
+          "normal_80pct_sign_pp": 0.7142047654887491,
+          "normal_sign_power_if_one_pp": 0.9902300279766635,
+          "se_pp": 0.19136638615493579
+        },
+        {
+          "design_effect": 1.7000000000000002,
+          "discordance": 0.03,
+          "icc": 0.1,
+          "normal_80pct_sign_pp": 0.9312090849962895,
+          "normal_sign_power_if_one_pp": 0.8680720704204994,
+          "se_pp": 0.24951124097923927
+        },
+        {
+          "design_effect": 2.75,
+          "discordance": 0.03,
+          "icc": 0.25,
+          "normal_80pct_sign_pp": 1.1843746153049752,
+          "normal_sign_power_if_one_pp": 0.602811308412497,
+          "se_pp": 0.3173452501810922
+        },
+        {
+          "design_effect": 1.0,
+          "discordance": 0.05,
+          "icc": 0.0,
+          "normal_80pct_sign_pp": 0.922034387506633,
+          "normal_sign_power_if_one_pp": 0.8764054562607293,
+          "se_pp": 0.24705294220065463
+        },
+        {
+          "design_effect": 1.7000000000000002,
+          "discordance": 0.05,
+          "icc": 0.1,
+          "normal_80pct_sign_pp": 1.202185759342559,
+          "normal_sign_power_if_one_pp": 0.584704807732477,
+          "se_pp": 0.3221176270013798
+        },
+        {
+          "design_effect": 2.75,
+          "discordance": 0.05,
+          "icc": 0.25,
+          "normal_80pct_sign_pp": 1.529021053582328,
+          "normal_sign_power_if_one_pp": 0.32648237661729573,
+          "se_pp": 0.40969095631646546
+        }
+      ],
+      "zero_opportunities_upper_pp": 0.3595940406834475
+    },
+    "repeat": {
+      "all_tie_adjusted_harm_pp": 1.4811332528766596,
+      "all_tie_healthy_harm_pp": 0.16946015991107788,
+      "assignments": 8192,
+      "devices": 1024,
+      "layouts_per_device": 8,
+      "scenarios": [
+        {
+          "design_effect": 1.0,
+          "discordance": 0.01,
+          "icc": 0.0,
+          "normal_80pct_sign_pp": 0.41234631361144286,
+          "normal_sign_power_if_one_pp": 0.9999999996373194,
+          "se_pp": 0.11048543456039805
+        },
+        {
+          "design_effect": 1.7000000000000002,
+          "discordance": 0.01,
+          "icc": 0.1,
+          "normal_80pct_sign_pp": 0.5376338158944328,
+          "normal_sign_power_if_one_pp": 0.9999745290555374,
+          "se_pp": 0.14405538214520136
+        },
+        {
+          "design_effect": 2.75,
+          "discordance": 0.01,
+          "icc": 0.25,
+          "normal_80pct_sign_pp": 0.6837990029676869,
+          "normal_sign_power_if_one_pp": 0.994877178732557,
+          "se_pp": 0.18321936561810273
+        },
+        {
+          "design_effect": 1.0,
+          "discordance": 0.03,
+          "icc": 0.0,
+          "normal_80pct_sign_pp": 0.7142047654887491,
+          "normal_sign_power_if_one_pp": 0.9902300279766635,
+          "se_pp": 0.19136638615493579
+        },
+        {
+          "design_effect": 1.7000000000000002,
+          "discordance": 0.03,
+          "icc": 0.1,
+          "normal_80pct_sign_pp": 0.9312090849962895,
+          "normal_sign_power_if_one_pp": 0.8680720704204994,
+          "se_pp": 0.24951124097923927
+        },
+        {
+          "design_effect": 2.75,
+          "discordance": 0.03,
+          "icc": 0.25,
+          "normal_80pct_sign_pp": 1.1843746153049752,
+          "normal_sign_power_if_one_pp": 0.602811308412497,
+          "se_pp": 0.3173452501810922
+        },
+        {
+          "design_effect": 1.0,
+          "discordance": 0.05,
+          "icc": 0.0,
+          "normal_80pct_sign_pp": 0.922034387506633,
+          "normal_sign_power_if_one_pp": 0.8764054562607293,
+          "se_pp": 0.24705294220065463
+        },
+        {
+          "design_effect": 1.7000000000000002,
+          "discordance": 0.05,
+          "icc": 0.1,
+          "normal_80pct_sign_pp": 1.202185759342559,
+          "normal_sign_power_if_one_pp": 0.584704807732477,
+          "se_pp": 0.3221176270013798
+        },
+        {
+          "design_effect": 2.75,
+          "discordance": 0.05,
+          "icc": 0.25,
+          "normal_80pct_sign_pp": 1.529021053582328,
+          "normal_sign_power_if_one_pp": 0.32648237661729573,
+          "se_pp": 0.40969095631646546
+        }
+      ],
+      "zero_opportunities_upper_pp": 0.3595940406834475
+    }
+  },
+  "scope": "Normal planning approximation for a positive sign only. No gate-power claim."
+}

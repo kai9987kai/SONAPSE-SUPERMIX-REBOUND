@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>REBOUND · Cycle study</title>
+<style><!--CSS--></style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M5 34V13L14 4H34V18L26 26H15M24 18L16 26L25 35" stroke="currentColor" stroke-width="5" fill="none"/></svg><div>REBOUND<small>SONAPSE × SUPERMIX</small></div></div>
+  <div class="hed">Cycle study</div>
+  <div class="tools">
+    <span id="check" role="status">Checking traces…</span>
+    <button id="browse" hidden>All turns</button>
+    <a id="jump" href="#results">Results ↓</a>
+    <button id="contrast" aria-pressed="false">Contrast</button>
+    <button id="save">Save</button>
+    <button id="load">Load</button><input type="file" accept=".json,application/json" id="file" hidden>
+  </div>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div><div class="eyebrow" id="origin"></div>
+    <h1 id="title">Detecting two-step loops</h1>
+    <p id="mission">Collect five crystals in 60 moves. Each guarded route can replace one command.</p></div>
+    <div class="choose">
+      <label>Case library<select id="case"></select></label>
+      <div class="buttons"><div class="modes"><button id="record" aria-pressed="true">Recorded</button><button id="live" aria-pressed="false" disabled>Live</button></div>
+      <button id="guide" aria-expanded="false">Quick guide</button></div>
+    </div>
+  </section>
+  <div id="lesson" hidden><strong>Try it in a minute</strong><ol><li>Load the historical case “The loop breaks” and choose <b>First split</b>. The two agents propose the same command. Which one changes it?</li><li>Hide the evaluator maps. Read the four sensor tiles from left to right. The receiver sees its previous command and a pickup flag. It never sees whether it moved.</li><li>Show the maps and choose <b>Outcome</b>. Try “A blocked exit” and compare the cost. Each agent has at most one recovery, even if it hits a wall.</li></ol></div>
+  <div class="toolbar">
+    <label>Controller <select id="base"><option value="C">Candidate</option><option value="M">Mapper</option></select></label>
+    <label>Compare with <select id="against"></select></label>
+    <div class="tools secondary"><label><input type="checkbox" id="maps" checked> Evaluator maps <span>· hidden from agents</span></label></div>
+  </div>
+  <div class="workspace">
+    <div class="compare">
+      <div class="boards">
+        <article id="before" class="board old"></article>
+        <article id="after" class="board new"></article>
+      </div>
+      <section class="transport">
+        <div class="scrub"><output id="counter" for="time"></output>
+          <div class="timeline"><input aria-label="Command number" id="time" type="range" min="1" max="60" value="1"><div id="pin" hidden></div></div>
+          <span id="max">60</span></div>
+        <div class="controls"><button id="home" title="Restart (Home)" aria-label="Restart">↤</button>
+          <button id="prev" title="Previous (Left arrow)" aria-label="Previous command">◀</button>
+          <button id="play" title="Play or pause (Space)">▶ Play</button>
+          <button id="next" title="Next (Right arrow)" aria-label="Next command">▶</button>
+          <select aria-label="Playback speed" id="speed"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
+          <button id="turn">Guard turn</button><button id="split" title="First different command">First split</button><button id="end">Outcome</button></div>
+        <p id="impact" hidden></p>
+      </section>
+    </div>
+    <aside><div class="aside-top"><div class="eyebrow">Guard evidence</div><span id="step"></span></div>
+      <h2 id="reason"></h2><div id="observations"></div>
+      <div id="obslegend"><span><i></i> Wall signal</span><span class="cyan">◆ Crystal</span><span>· Centre</span></div>
+      <div id="decision"></div>
+      <p id="explanation"></p>
+      <dl id="readout"></dl>
+    </aside>
+  </div>
+  <div id="edit" hidden>
+    <div class="tip">Live receiver · fixed sender packet. Click a map wall to open it for both agents.</div>
+    <button id="shuffle">Shuffle crystals</button><button id="undo">Reset edits</button>
+  </div>
+  <p id="notice" role="status" aria-live="polite"></p>
+  <section class="fork block" id="fork" hidden>
+    <div><div class="eyebrow">Evaluator only · after the run</div><h2 id="forktitle">What if it turned another way?</h2><p id="forknote"></p></div>
+    <div id="alternatives"></div>
+  </section>
+  <details class="block" id="catalogue" hidden>
+    <summary id="catalogueName">Cycle turns</summary>
+    <p>Every alternating-first turn on the two fresh panels. Each comparison uses the same controller with only the identical-frame rule. Select a case number to replay its decision.</p>
+    <div class="selectors">
+      <label>Panel<select id="eventPanel"><option value="">Both panels</option></select></label>
+      <label>Controller<select id="eventArm"><option value="">Both</option><option value="CX">Candidate · CX</option><option value="MX">Mapper · MX</option></select></label>
+      <label>Show<select id="eventType">
+        <option value="">All turns</option><option value="rescued">Rescued</option>
+        <option value="lost">Lost win</option><option value="finish">Both finished</option>
+        <option value="timeout">Both timed out</option><option value="forward">No physical return</option>
+        <option value="blocked">Blocked turn</option>
+      </select></label>
+      <output id="eventCount" aria-live="polite"></output>
+    </div>
+    <div id="eventRows" tabindex="0" role="region" aria-label="Matching cycle turns"></div>
+  </details>
+  <section class="block" id="results" hidden>
+    <div class="resultshead"><div><div class="eyebrow">Sealed study · offline results</div><h2>Did detecting cycles help?</h2></div>
+      <div class="selectors"><label>Panel<select id="panel"></select></label><label>Condition<select id="regime"></select></label></div>
+    </div>
+    <div id="highlights"></div>
+    <div id="pairs" aria-live="polite"></div>
+    <div id="resultsTable"></div>
+    <p id="detail"></p>
+    <details><summary>All statistical decisions</summary><div id="gates"></div></details>
+  </section>
+  <footer><span>19 bytes of guard state · one paid move · no collision signal</span><span id="identity"></span></footer>
+</main>
+<script type="application/json" id="payload"><!--DATA--></script>
+<script>const RAW=document.getElementById("payload").textContent; const DATA={...JSON.parse(RAW),...<!--META-->};</script>
+<script><!--ENGINE--></script>
+<script><!--PLAYER--></script>
+<script><!--SESSION--></script>
+</body>
+</html>

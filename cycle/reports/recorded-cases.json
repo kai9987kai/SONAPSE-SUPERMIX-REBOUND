@@ -1,0 +1,23 @@
+{
+  "decisions": 42897,
+  "historical": 3,
+  "html": "4d2e76aea474467975a90d51759f96de08dceadddcfe5505a382aa1a67cdb5b8",
+  "panels": {
+    "confirm": {
+      "arms": 486,
+      "cases": 54,
+      "conditions": 11,
+      "events": 83,
+      "gates": 13,
+      "seal": "7bd3c759041f9914ab454eeeb767bb9d8ea245b7b611910a3e1ade81ac80667a"
+    },
+    "repeat": {
+      "arms": 306,
+      "cases": 34,
+      "conditions": 11,
+      "events": 40,
+      "gates": 13,
+      "seal": "896202a9b1f6eace63243d44a371c475d2edba3d838ef8ffa87d02ca91bc9d95"
+    }
+  }
+}

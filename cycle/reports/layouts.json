@@ -1,0 +1,30 @@
+{
+  "fresh": 59456,
+  "panels": {
+    "confirm": {
+      "cluster_sizes": {
+        "1": 5632,
+        "9": 1024
+      },
+      "groups": 14848
+    },
+    "repeat": {
+      "cluster_sizes": {
+        "1": 5632,
+        "9": 1024
+      },
+      "groups": 14848
+    },
+    "smoke": {
+      "cluster_sizes": {
+        "1": 16,
+        "2": 8
+      },
+      "groups": 32
+    }
+  },
+  "poses": 8,
+  "radius": 2,
+  "retired": 62480,
+  "rosters": "3f47e44bcecbcbacb24b2609a14988177ec77e437580255cfa3678eb3180838a"
+}

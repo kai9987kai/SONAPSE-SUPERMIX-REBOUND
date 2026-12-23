@@ -1,0 +1,178 @@
+{
+  "schema": "rebound-cycle-1",
+  "parent": "ef9947cf42947e47334ddb45980a1fade03653f1",
+  "parent_lock": "16fe8bcb9ffe78378a9d8649cbc8db7d46b8dcf46bb6add9a705f090db36198b",
+  "arms": [
+    "M0",
+    "C0",
+    "C1",
+    "M1",
+    "C2",
+    "MX",
+    "CX",
+    "MY",
+    "CY"
+  ],
+  "chosen": "CX",
+  "threshold": 4,
+  "cycle": "ABAB",
+  "deadline": 60,
+  "interventions": 1,
+  "guard_bytes": 19,
+  "width": 32,
+  "panels": {
+    "smoke": {
+      "seed": 90517243,
+      "structured": 8,
+      "repeats": 2,
+      "healthy": 8,
+      "ordinary": 8,
+      "stripes": [
+        3,
+        2,
+        1
+      ],
+      "distance": 4,
+      "topology": "elbows",
+      "transfer": null
+    },
+    "confirm": {
+      "seed": 91057231,
+      "structured": 1024,
+      "repeats": 8,
+      "healthy": 4096,
+      "ordinary": 1536,
+      "stripes": [
+        4,
+        3,
+        1
+      ],
+      "distance": 6,
+      "topology": "pinwheel",
+      "transfer": "parallel_halls"
+    },
+    "repeat": {
+      "seed": 73829503,
+      "structured": 1024,
+      "repeats": 8,
+      "healthy": 4096,
+      "ordinary": 1536,
+      "stripes": [
+        3,
+        3,
+        2
+      ],
+      "distance": 10,
+      "topology": "courtyard",
+      "transfer": "diagonals"
+    }
+  },
+  "analysis": {
+    "seed": 91371948,
+    "draws": 50000,
+    "alpha": 0.05,
+    "panels": [
+      "confirm",
+      "repeat"
+    ],
+    "tests": [
+      [
+        "structured",
+        "CX-C2",
+        1,
+        0,
+        "timing"
+      ],
+      [
+        "structured",
+        "CX-C0",
+        3,
+        0,
+        "repair"
+      ],
+      [
+        "structured",
+        "CX-C1",
+        null,
+        0,
+        "prior"
+      ],
+      [
+        "structured",
+        "CX-M0",
+        null,
+        0,
+        "reference"
+      ],
+      [
+        "structured",
+        "CX-M1",
+        null,
+        0,
+        "simple_mapper"
+      ],
+      [
+        "structured",
+        "CX-MX",
+        null,
+        0,
+        "matched_mapper"
+      ],
+      [
+        "structured",
+        "interaction",
+        null,
+        0,
+        "interaction"
+      ],
+      [
+        "structured",
+        "MX-M1",
+        null,
+        0,
+        "mapper_timing"
+      ],
+      [
+        "healthy",
+        "CX-C2",
+        null,
+        -0.5,
+        "healthy_timing"
+      ],
+      [
+        "healthy",
+        "CX-M0",
+        null,
+        -1,
+        "healthy"
+      ],
+      [
+        "persistent",
+        "CX-M0",
+        null,
+        -2,
+        "retained"
+      ],
+      [
+        "random",
+        "CX-M0",
+        null,
+        -2,
+        "random"
+      ],
+      [
+        "scene",
+        "CX-M0",
+        null,
+        -2,
+        "opening"
+      ]
+    ],
+    "secondary_only": [
+      "mapper_timing"
+    ],
+    "sparse_sign_min": 12,
+    "p95_us": 5000,
+    "peak_worker_mib": 512
+  }
+}

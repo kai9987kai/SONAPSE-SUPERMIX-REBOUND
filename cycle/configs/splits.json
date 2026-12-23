@@ -1,0 +1,111 @@
+{
+  "devices": "3e1dc066c830c20be0f496033e31724fdb531a052fac5cf669395e9bdee0edf6",
+  "generation": "0c849cc88a25455d1cc75f6bf4ea94eb2c212c50b5f9b03d7d3d5c927c1b51dc",
+  "historical_layouts": 62480,
+  "historical_sha256": "825af63bd72bbb3cc3ad4460c5cde845b0c7d3a6fa5f2de30ad991ae20d0e4c5",
+  "panels": {
+    "confirm": {
+      "groups": 14848,
+      "logical": "01606eb8268cb1f71b4b52226ac9c279fe13f158d4c15f90b5ae8ad47bfa0de4",
+      "sha256": "4358e2ac9da8705a87ddedf2fb544f0803a61a194749b51be208982a26c287cb",
+      "shapes": [
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ]
+    },
+    "repeat": {
+      "groups": 14848,
+      "logical": "1438b6f57bc0a805980ab71004c3464d1bc7be8f463a59425f5792d4f81872b3",
+      "sha256": "a04b2c59a517967eaea691846dad3a94c325eac5a6c88d78042c3a04968b02ee",
+      "shapes": [
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ]
+      ]
+    },
+    "smoke": {
+      "groups": 32,
+      "logical": "ae0e8b80dab7bd9ac92b680d760fdb6e6dd5a405f98a50d2ee1d8a1cc8077456",
+      "sha256": "9c9432fa20205ceac9a46600155df72694903db476f3ed936bd16485c44176d3",
+      "shapes": [
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ]
+      ]
+    }
+  },
+  "rejected_near": 21,
+  "total_layouts": 121936
+}

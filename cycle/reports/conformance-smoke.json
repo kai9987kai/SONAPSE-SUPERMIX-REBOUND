@@ -1,0 +1,149 @@
+{
+  "checkpoint": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "complete": false,
+  "engines": {
+    "arm64": {
+      "binary": "arm64.exe",
+      "emulated": false,
+      "object_sizes": {
+        "cycle": "cycle.obj  :\nsection           size   addr\n.text             1356      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1508",
+        "rebound": "rebound.obj  :\nsection           size   addr\n.text              928      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1080",
+        "receiver": "receiver.obj  :\nsection           size   addr\n.text              216      0\n.data                0      0\n.bss                 0      0\n.drectve            20      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal              388"
+      },
+      "sanitized": false,
+      "sha256": "8bd0cedb81a95e5803fafde7a64e566ffaa5be83cf0fc08656f546a4463872af",
+      "stack_frames": {
+        "cycle": [
+          "rb_cycle_reset\t0\tstatic",
+          "rb_cycle_restore\t32\tstatic",
+          "admissible\t0\tstatic",
+          "rb_cycle_step\t64\tstatic"
+        ],
+        "rebound": [
+          "rb_reset_v1\t0\tstatic",
+          "rb_restore_v1\t0\tstatic",
+          "rb_step_v1\t16\tstatic"
+        ],
+        "receiver": [
+          "rb_px_cycle\t64\tstatic"
+        ]
+      }
+    },
+    "arm64-ubsan": {
+      "binary": "arm64-ubsan.exe",
+      "emulated": false,
+      "sanitized": true,
+      "sha256": "d176b9009d950a944bcda4951c957b7850f03231aadc0b295c2922b8a59b8985"
+    },
+    "wasm": {
+      "arch": "arm64",
+      "binary": "cycle-private.wasm",
+      "node": "v24.13.1",
+      "sha256": "8aaa244287cd4243955eb4479ffd637683909bad3c34e956aefed89204d8abb9"
+    },
+    "x64": {
+      "binary": "x64.exe",
+      "emulated": true,
+      "object_sizes": {
+        "cycle": "cycle.obj  :\nsection           size   addr\n.text             1281      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1433",
+        "rebound": "rebound.obj  :\nsection           size   addr\n.text              940      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1092",
+        "receiver": "receiver.obj  :\nsection           size   addr\n.text              281      0\n.data                0      0\n.bss                 0      0\n.drectve            20      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal              453"
+      },
+      "sanitized": false,
+      "sha256": "fdbf5f77938415c97abde2be76ca037cca254dd265d965518d6315c13bc30c92",
+      "stack_frames": {
+        "cycle": [
+          "rb_cycle_reset\t0\tstatic",
+          "rb_cycle_restore\t56\tstatic",
+          "admissible\t24\tstatic",
+          "rb_cycle_step\t104\tstatic"
+        ],
+        "rebound": [
+          "rb_reset_v1\t0\tstatic",
+          "rb_restore_v1\t0\tstatic",
+          "rb_step_v1\t104\tstatic"
+        ],
+        "receiver": [
+          "rb_px_cycle\t104\tstatic"
+        ]
+      }
+    },
+    "x64-ubsan": {
+      "binary": "x64-ubsan.exe",
+      "emulated": true,
+      "sanitized": true,
+      "sha256": "2f5638d8b0f23f4f7a303a2b50d2f2341df3e5ce00864f31980f4d76fc18e166"
+    }
+  },
+  "host": {
+    "cpu_count": 8,
+    "free_bytes": 5547515904,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 72192000,
+    "power": false,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T20:35:13+00:00"
+  },
+  "machine": {
+    "os": "arm64",
+    "python_target": "win-amd64",
+    "wow_machine": "unspecified"
+  },
+  "native_restores_each_step": true,
+  "panels": {
+    "smoke": {
+      "batches": [
+        {
+          "elapsed": {
+            "arm64": 0.1056311000011192,
+            "arm64-ubsan": 0.1425747000012052,
+            "wasm": 0.21874559999923804,
+            "x64": 0.131400999998732,
+            "x64-ubsan": 0.20593139999982668
+          },
+          "new_episodes": 196,
+          "new_ticks": 7547,
+          "new_turns": 1,
+          "sha256": "30ec57064ad0954a4306570fd670486b441c1d562f8b19ded903823d7c01851e",
+          "start": 0
+        }
+      ],
+      "new_episodes": 196,
+      "new_ticks": 7547,
+      "new_turns": 1,
+      "seal": "6a9768b93c5d001f941c272c71fd1b431a6d1b1fcbadea077a6f42125f89fdc7"
+    }
+  },
+  "sources": {
+    "adapter.c": "99b8e9709cb13481ace63339c998d4ab7efe666428d9400247a152da88e89fcc",
+    "adapter.h": "e23a7149086d0cc904409ef5679cd8c13323491c9e67d82060366a8ba7d51823",
+    "check.cjs": "a0613946ba33ca8e3d839a22bca81f252dbdb1d0a01a89a9d00f0f4f7c8e1bf3",
+    "conformance.py": "32b69fb131d91efb31ad8dbc799e06f6a4062d6846b07b898e10942a039c0a4a",
+    "cycle.c": "34fa4e5b9277719806cc80a80f3b4be0fe828cc73bb6d609b0f85cd0115cc23d",
+    "cycle.h": "9c39088250125e2e67d0820a97f7374670becd68d5250bea621f98c7085e0fdc",
+    "parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8",
+    "rebound.c": "d8ce882e753c5320757bcab837cc080f5e1e4b8f33e105f1f7f386cb76180a85",
+    "rebound.h": "6b05cd44de467b860259aa62d00ef6b1486126918cbe810705ea35fe72b455d5",
+    "receiver.c": "62b269e77154d02d4ce7abb6806a8fa12fe0ac1e35b27f527c5f30efc9a54e0d",
+    "receiver.h": "f835498d579faeaafd59e4d05e8e4753b4b845fd71fb91e48268e51740916b48",
+    "trial.py": "103bb4b8eca85ee50243c9895b534cd54d68244d0962fd5128b1b01671ea4ba4",
+    "verify.c": "d2c496ac988c06fa583c0eef26f6ce63ff4d7ac0784b2d60081bc7441627088d"
+  },
+  "state_bytes": 19,
+  "vector_sha256": "79cc68f784354455eefd19568be1ac4234f79845e44d4f5fe3bdd9a7ff903b28",
+  "vectors": {
+    "cycle": 32,
+    "invalid": 219,
+    "records": 14649,
+    "repeat": 9,
+    "spent": 3008,
+    "unknown": 1785,
+    "wait": 9596
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "browser": "159.0.8154.110",
+  "checks": [
+    {
+      "alternating_turns": 123,
+      "arrows": true,
+      "cases": 91,
+      "checks": 42897,
+      "conditions": 11,
+      "console_errors": [],
+      "contrast": true,
+      "displayed_alternatives": 344,
+      "live": true,
+      "offline": true,
+      "panels": 2,
+      "play_pause": true,
+      "sha256": "3a7074f205493a60280a970f4184bd74f64da781711046cc21756436bc7b7723",
+      "snapshot": "restored and compared, tamper and injected future rejected",
+      "wall_and_shuffle": true,
+      "widths": [
+        320,
+        360,
+        390,
+        420,
+        560,
+        700,
+        800,
+        960,
+        1050,
+        1100,
+        1280,
+        1440
+      ]
+    },
+    {
+      "alternating_turns": 123,
+      "arrows": true,
+      "cases": 91,
+      "checks": 42897,
+      "conditions": 11,
+      "console_errors": [],
+      "contrast": true,
+      "displayed_alternatives": 344,
+      "live": false,
+      "offline": true,
+      "panels": 2,
+      "play_pause": true,
+      "sha256": "4d2e76aea474467975a90d51759f96de08dceadddcfe5505a382aa1a67cdb5b8",
+      "snapshot": "restored and compared, tamper and injected future rejected",
+      "wall_and_shuffle": false,
+      "widths": [
+        320,
+        360,
+        390,
+        420,
+        560,
+        700,
+        800,
+        960,
+        1050,
+        1100,
+        1280,
+        1440
+      ]
+    }
+  ]
+}
