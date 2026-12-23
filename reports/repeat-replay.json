@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "episodes": 39680,
+  "groups": 5760,
+  "panel": "repeat",
+  "rows_sha256": "d41ce0742ff1f6e1549e9a4d25fcd387ea2c8433687aa8ca7dee85c8b0bd3c07",
+  "runner": "bench.replay_blocks",
+  "seal": "fe5d87807a6c1b1dcc93dd0146b134d35b5fb61ad4ab3fb860fb709761bd2c77",
+  "verified_at": "2026-12-22T17:48:33+00:00"
+}

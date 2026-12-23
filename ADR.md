@@ -1,0 +1,7 @@
+# ADR 1 · Observe, propose, then commit one command
+
+The upstream candidate is parallax.paired.Paired("benefit", "mapper"). The earlier screening Receiver with ES fallback is a different policy. For parity we use parallax.trial.trial as the reference. The APEX source deploys once per group. The evaluator constructs a Timeline and forwards only a four-byte packet at reset and a copied 220-byte observation per tick. The mapper ignores advice. A previous command can have failed.
+
+Apply a small veto after the base step. Keep the factual GRU updates, inference count, evidence, shadow action and any paid diagnostic. If the veto changes the action, commit the issued command and its factual repeat count into the receiver. Evidence and the shadow mapper incorporate that command on the next observed frame. No re-query, collision input, free action, change to model files or replay of hidden alternatives. One override permanently consumes the allowance. Equal patches can be ambiguous. This is an empirical test.
+
+The original five-flip two-line device pool is too small after retirement. Introduce new structured edits with the same wire format and fault weight. Keep the historical population and new populations separate. The mapper remains reference unless both locked rosters satisfy every gate. Use an internal Git freeze before opening outcomes. Release a local research candidate with a separate upstream fetch, not a new default or an upstream patch.

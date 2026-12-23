@@ -1,0 +1,49 @@
+{
+  "browser": "159.0.8154.110",
+  "checks": [
+    {
+      "cases": 15,
+      "check": "\u2713 2,236 decisions matched",
+      "console_errors": [],
+      "direction_continuations": 652,
+      "duplicate_wall_rejected": true,
+      "mode": "live",
+      "offline": true,
+      "sha256": "2cc244fb012f0587a35c2c0bb3c939d0875e9bea82f9021826f5d85823e7266a",
+      "snapshot": "round trip, checksum, recomputation and unexpected fields",
+      "widths": [
+        320,
+        390,
+        580,
+        720,
+        950,
+        1024,
+        1160,
+        1280,
+        1440
+      ]
+    },
+    {
+      "cases": 15,
+      "check": "\u2713 Replay verified",
+      "console_errors": [],
+      "direction_continuations": 652,
+      "duplicate_wall_rejected": null,
+      "mode": "recorded",
+      "offline": true,
+      "sha256": "0afb8f35ca025c9bbc2dd5e71610fbf63527ffef32f356905f9dfa33d412094c",
+      "snapshot": "round trip, checksum, recomputation and unexpected fields",
+      "widths": [
+        320,
+        390,
+        580,
+        720,
+        950,
+        1024,
+        1160,
+        1280,
+        1440
+      ]
+    }
+  ]
+}

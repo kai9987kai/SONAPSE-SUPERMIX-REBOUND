@@ -1,0 +1,24 @@
+{
+  "index": 87,
+  "logical": "3674c6fdac5d1a183694ae28b49195f6818ac080c49eb2027f10092a16c9f8b5",
+  "plan": "cfeb4faa50a36c1cef1db65a9c4944c95b4c5b163532a1a89da28d3e34cd0868",
+  "range": [
+    2784,
+    2816
+  ],
+  "seconds": 3.110956499999702,
+  "sha256": "ebaf404418531b7a8b4578c0fc0b10e048fe5dece8284bc11032fb078db86ef3",
+  "system": {
+    "cpu_count": 8,
+    "free_bytes": 7571255296,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 60796928,
+    "power": true,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T17:32:56+00:00"
+  }
+}

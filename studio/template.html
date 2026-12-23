@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>REBOUND · Navigation lab</title>
+<style><!--STYLE--></style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="brand"><svg width="37" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M4 30V13L13 4H31V17L24 24H15M21 17L14 24L21 31" stroke="currentColor" stroke-width="4.8"/></svg><div>REBOUND<small>SONAPSE × SUPERMIX</small></div></div>
+<div class="utility"><span id="check">Checking file…</span>
+<button id="results" hidden>Study results</button><button id="guide">1-minute guide</button><button id="contrast" aria-pressed="false">Contrast</button>
+<button id="export">Export</button><button id="import">Import</button><input type="file" id="file" hidden accept="application/json,.json"></div>
+</div></header>
+<main class="wrap">
+<div class="setup">
+<div><div class="over" id="lineage"></div><h1 id="title"></h1>
+<p id="mission">Collect all five crystals in 60 moves. Every attempted move costs one turn.</p></div>
+<div class="setupRight">
+<div class="tabs"><button id="rec" aria-pressed="true">Recorded</button><button id="live" disabled aria-pressed="false">Live</button></div>
+<label class="case">Case <select id="cases" aria-label="Case library"></select></label>
+</div>
+</div>
+<div class="toolbar">
+<label><input type="checkbox" id="review" checked> <span id="reviewLabel">Evaluator maps · hidden from controllers</span></label>
+<div class="legend"><span><b class="gem">◆</b> Crystal</span><span><b class="trail">┄</b> Path</span><span><b class="hit">×</b> Blocked</span></div>
+<span class="seed" id="seed"></span>
+</div>
+<div id="editbar" hidden>
+<label>Matching frames <select id="threshold"><option>2</option><option>3</option><option>4</option><option>6</option></select></label>
+<button id="shuffle">Shuffle crystals</button><button id="undo">Reset edits</button>
+<span>Click an interior wall to open it for everyone from move 1.</span>
+</div>
+<div class="lab">
+<section class="left" aria-label="Comparison">
+<div class="cards" id="cards"></div>
+<div class="playback panel">
+<div class="transport">
+<div class="row">
+<button id="restart" aria-label="Restart" title="Restart (Home)">↤</button>
+<button id="prev" aria-label="Previous move" title="Previous (Left arrow)">◀</button>
+<button id="play" aria-label="Play" title="Play or pause (Space)">▶ Play</button>
+<button id="next" aria-label="Next move" title="Next (Right arrow)">▶</button>
+<select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div>
+<div class="move"><span class="over">MOVE</span> <output id="now">01</output><span> / 60</span></div>
+<div class="row jump"><button id="diverge">First split</button><button id="trigger">Guard turn</button></div>
+</div>
+<div class="track"><div id="ticks"></div><input aria-label="Move timeline" type="range" id="scrub" min="1" max="60" value="1"></div>
+<div class="scale"><span>01</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+</div>
+<div class="summary panel"><div class="over" id="sumLabel">Outcome</div><p id="summary"></p></div>
+</section>
+<aside class="panel telemetry">
+<div class="over">Controller input</div>
+<div class="sensorHead"><h2>Sensor patch</h2><select id="focus" aria-label="Inspect controller"><option value="C1">REBOUND</option><option value="C0">Candidate</option><option value="M0">Mapper</option></select></div>
+<div class="sensorRow"><div id="sensor"></div><div class="sensorMeta" id="previous"></div></div>
+<p class="muted" id="caption">Raw 5 × 5 view before this command. A wall reading can be wrong.</p>
+<div id="info"></div>
+<div id="reason"></div>
+</aside>
+</div>
+<footer><span id="footer"></span><span>Space to play &nbsp; · &nbsp; ← → step &nbsp; · &nbsp; Home restart</span></footer>
+<p role="status" id="status"></p>
+</main>
+<dialog id="lesson" aria-labelledby="lessonTitle"><div class="over">60-second exercise</div><h2 id="lessonTitle">Can a command prove movement?</h2>
+<p>Open historical #2851 and pause on move 1. The arrows show commands. The evaluator can see what actually happened.</p>
+<ol><li>Choose <strong>First split</strong>. Which agent tries a different direction first?</li>
+<li>Choose <strong>Guard turn</strong>. Compare the command to the original proposal. How many turns remain?</li>
+<li>Turn off the evaluator maps. Can the repeated patch alone tell you that a move failed?</li></ol>
+<details><summary>Check your reasoning</summary><p>The mapper tries west first. On move 4 the guard follows the shadow mapper west with 56 turns left. The recorded candidate keeps trying north. Repeated views can also occur in a real corridor. The guard makes a guess.</p></details>
+<p class="muted">Use the default four frames. This is a usability exercise on a known example.</p>
+<div class="row"><button id="openLesson">Load #2851</button><button id="closeLesson">Close</button></div></dialog>
+<dialog id="study" aria-labelledby="studyTitle">
+<div class="row"><div class="over">Frozen study · five matched arms</div><button id="closeStudy">Close</button></div>
+<h2 id="studyTitle"></h2>
+<div class="row studyFilters">
+<select id="panel" aria-label="Study panel"><option value="confirm">Confirmation</option><option value="repeat">Internal repeat</option></select>
+<select id="regime" aria-label="Sensor regime"><option value="structured">Gapped lines</option><option value="structured_row">Rows only</option><option value="structured_column">Columns only</option><option value="healthy">Healthy</option><option value="persistent">Retained</option><option value="random">Random replacement</option><option value="scene">Wall opening</option><option value="transfer">Transfer topology</option><option value="missing">Wall erasures</option></select>
+<button id="turns">Compare four directions</button>
+</div>
+<div id="plot"></div>
+<p class="muted">Bars show success from 0 to 100%. Each comparison gives REBOUND gains and losses on matched missions. The lower limit adjusts for all prespecified tests on both panels. Unmarked comparisons are descriptive. Never pool the two panels.</p>
+</dialog>
+<dialog id="audit" aria-labelledby="auditTitle">
+<div class="auditHead"><div class="over">Evaluator only · after scoring · gapped lines</div><button id="closeAudit">Back to results</button></div>
+<h2 id="auditTitle">What could one different command change?</h2>
+<p id="bound"></p>
+<div class="row auditPick">
+<select id="auditPanel" aria-label="Direction study"><option value="confirm">Confirmation</option><option value="repeat">Internal repeat</option></select>
+<select id="branch" aria-label="Intervention case"></select>
+<button id="branchPrev" aria-label="Previous intervention">←</button>
+<button id="branchNext" aria-label="Next intervention">→</button>
+</div>
+<p id="branchIntro"></p>
+<div id="branches"></div>
+<div class="auditSeek"><label for="branchTime">Move <output id="branchMove">1</output></label><input type="range" id="branchTime" min="1" max="60" value="1">
+<button id="branchStart">Decision</button><button id="branchEnd">Outcome</button></div>
+<p class="muted">Each board shows the same mission. Only the command at the marked decision is chosen by the evaluator. Then the original controller continues. The white ring marks the decision point. Lines show the route since that move. A cross means the current command was blocked.</p>
+<p class="muted">Choosing by final outcome needs hindsight. The live agent cannot see these alternative futures. The comparison estimates the best possible gain on these exact missions with this one trigger.</p>
+</dialog>
+<script type="application/json" id="data"><!--DATA--></script>
+<script><!--ENGINE-->
+<!--APP-->
+<!--AUDIT--></script>
+</body></html>

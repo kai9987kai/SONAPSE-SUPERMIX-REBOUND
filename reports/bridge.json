@@ -1,0 +1,34 @@
+{
+  "adapter": "99b8e9709cb13481ace63339c998d4ab7efe666428d9400247a152da88e89fcc",
+  "changes": 10,
+  "checkpoint": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+  "decisions": 3801,
+  "episodes": 70,
+  "expanded_equals_python": true,
+  "external_source": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+  "native": "5976f04c4daa648b1366e2e142c49fc9456ae98887fba77c86bdb2fc01b71a96",
+  "private_wasm": "64c60d0ea3f7f64b83236276807b9d0aa45a9c1f3751eb2abcfa45555909cef3",
+  "process": {
+    "cpu_count": 8,
+    "free_bytes": 6798503936,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 109289472,
+    "power": false,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T17:09:25+00:00"
+  },
+  "restored": 3801,
+  "sizes": [
+    388,
+    228,
+    52,
+    29024,
+    44,
+    40
+  ],
+  "target": "win-amd64"
+}

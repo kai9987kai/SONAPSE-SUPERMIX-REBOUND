@@ -1,0 +1,60 @@
+{
+  "format": "rebound-cohorts-1",
+  "panels": {
+    "smoke": {
+      "seed": 7061741,
+      "structured": 4,
+      "repeats": 2,
+      "healthy": 4,
+      "ordinary": 4,
+      "span": 2,
+      "aligned": true,
+      "topology": "mirror",
+      "transfer": null
+    },
+    "train": {
+      "seed": 62974192,
+      "structured": 384,
+      "repeats": 2,
+      "healthy": 192,
+      "ordinary": 192,
+      "span": 3,
+      "aligned": false,
+      "topology": "islands",
+      "transfer": null
+    },
+    "development": {
+      "seed": 3324466,
+      "structured": 192,
+      "repeats": 3,
+      "healthy": 256,
+      "ordinary": 256,
+      "span": 3,
+      "aligned": true,
+      "topology": "slats",
+      "transfer": null
+    },
+    "confirm": {
+      "seed": 85029513,
+      "structured": 272,
+      "repeats": 6,
+      "healthy": 2048,
+      "ordinary": 1024,
+      "span": 4,
+      "aligned": true,
+      "topology": "baffles",
+      "transfer": "braid"
+    },
+    "repeat": {
+      "seed": 71778149,
+      "structured": 384,
+      "repeats": 6,
+      "healthy": 2048,
+      "ordinary": 1024,
+      "span": 4,
+      "aligned": false,
+      "topology": "rooms",
+      "transfer": "lattice"
+    }
+  }
+}

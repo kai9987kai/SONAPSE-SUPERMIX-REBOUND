@@ -1,0 +1,36 @@
+test_controls_and_state (test_evidence.Confidence.test_controls_and_state) ... ok
+test_observable_inputs_and_partition_wall (test_evidence.Confidence.test_observable_inputs_and_partition_wall) ... ok
+test_reference_choices_and_factual_commit (test_evidence.Confidence.test_reference_choices_and_factual_commit) ... ok
+test_exported_viewer_is_recorded (test_evidence.Evidence.test_exported_viewer_is_recorded) ... ok
+test_hindsight_only (test_evidence.Evidence.test_hindsight_only) ... ok
+test_historical_diagnostics (test_evidence.Evidence.test_historical_diagnostics) ... ok
+test_independent_physics_detects_mutations (test_evidence.Evidence.test_independent_physics_detects_mutations) ... ok
+test_lock_and_rule (test_evidence.Evidence.test_lock_and_rule) ... ok
+test_merge_ambiguous_histories (test_evidence.Evidence.test_merge_ambiguous_histories) ... ok
+test_all_ties_leave_unseen_risk (test_evidence.IndependentMath.test_all_ties_leave_unseen_risk) ... ok
+test_device_geometry_and_distance (test_evidence.IndependentMath.test_device_geometry_and_distance) ... ok
+test_discrete_bootstrap_matches_enumeration (test_evidence.IndependentMath.test_discrete_bootstrap_matches_enumeration) ... ok
+test_archive_membership_and_checksum (test_evidence.Packaging.test_archive_membership_and_checksum) ... ok
+test_lossless_conformance_input (test_evidence.Packaging.test_lossless_conformance_input) ... ok
+test_equal_histories (test_guard.Contract.test_equal_histories) ... ok
+test_event_and_resume (test_guard.Contract.test_event_and_resume) ... ok
+test_frame (test_guard.Contract.test_frame) ... ok
+test_ingress (test_guard.Contract.test_ingress) ... ok
+test_oscillation_and_missing (test_guard.Contract.test_oscillation_and_missing) ... ok
+test_disabled_and_no_trigger (test_guard.Historical.test_disabled_and_no_trigger) ... ok
+test_factual_override (test_guard.Historical.test_factual_override) ... ok
+test_restart_damage_independent (test_study.Sharding.test_restart_damage_independent) ... sealed smoke 1 71ef3ed994c1b87ce1b03066e307c548fe0bfc83a08d297286c6251eeae8964b
+ok
+test_bounded_tails (test_study.Statistics.test_bounded_tails) ... ok
+test_cluster_resampling (test_study.Statistics.test_cluster_resampling) ... ok
+test_selection (test_study.Statistics.test_selection) ... ok
+test_missing (test_study.Worlds.test_missing) ... ok
+test_near_and_reverse (test_study.Worlds.test_near_and_reverse) ... ok
+test_optional_zero (test_study.Worlds.test_optional_zero) ... ok
+test_real_closed_loop_alias (test_study.Worlds.test_real_closed_loop_alias) ... ok
+test_split_properties (test_study.Worlds.test_split_properties) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 11.201s
+
+OK

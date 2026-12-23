@@ -1,0 +1,295 @@
+{
+  "confirm": {
+    "episodes": 634880,
+    "gates_from_report": {
+      "healthy": false,
+      "joint": false,
+      "random": false,
+      "scene": true,
+      "structured": false,
+      "transfer": false
+    },
+    "healthy": {
+      "left": 3519,
+      "losses": 90,
+      "n": 4096,
+      "pp": -1.4892578125,
+      "right": 3580,
+      "ties": 3977,
+      "wins": 29
+    },
+    "persistent": {
+      "left": 3462,
+      "losses": 84,
+      "n": 4096,
+      "pp": 2.880859375,
+      "right": 3344,
+      "ties": 3810,
+      "wins": 202
+    },
+    "random": {
+      "left": 3299,
+      "losses": 121,
+      "n": 4096,
+      "pp": -1.26953125,
+      "right": 3351,
+      "ties": 3906,
+      "wins": 69
+    },
+    "scene": {
+      "left": 3447,
+      "losses": 81,
+      "n": 4096,
+      "pp": 1.07421875,
+      "right": 3403,
+      "ties": 3890,
+      "wins": 125
+    },
+    "structured": {
+      "agreement_blocked": 94,
+      "agreement_blocked_mapper_won": 16,
+      "blocked": 203,
+      "blocked_mapper_won": 57,
+      "left": 4606,
+      "losses": 335,
+      "n": 6144,
+      "pp": -2.2786458333333335,
+      "right": 4746,
+      "ties": 5614,
+      "wins": 195
+    }
+  },
+  "fixtures": {
+    "43": {
+      "benefit": {
+        "agree_blocked": 0,
+        "calls": 65,
+        "found": 5,
+        "hits": 0,
+        "packet": "00000002",
+        "path": "SSSNEWNNNNEENNNNWEEEEESSSSSSSSSSWWWWNNWWNNNNNNEENNEEEEEESSSS",
+        "pickups": 4,
+        "probes": 0,
+        "reject": -1,
+        "steps": 60,
+        "trace_sha256": "2f8812cec3e90318ac99025ff2a38bc101f998d3e474aca7b8cbd0943d6de358",
+        "win": 0
+      },
+      "mapper": {
+        "agree_blocked": 0,
+        "calls": 0,
+        "found": 7,
+        "hits": 0,
+        "packet": "00000000",
+        "path": "SSNNNNEENNNNWEEEEESSSSSSSSSSWWWWNNWWNNNNNNEENNEEEEEESSSSSSSS",
+        "pickups": 4,
+        "probes": 0,
+        "reject": -1,
+        "steps": 60,
+        "trace_sha256": "31961e5a82d8b409b45353742de5eff192b9bd5a5389bf44af825e738f8568a7",
+        "win": 0
+      }
+    },
+    "259": {
+      "benefit": {
+        "agree_blocked": 0,
+        "calls": 34,
+        "found": 2,
+        "hits": 0,
+        "packet": "028c0102",
+        "path": "NESSEESSSSSSSNWWNWWWNWNNNWSSWWSW",
+        "pickups": 5,
+        "probes": 1,
+        "reject": 2,
+        "steps": 32,
+        "trace_sha256": "0a5b06256c77b978d763a2a5993d8594c864b5eb28b94abb5ac159203f9aa3da",
+        "win": 1
+      },
+      "mapper": {
+        "agree_blocked": 0,
+        "calls": 0,
+        "found": 2,
+        "hits": 0,
+        "packet": "00000000",
+        "path": "NWWWWWSSSESSWWSWSSNEESEENEENNEENNNEENNNWWWWSWWWWSSSSWSSSWSNE",
+        "pickups": 4,
+        "probes": 0,
+        "reject": -1,
+        "steps": 60,
+        "trace_sha256": "5c35b0a04861a4b54d28099713a1e6420dba0c0ce5766ef3201708153f3640eb",
+        "win": 0
+      }
+    },
+    "410": {
+      "benefit": {
+        "agree_blocked": 0,
+        "calls": 68,
+        "found": 8,
+        "hits": 3,
+        "packet": "20a41002",
+        "path": "NEESNESWSSSWSSSNWNWWSSSSWWNNNNWSSWWSSNNNEEEEEEENENNNNEWNWWSW",
+        "pickups": 4,
+        "probes": 2,
+        "reject": 8,
+        "steps": 60,
+        "trace_sha256": "5854f80cb80fa2c613f788eb5a2fdb165557632529e8e39bf9dbec71d6974497",
+        "win": 0
+      },
+      "mapper": {
+        "agree_blocked": 0,
+        "calls": 0,
+        "found": 2,
+        "hits": 0,
+        "packet": "00000000",
+        "path": "WSSSWSSSNWNWWSSSSWWNNNNWSSWWSSNNNEEEEEEENENNNNEWNWWSWWS",
+        "pickups": 5,
+        "probes": 0,
+        "reject": -1,
+        "steps": 55,
+        "trace_sha256": "67e5a949f63aac223f411af7ea09d0da7b0c0272de2c7692bb7cd30e72b137c6",
+        "win": 1
+      }
+    },
+    "2851": {
+      "benefit": {
+        "agree_blocked": 60,
+        "calls": 120,
+        "found": -1,
+        "hits": 60,
+        "packet": "0000e103",
+        "path": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+        "pickups": 0,
+        "probes": 0,
+        "reject": -1,
+        "steps": 60,
+        "trace_sha256": "d749d2153395927e78bab09339c93cdc90b0b141b19bb1fc261e9cf33097e57f",
+        "win": 0
+      },
+      "mapper": {
+        "agree_blocked": 0,
+        "calls": 0,
+        "found": 2,
+        "hits": 0,
+        "packet": "00000000",
+        "path": "WNNEENNNNWWNSEEEENNEEEESSSSNNNNEESSSSSSWWWEEESSSSWWWWNNEE",
+        "pickups": 5,
+        "probes": 0,
+        "reject": -1,
+        "steps": 57,
+        "trace_sha256": "fa912dbe46525add78c6ac38c6b259855467e06fab6d16851746d44dbb6a1284",
+        "win": 1
+      }
+    },
+    "3931": {
+      "benefit": {
+        "agree_blocked": 0,
+        "calls": 56,
+        "found": 3,
+        "hits": 0,
+        "packet": "00000002",
+        "path": "SNWWWWSSSSSSEENSSSSSWEEEEEEEEWWWWWWWWEEENNNNEESSE",
+        "pickups": 5,
+        "probes": 0,
+        "reject": -1,
+        "steps": 49,
+        "trace_sha256": "d6b4c1c9ed7054fcf58af1d6516955d53f8f6035de2a667218c748dd59165ec9",
+        "win": 1
+      },
+      "mapper": {
+        "agree_blocked": 0,
+        "calls": 0,
+        "found": 3,
+        "hits": 0,
+        "packet": "00000000",
+        "path": "SNWWWWSSSSSSEENSSSSSWEEEEEEEEWWWWWWWWWNNNNNNNNNNEEEEEEEESSEE",
+        "pickups": 4,
+        "probes": 0,
+        "reject": -1,
+        "steps": 60,
+        "trace_sha256": "48f91057d16c7c1c2d3c292f24f610f14adde20216bf6c25284eecc896eea5cd",
+        "win": 0
+      }
+    }
+  },
+  "release": "8fa39f85664ad89b6d35033883e03b14a6f0c362",
+  "replication": {
+    "episodes": 25984,
+    "gates_from_report": {
+      "healthy": false,
+      "joint": false,
+      "random": false,
+      "scene": false,
+      "structured": false,
+      "transfer": false
+    },
+    "healthy": {
+      "left": 430,
+      "losses": 6,
+      "n": 512,
+      "pp": -0.9765625,
+      "right": 435,
+      "ties": 505,
+      "wins": 1
+    },
+    "persistent": {
+      "left": 436,
+      "losses": 8,
+      "n": 512,
+      "pp": 2.734375,
+      "right": 422,
+      "ties": 482,
+      "wins": 22
+    },
+    "random": {
+      "left": 405,
+      "losses": 14,
+      "n": 512,
+      "pp": -1.7578125,
+      "right": 414,
+      "ties": 493,
+      "wins": 5
+    },
+    "scene": {
+      "left": 436,
+      "losses": 8,
+      "n": 512,
+      "pp": 1.3671875,
+      "right": 429,
+      "ties": 489,
+      "wins": 15
+    },
+    "structured": {
+      "agreement_blocked": 8,
+      "agreement_blocked_mapper_won": 1,
+      "blocked": 17,
+      "blocked_mapper_won": 2,
+      "left": 375,
+      "losses": 31,
+      "n": 512,
+      "pp": -1.953125,
+      "right": 385,
+      "ties": 460,
+      "wins": 21
+    }
+  },
+  "seconds": 20.015999999999963,
+  "smoke": {
+    "donors": 8,
+    "methods": 44,
+    "rows": 1760,
+    "sha256": "7096a63c3e2778a0540e940ef1f100ef7b4170646f708923e3e4c4ebc3220a8a"
+  },
+  "system": {
+    "cpu_count": 8,
+    "free_bytes": 14693322752,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 99815424,
+    "power": true,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T16:52:38+00:00"
+  }
+}

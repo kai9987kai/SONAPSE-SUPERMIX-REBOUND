@@ -1,0 +1,699 @@
+{
+  "bytes": 140,
+  "checks": {
+    "C1": false,
+    "C2": false,
+    "agreement": true,
+    "healthy": true,
+    "persistent": true,
+    "random": true,
+    "scene": true,
+    "shuffled": false,
+    "trust": true
+  },
+  "dim": 14,
+  "eligible": false,
+  "ensemble": "0412f50b050001001205f0fe16000412f50b050001001205f0fe1600180900f90e00060012fbf4fe0b00150604f90c00090011fdf7fe0c001510f2010700f60005f6fb0113000706fa010300090002fa070012000d0cf408030005000a0afbfb08000d0cf408030005000a0afbfb08000c05fdfb0c000400ffff01f51e000c05fdfb0c000400ffff01f51e00",
+  "seeds": [
+    41,
+    67,
+    103,
+    137,
+    211
+  ],
+  "shuffled": "1d0902fdfa00f800140301120a001d0902fdfa00f800140301120a0013fe0af71300ff00fa080f000900140308fb0b000300f201130306000c14ed0a04000500010bf5f90a000215e6050d000d00ff09faf806001ee90508eb000e00fcfc0c0c0d001ee90508eb000e00fcfc0c0c0d000bf417ff0b000a0000000e0105000bf519fd0b00080002020f010200",
+  "threshold": 4,
+  "train_seal": "989b7d10cd9cf6665a59401f99602fb85a1c8d0e28ba1822d393f634797985ef",
+  "training_clusters": 55,
+  "training_triggers": 62,
+  "validation": {
+    "103": {
+      "healthy": {
+        "fallback": 1,
+        "fired": 3,
+        "left": 2,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 3,
+        "fired": 8,
+        "left": 5,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 15,
+        "fired": 18,
+        "left": 3,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 3,
+        "fired": 16,
+        "left": 13,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 20,
+        "fired": 26,
+        "left": 6,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "137": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 18,
+        "fired": 18,
+        "left": 0,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 16,
+        "fired": 16,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 26,
+        "fired": 26,
+        "left": 0,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "211": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 18,
+        "fired": 18,
+        "left": 0,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 16,
+        "fired": 16,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 26,
+        "fired": 26,
+        "left": 0,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "41": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 18,
+        "fired": 18,
+        "left": 0,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 16,
+        "fired": 16,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 26,
+        "fired": 26,
+        "left": 0,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "67": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 18,
+        "fired": 18,
+        "left": 0,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 15,
+        "fired": 16,
+        "left": 1,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 24,
+        "fired": 26,
+        "left": 2,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "C0": {
+      "healthy": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 203
+      },
+      "random": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 188
+      },
+      "scene": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 201
+      },
+      "structured": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 576,
+        "wins": 443
+      }
+    },
+    "C1": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 18,
+        "fired": 18,
+        "left": 0,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 16,
+        "fired": 16,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 26,
+        "fired": 26,
+        "left": 0,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "C2": {
+      "healthy": {
+        "fallback": 0,
+        "fired": 3,
+        "left": 3,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 0,
+        "fired": 8,
+        "left": 8,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 0,
+        "fired": 18,
+        "left": 18,
+        "n": 256,
+        "wins": 198
+      },
+      "scene": {
+        "fallback": 0,
+        "fired": 16,
+        "left": 16,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 0,
+        "fired": 26,
+        "left": 26,
+        "n": 576,
+        "wins": 451
+      }
+    },
+    "C3": {
+      "healthy": {
+        "fallback": 1,
+        "fired": 3,
+        "left": 2,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 7,
+        "fired": 8,
+        "left": 1,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 17,
+        "fired": 18,
+        "left": 1,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 5,
+        "fired": 16,
+        "left": 11,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 21,
+        "fired": 26,
+        "left": 5,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "agreement": {
+      "healthy": {
+        "fallback": 1,
+        "fired": 1,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 1,
+        "fired": 1,
+        "left": 0,
+        "n": 256,
+        "wins": 203
+      },
+      "random": {
+        "fallback": 11,
+        "fired": 11,
+        "left": 0,
+        "n": 256,
+        "wins": 197
+      },
+      "scene": {
+        "fallback": 1,
+        "fired": 1,
+        "left": 0,
+        "n": 256,
+        "wins": 201
+      },
+      "structured": {
+        "fallback": 7,
+        "fired": 7,
+        "left": 0,
+        "n": 576,
+        "wins": 443
+      }
+    },
+    "shuffle103": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 4,
+        "fired": 8,
+        "left": 4,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 15,
+        "fired": 18,
+        "left": 3,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 13,
+        "fired": 16,
+        "left": 3,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 25,
+        "fired": 26,
+        "left": 1,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "shuffle137": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 15,
+        "fired": 15,
+        "left": 0,
+        "n": 256,
+        "wins": 197
+      },
+      "scene": {
+        "fallback": 16,
+        "fired": 16,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 20,
+        "fired": 20,
+        "left": 0,
+        "n": 576,
+        "wins": 448
+      }
+    },
+    "shuffle211": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 7,
+        "fired": 8,
+        "left": 1,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 14,
+        "fired": 18,
+        "left": 4,
+        "n": 256,
+        "wins": 198
+      },
+      "scene": {
+        "fallback": 15,
+        "fired": 16,
+        "left": 1,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 21,
+        "fired": 26,
+        "left": 5,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "shuffle41": {
+      "healthy": {
+        "fallback": 3,
+        "fired": 3,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 8,
+        "fired": 8,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 18,
+        "fired": 18,
+        "left": 0,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 16,
+        "fired": 16,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 26,
+        "fired": 26,
+        "left": 0,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "shuffle67": {
+      "healthy": {
+        "fallback": 0,
+        "fired": 3,
+        "left": 3,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 3,
+        "fired": 8,
+        "left": 5,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 4,
+        "fired": 18,
+        "left": 14,
+        "n": 256,
+        "wins": 198
+      },
+      "scene": {
+        "fallback": 8,
+        "fired": 16,
+        "left": 8,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 11,
+        "fired": 26,
+        "left": 15,
+        "n": 576,
+        "wins": 451
+      }
+    },
+    "shuffled": {
+      "healthy": {
+        "fallback": 1,
+        "fired": 3,
+        "left": 2,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 7,
+        "fired": 8,
+        "left": 1,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 15,
+        "fired": 18,
+        "left": 3,
+        "n": 256,
+        "wins": 199
+      },
+      "scene": {
+        "fallback": 11,
+        "fired": 16,
+        "left": 5,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 23,
+        "fired": 26,
+        "left": 3,
+        "n": 576,
+        "wins": 452
+      }
+    },
+    "trust": {
+      "healthy": {
+        "fallback": 2,
+        "fired": 2,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 7,
+        "fired": 7,
+        "left": 0,
+        "n": 256,
+        "wins": 206
+      },
+      "random": {
+        "fallback": 6,
+        "fired": 6,
+        "left": 0,
+        "n": 256,
+        "wins": 191
+      },
+      "scene": {
+        "fallback": 15,
+        "fired": 15,
+        "left": 0,
+        "n": 256,
+        "wins": 209
+      },
+      "structured": {
+        "fallback": 14,
+        "fired": 14,
+        "left": 0,
+        "n": 576,
+        "wins": 446
+      }
+    },
+    "zero": {
+      "healthy": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 204
+      },
+      "persistent": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 203
+      },
+      "random": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 188
+      },
+      "scene": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 256,
+        "wins": 201
+      },
+      "structured": {
+        "fallback": 0,
+        "fired": 0,
+        "left": 0,
+        "n": 576,
+        "wins": 443
+      }
+    }
+  },
+  "validation_seal": "8546e9281d21c0f2a43651b0b1a91a546fd4bb16af3f17b9c5bf32d8b5ec59ee",
+  "validation_triggers": 71
+}

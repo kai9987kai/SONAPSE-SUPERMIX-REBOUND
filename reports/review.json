@@ -1,0 +1,288 @@
+{
+  "analysis": "post-lock empirical bootstrap convolution sensitivity",
+  "lock": "16fe8bcb9ffe78378a9d8649cbc8db7d46b8dcf46bb6add9a705f090db36198b",
+  "numpy": "2.3.5",
+  "panels": {
+    "confirm": {
+      "changes": 961,
+      "direction_gain_limit": 37,
+      "directions": 312,
+      "episodes": 35760,
+      "groups": 4976,
+      "review": {
+        "healthy-M0": {
+          "convolution_pass": false,
+          "devices": 2048,
+          "lower_bootstrap_pp": -1.5625,
+          "lower_pp": -1.5625,
+          "n": 2048,
+          "percentile95": [
+            -1.26953125,
+            0.1953125
+          ],
+          "point_pp": -0.537109375,
+          "recorded_mc_lower_pp": -1.5625,
+          "recorded_pass": false,
+          "sparse": false,
+          "sparse_bound_pp": -2.407270339973556
+        },
+        "persistent-M0": {
+          "convolution_pass": true,
+          "devices": 1024,
+          "lower_bootstrap_pp": 1.26953125,
+          "lower_pp": 1.26953125,
+          "n": 1024,
+          "percentile95": [
+            1.953125,
+            5.37109375
+          ],
+          "point_pp": 3.61328125,
+          "recorded_mc_lower_pp": 1.26953125,
+          "recorded_pass": true,
+          "sparse": false,
+          "sparse_bound_pp": -0.6866531476129742
+        },
+        "random-M0": {
+          "convolution_pass": true,
+          "devices": 1024,
+          "lower_bootstrap_pp": 1.66015625,
+          "lower_pp": 0.01352378521731687,
+          "n": 1024,
+          "percentile95": [
+            2.1484375,
+            5.078125
+          ],
+          "point_pp": 3.61328125,
+          "recorded_mc_lower_pp": 1.66015625,
+          "recorded_pass": true,
+          "sparse": true,
+          "sparse_bound_pp": 0.01352378521731687
+        },
+        "scene-M0": {
+          "convolution_pass": true,
+          "devices": 1024,
+          "lower_bootstrap_pp": -0.29296875,
+          "lower_pp": -0.29296875,
+          "n": 1024,
+          "percentile95": [
+            0.29296875,
+            3.02734375
+          ],
+          "point_pp": 1.66015625,
+          "recorded_mc_lower_pp": -0.29296875,
+          "recorded_pass": true,
+          "sparse": false,
+          "sparse_bound_pp": -1.9052793890469242
+        },
+        "structured-C0": {
+          "convolution_pass": false,
+          "devices": 272,
+          "lower_bootstrap_pp": 0.6740196078431373,
+          "lower_pp": -5.34329455130886,
+          "n": 1632,
+          "percentile95": [
+            0.9191176470588235,
+            2.267156862745098
+          ],
+          "point_pp": 1.5318627450980393,
+          "recorded_mc_lower_pp": 0.6740196078431372,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -5.34329455130886
+        },
+        "structured-C2": {
+          "convolution_pass": false,
+          "devices": 272,
+          "lower_bootstrap_pp": 0.0,
+          "lower_pp": -5.12476429105817,
+          "n": 1632,
+          "percentile95": [
+            0.0,
+            0.30637254901960786
+          ],
+          "point_pp": 0.12254901960784313,
+          "recorded_mc_lower_pp": 0.0,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -5.12476429105817
+        },
+        "structured-M0": {
+          "convolution_pass": false,
+          "devices": 272,
+          "lower_bootstrap_pp": 0.6127450980392157,
+          "lower_pp": -7.411275506285469,
+          "n": 1632,
+          "percentile95": [
+            0.9803921568627451,
+            2.8799019607843137
+          ],
+          "point_pp": 1.8995098039215685,
+          "recorded_mc_lower_pp": 0.6127450980392156,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -7.411275506285469
+        },
+        "structured-M1": {
+          "convolution_pass": false,
+          "devices": 272,
+          "lower_bootstrap_pp": -0.42892156862745096,
+          "lower_pp": -7.581015799171248,
+          "n": 1632,
+          "percentile95": [
+            -0.12254901960784313,
+            1.286764705882353
+          ],
+          "point_pp": 0.5514705882352942,
+          "recorded_mc_lower_pp": -0.428921568627451,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -7.581015799171248
+        }
+      },
+      "seal": "5e92904fd615f160a6beca00cce0fa650a7c82a09aec3468ee2f8d0574f1a58b",
+      "sensitivity_changes": [],
+      "ticks": 1570242
+    },
+    "repeat": {
+      "changes": 801,
+      "direction_gain_limit": 76,
+      "directions": 340,
+      "episodes": 39680,
+      "groups": 5760,
+      "review": {
+        "healthy-M0": {
+          "convolution_pass": false,
+          "devices": 2048,
+          "lower_bootstrap_pp": -1.025390625,
+          "lower_pp": -1.025390625,
+          "n": 2048,
+          "percentile95": [
+            -0.78125,
+            0.390625
+          ],
+          "point_pp": -0.1953125,
+          "recorded_mc_lower_pp": -1.025390625,
+          "recorded_pass": false,
+          "sparse": false,
+          "sparse_bound_pp": -1.7800727498613893
+        },
+        "persistent-M0": {
+          "convolution_pass": true,
+          "devices": 1024,
+          "lower_bootstrap_pp": 2.44140625,
+          "lower_pp": 2.44140625,
+          "n": 1024,
+          "percentile95": [
+            3.02734375,
+            6.25
+          ],
+          "point_pp": 4.58984375,
+          "recorded_mc_lower_pp": 2.44140625,
+          "recorded_pass": true,
+          "sparse": false,
+          "sparse_bound_pp": 0.6923270223564273
+        },
+        "random-M0": {
+          "convolution_pass": true,
+          "devices": 1024,
+          "lower_bootstrap_pp": 1.26953125,
+          "lower_pp": 1.26953125,
+          "n": 1024,
+          "percentile95": [
+            1.85546875,
+            4.98046875
+          ],
+          "point_pp": 3.41796875,
+          "recorded_mc_lower_pp": 1.26953125,
+          "recorded_pass": true,
+          "sparse": false,
+          "sparse_bound_pp": -0.5412571083608548
+        },
+        "scene-M0": {
+          "convolution_pass": true,
+          "devices": 1024,
+          "lower_bootstrap_pp": 1.07421875,
+          "lower_pp": 1.07421875,
+          "n": 1024,
+          "percentile95": [
+            1.5625,
+            4.4921875
+          ],
+          "point_pp": 3.02734375,
+          "recorded_mc_lower_pp": 1.07421875,
+          "recorded_pass": true,
+          "sparse": false,
+          "sparse_bound_pp": -0.639191245169618
+        },
+        "structured-C0": {
+          "convolution_pass": false,
+          "devices": 384,
+          "lower_bootstrap_pp": 1.3454861111111112,
+          "lower_pp": -3.4121920754675177,
+          "n": 2304,
+          "percentile95": [
+            1.5625,
+            2.8211805555555554
+          ],
+          "point_pp": 2.170138888888889,
+          "recorded_mc_lower_pp": 1.345486111111111,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -3.4121920754675177
+        },
+        "structured-C2": {
+          "convolution_pass": false,
+          "devices": 384,
+          "lower_bootstrap_pp": -0.13020833333333334,
+          "lower_pp": -3.861736488167102,
+          "n": 2304,
+          "percentile95": [
+            -0.08680555555555555,
+            0.2604166666666667
+          ],
+          "point_pp": 0.08680555555555555,
+          "recorded_mc_lower_pp": -0.13020833333333331,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -3.861736488167102
+        },
+        "structured-M0": {
+          "convolution_pass": false,
+          "devices": 384,
+          "lower_bootstrap_pp": 1.3454861111111112,
+          "lower_pp": -4.9179516154089775,
+          "n": 2304,
+          "percentile95": [
+            1.6493055555555556,
+            3.298611111111111
+          ],
+          "point_pp": 2.4739583333333335,
+          "recorded_mc_lower_pp": 1.3454861111111112,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -4.9179516154089775
+        },
+        "structured-M1": {
+          "convolution_pass": false,
+          "devices": 384,
+          "lower_bootstrap_pp": -0.5208333333333334,
+          "lower_pp": -5.433065923438805,
+          "n": 2304,
+          "percentile95": [
+            -0.3038194444444444,
+            0.6510416666666666
+          ],
+          "point_pp": 0.1736111111111111,
+          "recorded_mc_lower_pp": -0.4774305555555556,
+          "recorded_pass": false,
+          "sparse": true,
+          "sparse_bound_pp": -5.433065923438805
+        }
+      },
+      "seal": "fe5d87807a6c1b1dcc93dd0146b134d35b5fb61ad4ab3fb860fb709761bd2c77",
+      "sensitivity_changes": [],
+      "ticks": 1643768
+    }
+  },
+  "revision": "cc9447a79d6cddd650030e853185388acc43e230455f0c0ccf27b99cfbf097fd"
+}

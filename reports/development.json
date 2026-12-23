@@ -1,0 +1,816 @@
+{
+  "grid": {
+    "C0": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 203
+      },
+      "random": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 188
+      },
+      "scene": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 201
+      },
+      "structured": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 576,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 443
+      }
+    },
+    "C1.2": {
+      "healthy": {
+        "agreement": 4,
+        "fired": 24,
+        "lost": 2,
+        "n": 256,
+        "new_view": 19,
+        "rescued": 2,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 1,
+        "lost": 0,
+        "n": 32,
+        "new_view": 1,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 2,
+        "fired": 26,
+        "lost": 0,
+        "n": 256,
+        "new_view": 20,
+        "rescued": 4,
+        "wins": 207
+      },
+      "random": {
+        "agreement": 11,
+        "fired": 34,
+        "lost": 0,
+        "n": 256,
+        "new_view": 27,
+        "rescued": 11,
+        "wins": 199
+      },
+      "scene": {
+        "agreement": 2,
+        "fired": 40,
+        "lost": 3,
+        "n": 256,
+        "new_view": 33,
+        "rescued": 8,
+        "wins": 206
+      },
+      "structured": {
+        "agreement": 8,
+        "fired": 61,
+        "lost": 1,
+        "n": 576,
+        "new_view": 45,
+        "rescued": 10,
+        "wins": 452
+      }
+    },
+    "C1.3": {
+      "healthy": {
+        "agreement": 2,
+        "fired": 9,
+        "lost": 0,
+        "n": 256,
+        "new_view": 8,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 2,
+        "fired": 14,
+        "lost": 0,
+        "n": 256,
+        "new_view": 11,
+        "rescued": 3,
+        "wins": 206
+      },
+      "random": {
+        "agreement": 11,
+        "fired": 24,
+        "lost": 0,
+        "n": 256,
+        "new_view": 21,
+        "rescued": 11,
+        "wins": 199
+      },
+      "scene": {
+        "agreement": 2,
+        "fired": 26,
+        "lost": 0,
+        "n": 256,
+        "new_view": 23,
+        "rescued": 7,
+        "wins": 208
+      },
+      "structured": {
+        "agreement": 7,
+        "fired": 35,
+        "lost": 1,
+        "n": 576,
+        "new_view": 22,
+        "rescued": 9,
+        "wins": 451
+      }
+    },
+    "C1.4": {
+      "healthy": {
+        "agreement": 1,
+        "fired": 3,
+        "lost": 0,
+        "n": 256,
+        "new_view": 2,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 1,
+        "fired": 8,
+        "lost": 0,
+        "n": 256,
+        "new_view": 6,
+        "rescued": 3,
+        "wins": 206
+      },
+      "random": {
+        "agreement": 11,
+        "fired": 18,
+        "lost": 0,
+        "n": 256,
+        "new_view": 15,
+        "rescued": 11,
+        "wins": 199
+      },
+      "scene": {
+        "agreement": 1,
+        "fired": 16,
+        "lost": 0,
+        "n": 256,
+        "new_view": 14,
+        "rescued": 8,
+        "wins": 209
+      },
+      "structured": {
+        "agreement": 7,
+        "fired": 26,
+        "lost": 0,
+        "n": 576,
+        "new_view": 13,
+        "rescued": 9,
+        "wins": 452
+      }
+    },
+    "C1.6": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 1,
+        "fired": 7,
+        "lost": 0,
+        "n": 256,
+        "new_view": 6,
+        "rescued": 3,
+        "wins": 206
+      },
+      "random": {
+        "agreement": 10,
+        "fired": 16,
+        "lost": 0,
+        "n": 256,
+        "new_view": 14,
+        "rescued": 11,
+        "wins": 199
+      },
+      "scene": {
+        "agreement": 1,
+        "fired": 10,
+        "lost": 0,
+        "n": 256,
+        "new_view": 10,
+        "rescued": 6,
+        "wins": 207
+      },
+      "structured": {
+        "agreement": 7,
+        "fired": 22,
+        "lost": 0,
+        "n": 576,
+        "new_view": 11,
+        "rescued": 9,
+        "wins": 452
+      }
+    },
+    "C2.2": {
+      "healthy": {
+        "agreement": 4,
+        "fired": 24,
+        "lost": 2,
+        "n": 256,
+        "new_view": 19,
+        "rescued": 0,
+        "wins": 202
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 1,
+        "lost": 0,
+        "n": 32,
+        "new_view": 1,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 2,
+        "fired": 26,
+        "lost": 0,
+        "n": 256,
+        "new_view": 20,
+        "rescued": 4,
+        "wins": 207
+      },
+      "random": {
+        "agreement": 11,
+        "fired": 34,
+        "lost": 0,
+        "n": 256,
+        "new_view": 27,
+        "rescued": 11,
+        "wins": 199
+      },
+      "scene": {
+        "agreement": 2,
+        "fired": 40,
+        "lost": 3,
+        "n": 256,
+        "new_view": 33,
+        "rescued": 8,
+        "wins": 206
+      },
+      "structured": {
+        "agreement": 8,
+        "fired": 61,
+        "lost": 1,
+        "n": 576,
+        "new_view": 43,
+        "rescued": 9,
+        "wins": 451
+      }
+    },
+    "C2.3": {
+      "healthy": {
+        "agreement": 2,
+        "fired": 9,
+        "lost": 0,
+        "n": 256,
+        "new_view": 8,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 2,
+        "fired": 14,
+        "lost": 0,
+        "n": 256,
+        "new_view": 11,
+        "rescued": 3,
+        "wins": 206
+      },
+      "random": {
+        "agreement": 11,
+        "fired": 24,
+        "lost": 0,
+        "n": 256,
+        "new_view": 20,
+        "rescued": 10,
+        "wins": 198
+      },
+      "scene": {
+        "agreement": 2,
+        "fired": 26,
+        "lost": 0,
+        "n": 256,
+        "new_view": 23,
+        "rescued": 7,
+        "wins": 208
+      },
+      "structured": {
+        "agreement": 7,
+        "fired": 35,
+        "lost": 1,
+        "n": 576,
+        "new_view": 21,
+        "rescued": 9,
+        "wins": 451
+      }
+    },
+    "C2.4": {
+      "healthy": {
+        "agreement": 1,
+        "fired": 3,
+        "lost": 0,
+        "n": 256,
+        "new_view": 2,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 1,
+        "fired": 8,
+        "lost": 0,
+        "n": 256,
+        "new_view": 6,
+        "rescued": 3,
+        "wins": 206
+      },
+      "random": {
+        "agreement": 11,
+        "fired": 18,
+        "lost": 0,
+        "n": 256,
+        "new_view": 14,
+        "rescued": 10,
+        "wins": 198
+      },
+      "scene": {
+        "agreement": 1,
+        "fired": 16,
+        "lost": 0,
+        "n": 256,
+        "new_view": 14,
+        "rescued": 8,
+        "wins": 209
+      },
+      "structured": {
+        "agreement": 7,
+        "fired": 26,
+        "lost": 0,
+        "n": 576,
+        "new_view": 12,
+        "rescued": 8,
+        "wins": 451
+      }
+    },
+    "C2.6": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 204
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 1,
+        "fired": 7,
+        "lost": 0,
+        "n": 256,
+        "new_view": 6,
+        "rescued": 3,
+        "wins": 206
+      },
+      "random": {
+        "agreement": 10,
+        "fired": 16,
+        "lost": 0,
+        "n": 256,
+        "new_view": 13,
+        "rescued": 10,
+        "wins": 198
+      },
+      "scene": {
+        "agreement": 1,
+        "fired": 10,
+        "lost": 0,
+        "n": 256,
+        "new_view": 10,
+        "rescued": 6,
+        "wins": 207
+      },
+      "structured": {
+        "agreement": 7,
+        "fired": 22,
+        "lost": 0,
+        "n": 576,
+        "new_view": 10,
+        "rescued": 8,
+        "wins": 451
+      }
+    },
+    "M0": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 213
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 196
+      },
+      "random": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 190
+      },
+      "scene": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 199
+      },
+      "structured": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 576,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 432
+      }
+    },
+    "M1.2": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 24,
+        "lost": 2,
+        "n": 256,
+        "new_view": 18,
+        "rescued": 0,
+        "wins": 211
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 1,
+        "lost": 0,
+        "n": 32,
+        "new_view": 1,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 0,
+        "fired": 35,
+        "lost": 0,
+        "n": 256,
+        "new_view": 24,
+        "rescued": 7,
+        "wins": 203
+      },
+      "random": {
+        "agreement": 0,
+        "fired": 37,
+        "lost": 1,
+        "n": 256,
+        "new_view": 29,
+        "rescued": 12,
+        "wins": 201
+      },
+      "scene": {
+        "agreement": 0,
+        "fired": 48,
+        "lost": 5,
+        "n": 256,
+        "new_view": 37,
+        "rescued": 6,
+        "wins": 200
+      },
+      "structured": {
+        "agreement": 0,
+        "fired": 77,
+        "lost": 1,
+        "n": 576,
+        "new_view": 56,
+        "rescued": 18,
+        "wins": 449
+      }
+    },
+    "M1.3": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 10,
+        "lost": 0,
+        "n": 256,
+        "new_view": 9,
+        "rescued": 0,
+        "wins": 213
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 0,
+        "fired": 21,
+        "lost": 0,
+        "n": 256,
+        "new_view": 15,
+        "rescued": 7,
+        "wins": 203
+      },
+      "random": {
+        "agreement": 0,
+        "fired": 23,
+        "lost": 0,
+        "n": 256,
+        "new_view": 20,
+        "rescued": 11,
+        "wins": 201
+      },
+      "scene": {
+        "agreement": 0,
+        "fired": 29,
+        "lost": 1,
+        "n": 256,
+        "new_view": 26,
+        "rescued": 7,
+        "wins": 205
+      },
+      "structured": {
+        "agreement": 0,
+        "fired": 46,
+        "lost": 1,
+        "n": 576,
+        "new_view": 31,
+        "rescued": 18,
+        "wins": 449
+      }
+    },
+    "M1.4": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 3,
+        "lost": 0,
+        "n": 256,
+        "new_view": 2,
+        "rescued": 0,
+        "wins": 213
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 0,
+        "fired": 16,
+        "lost": 0,
+        "n": 256,
+        "new_view": 11,
+        "rescued": 7,
+        "wins": 203
+      },
+      "random": {
+        "agreement": 0,
+        "fired": 17,
+        "lost": 0,
+        "n": 256,
+        "new_view": 14,
+        "rescued": 11,
+        "wins": 201
+      },
+      "scene": {
+        "agreement": 0,
+        "fired": 20,
+        "lost": 0,
+        "n": 256,
+        "new_view": 17,
+        "rescued": 8,
+        "wins": 207
+      },
+      "structured": {
+        "agreement": 0,
+        "fired": 37,
+        "lost": 0,
+        "n": 576,
+        "new_view": 22,
+        "rescued": 18,
+        "wins": 450
+      }
+    },
+    "M1.6": {
+      "healthy": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 256,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 213
+      },
+      "missing": {
+        "agreement": 0,
+        "fired": 0,
+        "lost": 0,
+        "n": 32,
+        "new_view": 0,
+        "rescued": 0,
+        "wins": 0
+      },
+      "persistent": {
+        "agreement": 0,
+        "fired": 15,
+        "lost": 0,
+        "n": 256,
+        "new_view": 11,
+        "rescued": 7,
+        "wins": 203
+      },
+      "random": {
+        "agreement": 0,
+        "fired": 16,
+        "lost": 0,
+        "n": 256,
+        "new_view": 14,
+        "rescued": 11,
+        "wins": 201
+      },
+      "scene": {
+        "agreement": 0,
+        "fired": 13,
+        "lost": 0,
+        "n": 256,
+        "new_view": 12,
+        "rescued": 5,
+        "wins": 204
+      },
+      "structured": {
+        "agreement": 0,
+        "fired": 33,
+        "lost": 0,
+        "n": 576,
+        "new_view": 20,
+        "rescued": 18,
+        "wins": 450
+      }
+    }
+  },
+  "parent": "8546e9281d21c0f2a43651b0b1a91a546fd4bb16af3f17b9c5bf32d8b5ec59ee",
+  "selection_keys": {
+    "2": [
+      452,
+      816,
+      -185,
+      2
+    ],
+    "3": [
+      451,
+      817,
+      -108,
+      3
+    ],
+    "4": [
+      452,
+      818,
+      -71,
+      4
+    ],
+    "6": [
+      452,
+      816,
+      -55,
+      6
+    ]
+  },
+  "threshold": 4
+}

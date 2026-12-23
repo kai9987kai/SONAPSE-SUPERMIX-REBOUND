@@ -1,0 +1,16 @@
+.upstream/
+.work/
+.venv/
+__pycache__/
+.pytest_cache/
+dist/
+*.part
+*.pyc
+*.obj
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.lock
+REBOUND-Live*.html

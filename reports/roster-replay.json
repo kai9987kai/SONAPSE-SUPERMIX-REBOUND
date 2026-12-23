@@ -1,0 +1,23 @@
+{
+  "exact": {
+    "confirm.jsonl.gz": "63faa5d34c7983002f5cf31c82aa472be4032b11db237dcfe4e2bfe823bd399a",
+    "development.jsonl.gz": "c85fcb0488706ca1f8eacdb59e683371f48c2c778bf42894a883b4d4835c145a",
+    "repeat.jsonl.gz": "b57cf407230ade0f710c1680a073719cfef55956fc0ee73fa03434b78a8199a0",
+    "smoke.jsonl.gz": "e048bda7b007ba5458d6a8a1d65af059d0f3d17827d14c5c05a745506e41b5ab",
+    "splits.json": "ecaf47913c5219612bf04093fb7860e70f08b5e26faa894a01ff2d276e377067",
+    "train.jsonl.gz": "4004a04ae24633e5077a2665b19f91e29831ec6001bc16ae9668712b040d3c1f"
+  },
+  "system": {
+    "cpu_count": 8,
+    "free_bytes": 7572996096,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 57905152,
+    "power": true,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T17:32:04+00:00"
+  }
+}

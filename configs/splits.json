@@ -1,0 +1,127 @@
+{
+  "historical_wall_layouts": 36496,
+  "near_layout_rejections": 1,
+  "panels": {
+    "confirm": {
+      "devices": 1296,
+      "groups": 4976,
+      "logical_sha256": "190753e5726bface355ec5a5ff960ffffdfeef3a7185aecfcf606c9ce2f0046b",
+      "shapes": [
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          13,
+          13
+        ]
+      ]
+    },
+    "development": {
+      "devices": 448,
+      "groups": 1088,
+      "logical_sha256": "c9218166c5598560eb5d3f35ea7ca6ea45d16a07008f3e0954c7727f81803f1b",
+      "shapes": [
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          14
+        ]
+      ]
+    },
+    "repeat": {
+      "devices": 1408,
+      "groups": 5760,
+      "logical_sha256": "b2c8c5c25ca44e54af4b5a7fce7901fe45fdc529ef021a905a5e7cc9663b24ca",
+      "shapes": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          13,
+          14
+        ]
+      ]
+    },
+    "smoke": {
+      "devices": 8,
+      "groups": 16,
+      "logical_sha256": "9851eac110aabf8858f616cb0f48c70b5665cda92b9069efcbae6a207be094aa",
+      "shapes": [
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    "train": {
+      "devices": 576,
+      "groups": 1152,
+      "logical_sha256": "091ea71ab437f37ddb71551fb31fd26f095b936b83edec40bbb82d6ff75f715b",
+      "shapes": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          13
+        ]
+      ]
+    }
+  },
+  "remaining": {
+    "column": 53,
+    "row": 12
+  },
+  "retired_nonzero": 14697,
+  "total_wall_layouts": 62480
+}

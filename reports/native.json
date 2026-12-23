@@ -1,0 +1,100 @@
+{
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "flags": [
+    "-std=c99",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wshadow",
+    "-O2"
+  ],
+  "header": "6b05cd44de467b860259aa62d00ef6b1486126918cbe810705ea35fe72b455d5",
+  "native": {
+    "arm64": {
+      "binary": "1b5649cf7c50afa4702bb3521497fa4935deb019c8ec0d402cccecd89f7898a4",
+      "emulated": false,
+      "executed": true,
+      "object_size": "rebound.obj  :\nsection           size   addr\n.text              928      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1080",
+      "static_frames": [
+        "rb_reset_v1\t0\tstatic",
+        "rb_restore_v1\t0\tstatic",
+        "rb_step_v1\t16\tstatic"
+      ],
+      "ubsan_trap": false
+    },
+    "arm64-ubsan": {
+      "binary": "591e1e450a07ec4dc33b864dc10879c438144c4660c14545bfbf89fa5e010657",
+      "emulated": false,
+      "executed": true,
+      "object_size": "rebound.obj  :\nsection           size   addr\n.text             1544      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1696",
+      "static_frames": [
+        "rb_reset_v1\t0\tstatic",
+        "rb_restore_v1\t32\tstatic",
+        "valid\t0\tstatic",
+        "rb_step_v1\t64\tstatic"
+      ],
+      "ubsan_trap": true
+    },
+    "x64": {
+      "binary": "85edde6d718db2f6903f21a9daa5f77d99f319f9e84538680985eaf5edb0e120",
+      "emulated": true,
+      "executed": true,
+      "object_size": "rebound.obj  :\nsection           size   addr\n.text              940      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1092",
+      "static_frames": [
+        "rb_reset_v1\t0\tstatic",
+        "rb_restore_v1\t0\tstatic",
+        "rb_step_v1\t104\tstatic"
+      ],
+      "ubsan_trap": false
+    },
+    "x64-ubsan": {
+      "binary": "3c298260b7df2dd94c0d3b33876d488a930fdca0da70fcc7bb16a0567887b896",
+      "emulated": true,
+      "executed": true,
+      "object_size": "rebound.obj  :\nsection           size   addr\n.text             1486      0\n.data                0      0\n.bss                 0      0\n.debug$S           152      0\n.llvm_addrsig        0      0\nTotal             1638",
+      "static_frames": [
+        "rb_reset_v1\t0\tstatic",
+        "rb_restore_v1\t56\tstatic",
+        "valid\t0\tstatic",
+        "rb_step_v1\t120\tstatic"
+      ],
+      "ubsan_trap": true
+    }
+  },
+  "sha256": "6feb707458be5cccf7f607c180ff9eb3b0965135beded415ca0839513483f530",
+  "source": "d8ce882e753c5320757bcab837cc080f5e1e4b8f33e105f1f7f386cb76180a85",
+  "state_bytes": 10,
+  "system": {
+    "cpu_count": 8,
+    "free_bytes": 7804010496,
+    "host_arch": "ARM64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 99373056,
+    "power": false,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T17:07:58+00:00"
+  },
+  "vectors": {
+    "historical": 3248,
+    "invalid": 200,
+    "left": 25,
+    "mapper": 65,
+    "records": 8383,
+    "spent": 4156,
+    "unknown": 25,
+    "wait": 3912
+  },
+  "wasm": {
+    "arch": "arm64",
+    "bytes": 1320,
+    "decisions": 8383,
+    "imports": 0,
+    "node": "v24.13.1",
+    "sha256": "7642c8e1fc145a8ca1ab5e0ea196fe2af540d3e7cc094be3824baf02758c3ffa"
+  }
+}

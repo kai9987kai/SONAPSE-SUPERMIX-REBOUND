@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "draws": 50000,
+  "seed": 1947201,
+  "family_alpha": 0.05,
+  "panels": [
+    "confirm",
+    "repeat"
+  ],
+  "contrasts": [
+    [
+      "structured",
+      "C0",
+      3,
+      0
+    ],
+    [
+      "structured",
+      "M0",
+      null,
+      0
+    ],
+    [
+      "structured",
+      "M1",
+      null,
+      0
+    ],
+    [
+      "structured",
+      "C2",
+      null,
+      0
+    ],
+    [
+      "healthy",
+      "M0",
+      null,
+      -1
+    ],
+    [
+      "persistent",
+      "M0",
+      null,
+      -2
+    ],
+    [
+      "random",
+      "M0",
+      null,
+      -2
+    ],
+    [
+      "scene",
+      "M0",
+      null,
+      -2
+    ]
+  ],
+  "if_learned": [
+    "structured",
+    "C1",
+    null,
+    0
+  ],
+  "sparse_sign_min": 12,
+  "deadline": 60,
+  "additional_guard_bytes": 32,
+  "max_python_p95_tick_ms": 5,
+  "max_peak_worker_mib": 512
+}

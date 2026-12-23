@@ -1,0 +1,1143 @@
+{
+  "episodes": 39680,
+  "groups": 5760,
+  "paired": {
+    "healthy": {
+      "C0-C1": {
+        "left": 1779,
+        "losses": 1,
+        "n": 2048,
+        "rescues": 0,
+        "right": 1780,
+        "ties": 2047
+      },
+      "C0-C2": {
+        "left": 1779,
+        "losses": 1,
+        "n": 2048,
+        "rescues": 0,
+        "right": 1780,
+        "ties": 2047
+      },
+      "C0-M0": {
+        "left": 1779,
+        "losses": 23,
+        "n": 2048,
+        "rescues": 18,
+        "right": 1784,
+        "ties": 2007
+      },
+      "C0-M1": {
+        "left": 1779,
+        "losses": 23,
+        "n": 2048,
+        "rescues": 18,
+        "right": 1784,
+        "ties": 2007
+      },
+      "C1-C0": {
+        "left": 1780,
+        "losses": 0,
+        "n": 2048,
+        "rescues": 1,
+        "right": 1779,
+        "ties": 2047
+      },
+      "C1-C2": {
+        "left": 1780,
+        "losses": 0,
+        "n": 2048,
+        "rescues": 0,
+        "right": 1780,
+        "ties": 2048
+      },
+      "C1-M0": {
+        "left": 1780,
+        "losses": 22,
+        "n": 2048,
+        "rescues": 18,
+        "right": 1784,
+        "ties": 2008
+      },
+      "C1-M1": {
+        "left": 1780,
+        "losses": 22,
+        "n": 2048,
+        "rescues": 18,
+        "right": 1784,
+        "ties": 2008
+      },
+      "C2-C0": {
+        "left": 1780,
+        "losses": 0,
+        "n": 2048,
+        "rescues": 1,
+        "right": 1779,
+        "ties": 2047
+      },
+      "C2-C1": {
+        "left": 1780,
+        "losses": 0,
+        "n": 2048,
+        "rescues": 0,
+        "right": 1780,
+        "ties": 2048
+      },
+      "C2-M0": {
+        "left": 1780,
+        "losses": 22,
+        "n": 2048,
+        "rescues": 18,
+        "right": 1784,
+        "ties": 2008
+      },
+      "C2-M1": {
+        "left": 1780,
+        "losses": 22,
+        "n": 2048,
+        "rescues": 18,
+        "right": 1784,
+        "ties": 2008
+      },
+      "M0-C0": {
+        "left": 1784,
+        "losses": 18,
+        "n": 2048,
+        "rescues": 23,
+        "right": 1779,
+        "ties": 2007
+      },
+      "M0-C1": {
+        "left": 1784,
+        "losses": 18,
+        "n": 2048,
+        "rescues": 22,
+        "right": 1780,
+        "ties": 2008
+      },
+      "M0-C2": {
+        "left": 1784,
+        "losses": 18,
+        "n": 2048,
+        "rescues": 22,
+        "right": 1780,
+        "ties": 2008
+      },
+      "M0-M1": {
+        "left": 1784,
+        "losses": 0,
+        "n": 2048,
+        "rescues": 0,
+        "right": 1784,
+        "ties": 2048
+      },
+      "M1-C0": {
+        "left": 1784,
+        "losses": 18,
+        "n": 2048,
+        "rescues": 23,
+        "right": 1779,
+        "ties": 2007
+      },
+      "M1-C1": {
+        "left": 1784,
+        "losses": 18,
+        "n": 2048,
+        "rescues": 22,
+        "right": 1780,
+        "ties": 2008
+      },
+      "M1-C2": {
+        "left": 1784,
+        "losses": 18,
+        "n": 2048,
+        "rescues": 22,
+        "right": 1780,
+        "ties": 2008
+      },
+      "M1-M0": {
+        "left": 1784,
+        "losses": 0,
+        "n": 2048,
+        "rescues": 0,
+        "right": 1784,
+        "ties": 2048
+      }
+    },
+    "missing": {
+      "C0-C1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C0-C2": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C0-M0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C0-M1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C1-C0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C1-C2": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C1-M0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C1-M1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C2-C0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C2-C1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C2-M0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "C2-M1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M0-C0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M0-C1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M0-C2": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M0-M1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M1-C0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M1-C1": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M1-C2": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      },
+      "M1-M0": {
+        "left": 1,
+        "losses": 0,
+        "n": 128,
+        "rescues": 0,
+        "right": 1,
+        "ties": 128
+      }
+    },
+    "persistent": {
+      "C0-C1": {
+        "left": 880,
+        "losses": 8,
+        "n": 1024,
+        "rescues": 0,
+        "right": 888,
+        "ties": 1016
+      },
+      "C0-C2": {
+        "left": 880,
+        "losses": 6,
+        "n": 1024,
+        "rescues": 0,
+        "right": 886,
+        "ties": 1018
+      },
+      "C0-M0": {
+        "left": 880,
+        "losses": 16,
+        "n": 1024,
+        "rescues": 55,
+        "right": 841,
+        "ties": 953
+      },
+      "C0-M1": {
+        "left": 880,
+        "losses": 20,
+        "n": 1024,
+        "rescues": 23,
+        "right": 877,
+        "ties": 981
+      },
+      "C1-C0": {
+        "left": 888,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 8,
+        "right": 880,
+        "ties": 1016
+      },
+      "C1-C2": {
+        "left": 888,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 2,
+        "right": 886,
+        "ties": 1022
+      },
+      "C1-M0": {
+        "left": 888,
+        "losses": 12,
+        "n": 1024,
+        "rescues": 59,
+        "right": 841,
+        "ties": 953
+      },
+      "C1-M1": {
+        "left": 888,
+        "losses": 12,
+        "n": 1024,
+        "rescues": 23,
+        "right": 877,
+        "ties": 989
+      },
+      "C2-C0": {
+        "left": 886,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 6,
+        "right": 880,
+        "ties": 1018
+      },
+      "C2-C1": {
+        "left": 886,
+        "losses": 2,
+        "n": 1024,
+        "rescues": 0,
+        "right": 888,
+        "ties": 1022
+      },
+      "C2-M0": {
+        "left": 886,
+        "losses": 14,
+        "n": 1024,
+        "rescues": 59,
+        "right": 841,
+        "ties": 951
+      },
+      "C2-M1": {
+        "left": 886,
+        "losses": 14,
+        "n": 1024,
+        "rescues": 23,
+        "right": 877,
+        "ties": 987
+      },
+      "M0-C0": {
+        "left": 841,
+        "losses": 55,
+        "n": 1024,
+        "rescues": 16,
+        "right": 880,
+        "ties": 953
+      },
+      "M0-C1": {
+        "left": 841,
+        "losses": 59,
+        "n": 1024,
+        "rescues": 12,
+        "right": 888,
+        "ties": 953
+      },
+      "M0-C2": {
+        "left": 841,
+        "losses": 59,
+        "n": 1024,
+        "rescues": 14,
+        "right": 886,
+        "ties": 951
+      },
+      "M0-M1": {
+        "left": 841,
+        "losses": 36,
+        "n": 1024,
+        "rescues": 0,
+        "right": 877,
+        "ties": 988
+      },
+      "M1-C0": {
+        "left": 877,
+        "losses": 23,
+        "n": 1024,
+        "rescues": 20,
+        "right": 880,
+        "ties": 981
+      },
+      "M1-C1": {
+        "left": 877,
+        "losses": 23,
+        "n": 1024,
+        "rescues": 12,
+        "right": 888,
+        "ties": 989
+      },
+      "M1-C2": {
+        "left": 877,
+        "losses": 23,
+        "n": 1024,
+        "rescues": 14,
+        "right": 886,
+        "ties": 987
+      },
+      "M1-M0": {
+        "left": 877,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 36,
+        "right": 841,
+        "ties": 988
+      }
+    },
+    "random": {
+      "C0-C1": {
+        "left": 818,
+        "losses": 61,
+        "n": 1024,
+        "rescues": 0,
+        "right": 879,
+        "ties": 963
+      },
+      "C0-C2": {
+        "left": 818,
+        "losses": 63,
+        "n": 1024,
+        "rescues": 0,
+        "right": 881,
+        "ties": 961
+      },
+      "C0-M0": {
+        "left": 818,
+        "losses": 39,
+        "n": 1024,
+        "rescues": 13,
+        "right": 844,
+        "ties": 972
+      },
+      "C0-M1": {
+        "left": 818,
+        "losses": 78,
+        "n": 1024,
+        "rescues": 9,
+        "right": 887,
+        "ties": 937
+      },
+      "C1-C0": {
+        "left": 879,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 61,
+        "right": 818,
+        "ties": 963
+      },
+      "C1-C2": {
+        "left": 879,
+        "losses": 6,
+        "n": 1024,
+        "rescues": 4,
+        "right": 881,
+        "ties": 1014
+      },
+      "C1-M0": {
+        "left": 879,
+        "losses": 17,
+        "n": 1024,
+        "rescues": 52,
+        "right": 844,
+        "ties": 955
+      },
+      "C1-M1": {
+        "left": 879,
+        "losses": 18,
+        "n": 1024,
+        "rescues": 10,
+        "right": 887,
+        "ties": 996
+      },
+      "C2-C0": {
+        "left": 881,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 63,
+        "right": 818,
+        "ties": 961
+      },
+      "C2-C1": {
+        "left": 881,
+        "losses": 4,
+        "n": 1024,
+        "rescues": 6,
+        "right": 879,
+        "ties": 1014
+      },
+      "C2-M0": {
+        "left": 881,
+        "losses": 17,
+        "n": 1024,
+        "rescues": 54,
+        "right": 844,
+        "ties": 953
+      },
+      "C2-M1": {
+        "left": 881,
+        "losses": 17,
+        "n": 1024,
+        "rescues": 11,
+        "right": 887,
+        "ties": 996
+      },
+      "M0-C0": {
+        "left": 844,
+        "losses": 13,
+        "n": 1024,
+        "rescues": 39,
+        "right": 818,
+        "ties": 972
+      },
+      "M0-C1": {
+        "left": 844,
+        "losses": 52,
+        "n": 1024,
+        "rescues": 17,
+        "right": 879,
+        "ties": 955
+      },
+      "M0-C2": {
+        "left": 844,
+        "losses": 54,
+        "n": 1024,
+        "rescues": 17,
+        "right": 881,
+        "ties": 953
+      },
+      "M0-M1": {
+        "left": 844,
+        "losses": 43,
+        "n": 1024,
+        "rescues": 0,
+        "right": 887,
+        "ties": 981
+      },
+      "M1-C0": {
+        "left": 887,
+        "losses": 9,
+        "n": 1024,
+        "rescues": 78,
+        "right": 818,
+        "ties": 937
+      },
+      "M1-C1": {
+        "left": 887,
+        "losses": 10,
+        "n": 1024,
+        "rescues": 18,
+        "right": 879,
+        "ties": 996
+      },
+      "M1-C2": {
+        "left": 887,
+        "losses": 11,
+        "n": 1024,
+        "rescues": 17,
+        "right": 881,
+        "ties": 996
+      },
+      "M1-M0": {
+        "left": 887,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 43,
+        "right": 844,
+        "ties": 981
+      }
+    },
+    "scene": {
+      "C0-C1": {
+        "left": 882,
+        "losses": 14,
+        "n": 1024,
+        "rescues": 1,
+        "right": 895,
+        "ties": 1009
+      },
+      "C0-C2": {
+        "left": 882,
+        "losses": 13,
+        "n": 1024,
+        "rescues": 1,
+        "right": 894,
+        "ties": 1010
+      },
+      "C0-M0": {
+        "left": 882,
+        "losses": 14,
+        "n": 1024,
+        "rescues": 32,
+        "right": 864,
+        "ties": 978
+      },
+      "C0-M1": {
+        "left": 882,
+        "losses": 27,
+        "n": 1024,
+        "rescues": 25,
+        "right": 884,
+        "ties": 972
+      },
+      "C1-C0": {
+        "left": 895,
+        "losses": 1,
+        "n": 1024,
+        "rescues": 14,
+        "right": 882,
+        "ties": 1009
+      },
+      "C1-C2": {
+        "left": 895,
+        "losses": 0,
+        "n": 1024,
+        "rescues": 1,
+        "right": 894,
+        "ties": 1023
+      },
+      "C1-M0": {
+        "left": 895,
+        "losses": 14,
+        "n": 1024,
+        "rescues": 45,
+        "right": 864,
+        "ties": 965
+      },
+      "C1-M1": {
+        "left": 895,
+        "losses": 13,
+        "n": 1024,
+        "rescues": 24,
+        "right": 884,
+        "ties": 987
+      },
+      "C2-C0": {
+        "left": 894,
+        "losses": 1,
+        "n": 1024,
+        "rescues": 13,
+        "right": 882,
+        "ties": 1010
+      },
+      "C2-C1": {
+        "left": 894,
+        "losses": 1,
+        "n": 1024,
+        "rescues": 0,
+        "right": 895,
+        "ties": 1023
+      },
+      "C2-M0": {
+        "left": 894,
+        "losses": 15,
+        "n": 1024,
+        "rescues": 45,
+        "right": 864,
+        "ties": 964
+      },
+      "C2-M1": {
+        "left": 894,
+        "losses": 14,
+        "n": 1024,
+        "rescues": 24,
+        "right": 884,
+        "ties": 986
+      },
+      "M0-C0": {
+        "left": 864,
+        "losses": 32,
+        "n": 1024,
+        "rescues": 14,
+        "right": 882,
+        "ties": 978
+      },
+      "M0-C1": {
+        "left": 864,
+        "losses": 45,
+        "n": 1024,
+        "rescues": 14,
+        "right": 895,
+        "ties": 965
+      },
+      "M0-C2": {
+        "left": 864,
+        "losses": 45,
+        "n": 1024,
+        "rescues": 15,
+        "right": 894,
+        "ties": 964
+      },
+      "M0-M1": {
+        "left": 864,
+        "losses": 24,
+        "n": 1024,
+        "rescues": 4,
+        "right": 884,
+        "ties": 996
+      },
+      "M1-C0": {
+        "left": 884,
+        "losses": 25,
+        "n": 1024,
+        "rescues": 27,
+        "right": 882,
+        "ties": 972
+      },
+      "M1-C1": {
+        "left": 884,
+        "losses": 24,
+        "n": 1024,
+        "rescues": 13,
+        "right": 895,
+        "ties": 987
+      },
+      "M1-C2": {
+        "left": 884,
+        "losses": 24,
+        "n": 1024,
+        "rescues": 14,
+        "right": 894,
+        "ties": 986
+      },
+      "M1-M0": {
+        "left": 884,
+        "losses": 4,
+        "n": 1024,
+        "rescues": 24,
+        "right": 864,
+        "ties": 996
+      }
+    },
+    "structured": {
+      "C0-C1": {
+        "left": 1960,
+        "losses": 50,
+        "n": 2304,
+        "rescues": 0,
+        "right": 2010,
+        "ties": 2254
+      },
+      "C0-C2": {
+        "left": 1960,
+        "losses": 48,
+        "n": 2304,
+        "rescues": 0,
+        "right": 2008,
+        "ties": 2256
+      },
+      "C0-M0": {
+        "left": 1960,
+        "losses": 29,
+        "n": 2304,
+        "rescues": 36,
+        "right": 1953,
+        "ties": 2239
+      },
+      "C0-M1": {
+        "left": 1960,
+        "losses": 64,
+        "n": 2304,
+        "rescues": 18,
+        "right": 2006,
+        "ties": 2222
+      },
+      "C1-C0": {
+        "left": 2010,
+        "losses": 0,
+        "n": 2304,
+        "rescues": 50,
+        "right": 1960,
+        "ties": 2254
+      },
+      "C1-C2": {
+        "left": 2010,
+        "losses": 1,
+        "n": 2304,
+        "rescues": 3,
+        "right": 2008,
+        "ties": 2300
+      },
+      "C1-M0": {
+        "left": 2010,
+        "losses": 14,
+        "n": 2304,
+        "rescues": 71,
+        "right": 1953,
+        "ties": 2219
+      },
+      "C1-M1": {
+        "left": 2010,
+        "losses": 14,
+        "n": 2304,
+        "rescues": 18,
+        "right": 2006,
+        "ties": 2272
+      },
+      "C2-C0": {
+        "left": 2008,
+        "losses": 0,
+        "n": 2304,
+        "rescues": 48,
+        "right": 1960,
+        "ties": 2256
+      },
+      "C2-C1": {
+        "left": 2008,
+        "losses": 3,
+        "n": 2304,
+        "rescues": 1,
+        "right": 2010,
+        "ties": 2300
+      },
+      "C2-M0": {
+        "left": 2008,
+        "losses": 16,
+        "n": 2304,
+        "rescues": 71,
+        "right": 1953,
+        "ties": 2217
+      },
+      "C2-M1": {
+        "left": 2008,
+        "losses": 16,
+        "n": 2304,
+        "rescues": 18,
+        "right": 2006,
+        "ties": 2270
+      },
+      "M0-C0": {
+        "left": 1953,
+        "losses": 36,
+        "n": 2304,
+        "rescues": 29,
+        "right": 1960,
+        "ties": 2239
+      },
+      "M0-C1": {
+        "left": 1953,
+        "losses": 71,
+        "n": 2304,
+        "rescues": 14,
+        "right": 2010,
+        "ties": 2219
+      },
+      "M0-C2": {
+        "left": 1953,
+        "losses": 71,
+        "n": 2304,
+        "rescues": 16,
+        "right": 2008,
+        "ties": 2217
+      },
+      "M0-M1": {
+        "left": 1953,
+        "losses": 53,
+        "n": 2304,
+        "rescues": 0,
+        "right": 2006,
+        "ties": 2251
+      },
+      "M1-C0": {
+        "left": 2006,
+        "losses": 18,
+        "n": 2304,
+        "rescues": 64,
+        "right": 1960,
+        "ties": 2222
+      },
+      "M1-C1": {
+        "left": 2006,
+        "losses": 18,
+        "n": 2304,
+        "rescues": 14,
+        "right": 2010,
+        "ties": 2272
+      },
+      "M1-C2": {
+        "left": 2006,
+        "losses": 18,
+        "n": 2304,
+        "rescues": 16,
+        "right": 2008,
+        "ties": 2270
+      },
+      "M1-M0": {
+        "left": 2006,
+        "losses": 0,
+        "n": 2304,
+        "rescues": 53,
+        "right": 1953,
+        "ties": 2251
+      }
+    },
+    "transfer": {
+      "C0-C1": {
+        "left": 304,
+        "losses": 20,
+        "n": 384,
+        "rescues": 0,
+        "right": 324,
+        "ties": 364
+      },
+      "C0-C2": {
+        "left": 304,
+        "losses": 18,
+        "n": 384,
+        "rescues": 0,
+        "right": 322,
+        "ties": 366
+      },
+      "C0-M0": {
+        "left": 304,
+        "losses": 11,
+        "n": 384,
+        "rescues": 11,
+        "right": 304,
+        "ties": 362
+      },
+      "C0-M1": {
+        "left": 304,
+        "losses": 25,
+        "n": 384,
+        "rescues": 5,
+        "right": 324,
+        "ties": 354
+      },
+      "C1-C0": {
+        "left": 324,
+        "losses": 0,
+        "n": 384,
+        "rescues": 20,
+        "right": 304,
+        "ties": 364
+      },
+      "C1-C2": {
+        "left": 324,
+        "losses": 0,
+        "n": 384,
+        "rescues": 2,
+        "right": 322,
+        "ties": 382
+      },
+      "C1-M0": {
+        "left": 324,
+        "losses": 5,
+        "n": 384,
+        "rescues": 25,
+        "right": 304,
+        "ties": 354
+      },
+      "C1-M1": {
+        "left": 324,
+        "losses": 6,
+        "n": 384,
+        "rescues": 6,
+        "right": 324,
+        "ties": 372
+      },
+      "C2-C0": {
+        "left": 322,
+        "losses": 0,
+        "n": 384,
+        "rescues": 18,
+        "right": 304,
+        "ties": 366
+      },
+      "C2-C1": {
+        "left": 322,
+        "losses": 2,
+        "n": 384,
+        "rescues": 0,
+        "right": 324,
+        "ties": 382
+      },
+      "C2-M0": {
+        "left": 322,
+        "losses": 7,
+        "n": 384,
+        "rescues": 25,
+        "right": 304,
+        "ties": 352
+      },
+      "C2-M1": {
+        "left": 322,
+        "losses": 8,
+        "n": 384,
+        "rescues": 6,
+        "right": 324,
+        "ties": 370
+      },
+      "M0-C0": {
+        "left": 304,
+        "losses": 11,
+        "n": 384,
+        "rescues": 11,
+        "right": 304,
+        "ties": 362
+      },
+      "M0-C1": {
+        "left": 304,
+        "losses": 25,
+        "n": 384,
+        "rescues": 5,
+        "right": 324,
+        "ties": 354
+      },
+      "M0-C2": {
+        "left": 304,
+        "losses": 25,
+        "n": 384,
+        "rescues": 7,
+        "right": 322,
+        "ties": 352
+      },
+      "M0-M1": {
+        "left": 304,
+        "losses": 20,
+        "n": 384,
+        "rescues": 0,
+        "right": 324,
+        "ties": 364
+      },
+      "M1-C0": {
+        "left": 324,
+        "losses": 5,
+        "n": 384,
+        "rescues": 25,
+        "right": 304,
+        "ties": 354
+      },
+      "M1-C1": {
+        "left": 324,
+        "losses": 6,
+        "n": 384,
+        "rescues": 6,
+        "right": 324,
+        "ties": 372
+      },
+      "M1-C2": {
+        "left": 324,
+        "losses": 6,
+        "n": 384,
+        "rescues": 8,
+        "right": 322,
+        "ties": 370
+      },
+      "M1-M0": {
+        "left": 324,
+        "losses": 0,
+        "n": 384,
+        "rescues": 20,
+        "right": 304,
+        "ties": 364
+      }
+    }
+  },
+  "panel": "repeat",
+  "seal": "fe5d87807a6c1b1dcc93dd0146b134d35b5fb61ad4ab3fb860fb709761bd2c77",
+  "ticks": 1643768
+}

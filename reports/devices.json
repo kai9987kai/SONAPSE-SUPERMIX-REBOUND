@@ -1,0 +1,58 @@
+{
+  "masks_per_device": 2,
+  "new_devices": 3736,
+  "new_masks": 7472,
+  "new_radius": 4,
+  "old_pairs": 7094,
+  "old_radius": 2,
+  "ordered_joint_poses": 16,
+  "panels": {
+    "confirm": {
+      "devices": 1296,
+      "families": {
+        "column": 136,
+        "ordinary": 1024,
+        "row": 136
+      },
+      "sha256": "63faa5d34c7983002f5cf31c82aa472be4032b11db237dcfe4e2bfe823bd399a"
+    },
+    "development": {
+      "devices": 448,
+      "families": {
+        "column": 96,
+        "ordinary": 256,
+        "row": 96
+      },
+      "sha256": "c85fcb0488706ca1f8eacdb59e683371f48c2c778bf42894a883b4d4835c145a"
+    },
+    "repeat": {
+      "devices": 1408,
+      "families": {
+        "column": 192,
+        "ordinary": 1024,
+        "row": 192
+      },
+      "sha256": "b57cf407230ade0f710c1680a073719cfef55956fc0ee73fa03434b78a8199a0"
+    },
+    "smoke": {
+      "devices": 8,
+      "families": {
+        "column": 2,
+        "ordinary": 4,
+        "row": 2
+      },
+      "sha256": "e048bda7b007ba5458d6a8a1d65af059d0f3d17827d14c5c05a745506e41b5ab"
+    },
+    "train": {
+      "devices": 576,
+      "families": {
+        "column": 192,
+        "ordinary": 192,
+        "row": 192
+      },
+      "sha256": "4004a04ae24633e5077a2665b19f91e29831ec6001bc16ae9668712b040d3c1f"
+    }
+  },
+  "retired_masks": 14697,
+  "source": "68cf6df50c9e50a329536f20e194423e502f90fdb9b934e035759b523a315cf4"
+}

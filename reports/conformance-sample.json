@@ -1,0 +1,107 @@
+{
+  "binaries": {
+    "arm64": {
+      "emulated": false,
+      "sanitized": false,
+      "sha256": "4f01b6a71e81e088b2e97dbebe9076b434261a153bbcea40deda0efd92fe14b6"
+    },
+    "arm64-ubsan": {
+      "emulated": false,
+      "sanitized": true,
+      "sha256": "59c053027f82dc37c20a60c4f31e31b55b5e84716c4f884685387ad03af2c596"
+    },
+    "wasm": {
+      "arch": "arm64",
+      "node": "v24.13.1",
+      "sha256": "64c60d0ea3f7f64b83236276807b9d0aa45a9c1f3751eb2abcfa45555909cef3"
+    },
+    "x64": {
+      "emulated": true,
+      "sanitized": false,
+      "sha256": "522ebb54af0a2dd48bfd1fee15b4cc5c85e87dd56801a03b3fd105d489492507"
+    },
+    "x64-ubsan": {
+      "emulated": true,
+      "sanitized": true,
+      "sha256": "4b4fd5e3201dfff919739f3178c6fb8fea076d48db000e8604ee1ab6df48fe1a"
+    }
+  },
+  "checkpoint": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "complete": false,
+  "host": {
+    "cpu_count": 8,
+    "free_bytes": 7521320960,
+    "host_arch": "AMD64",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.28120-SP0",
+    "peak_bytes": 71155712,
+    "power": true,
+    "process": "win-amd64",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": "1",
+    "utc": "2026-12-22T17:43:32+00:00"
+  },
+  "lock": "16fe8bcb9ffe78378a9d8649cbc8db7d46b8dcf46bb6add9a705f090db36198b",
+  "machine": {
+    "os": "arm64",
+    "python_target": "win-amd64",
+    "wow_machine": "unspecified"
+  },
+  "native_restore_each_step": true,
+  "panels": {
+    "confirm": {
+      "batches": [
+        {
+          "elapsed": {
+            "arm64": 0.16505320000032953,
+            "arm64-ubsan": 0.2337958999996772,
+            "wasm": 0.26298229999974865,
+            "x64": 0.21612839999988864,
+            "x64-ubsan": 0.33643279999978404
+          },
+          "episodes": 475,
+          "interventions": 7,
+          "sha256": "cd22b8e2fd13077e7b06f4ca9d6e0cbf694cf7b03561818b8cdfacbd1c4cf5b3",
+          "start": 0,
+          "ticks": 20003
+        }
+      ],
+      "episodes": 475,
+      "interventions": 7,
+      "seal": "5e92904fd615f160a6beca00cce0fa650a7c82a09aec3468ee2f8d0574f1a58b",
+      "ticks": 20003
+    },
+    "repeat": {
+      "batches": [
+        {
+          "elapsed": {
+            "arm64": 0.16255619999992632,
+            "arm64-ubsan": 0.7943869000000632,
+            "wasm": 2.9787280000000464,
+            "x64": 1.6437836000000061,
+            "x64-ubsan": 3.1128789999997935
+          },
+          "episodes": 515,
+          "interventions": 3,
+          "sha256": "db1ec329cd01daef117ee9b12bda76f3279fc054542d3902980953d9344f80eb",
+          "start": 0,
+          "ticks": 23086
+        }
+      ],
+      "episodes": 515,
+      "interventions": 3,
+      "seal": "fe5d87807a6c1b1dcc93dd0146b134d35b5fb61ad4ab3fb860fb709761bd2c77",
+      "ticks": 23086
+    }
+  },
+  "sources": {
+    "adapter.c": "99b8e9709cb13481ace63339c998d4ab7efe666428d9400247a152da88e89fcc",
+    "conform.cjs": "09e9201d064754d581612bdd214e5e97253bce81648a4b5b3ac3cf1b3c9cb85d",
+    "conformance.c": "883ebdd3e431866151d1f4cadb1a11c868ecb4c6b0ea1389a3389b614f6deb46",
+    "conformance.py": "a5dd726c6c1f0ac343896c6652b268b0f82d4e18f49e34633c08b1973ac722fd",
+    "parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "rebound.c": "d8ce882e753c5320757bcab837cc080f5e1e4b8f33e105f1f7f386cb76180a85",
+    "stream.py": "1fc55ca399290c695bf95a11bc69665d63802d1948dcde485f01472cd82ac019"
+  }
+}

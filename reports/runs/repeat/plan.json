@@ -1,0 +1,35 @@
+{
+  "arms": [
+    "M0",
+    "C0",
+    "C1",
+    "M1",
+    "C2"
+  ],
+  "groups": 5760,
+  "imported": "3a8dd6f65424def3ff7df334fa9614f8949c5db084586aece39e544e2b73f008",
+  "lock": "8e6a16a60a73abf5464e538944f8101579bad9a245dfe9a85a2d31ecf03d6314",
+  "name": "repeat",
+  "release": "8fa39f85664ad89b6d35033883e03b14a6f0c362",
+  "schema": "rb-1",
+  "shards": 180,
+  "sources": {
+    "DEVELOPMENT.md": "d8198964fcc917ad69eaf065b71a228f2690c5e765158f4cb1fd8c28b277af1d",
+    "bench/__init__.py": "2972a07dc648a8ed1839f264526667ffce0e9bf392d87b9366c971962e4e84b9",
+    "bench/agent_run.py": "e21915c06fe363e84e7c4e2a19ecf4133e2ee3b1f105b77459f005aa06d7e796",
+    "bench/cohort.py": "73f1e8d60eb56c8fddfb3f0746d6e358dadda182d30e8f68ce4b0efc5f044091",
+    "bench/files.py": "2e73d3753024d978c69b0d8753da638d3df62e8e3427e24f54e8de73f5985ffb",
+    "bench/layout.py": "b4a8a0ed5fba23b356ad70f41d5245fc1890086cf2f1c245ccfe1dd29ef4a186",
+    "bench/setup.py": "06ea0dd88125d56a7feadaf8a19af8ca086ed2ee6be0a268236a6749f3594dcd",
+    "bench/shards.py": "38e94a6019b72200caf109ec933ecbd5337ca4cd74cb4c7c4c8cfcbccf75e95e",
+    "configs/design.json": "25bafb728d03433649fb01446330fe37e416be82f2abe71a612aa2dd01dbcfad",
+    "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+    "src/__init__.py": "adecfa3906573398d01b70a831905c77fff276b2d71e1c095ab37c05956f6cbf",
+    "src/controller.py": "c1c873a0f74dbef5a695e05011b71cf1fd94fcaaf55a607d5dd300270bcdc251",
+    "src/guard.py": "cb2fc067b0962ea84b21d5cb80b83c5e1942e6c6b315217cdc47a391074b2380",
+    "src/vendor.py": "0eda71e0f14f79f7f66db9dd6a2b38211f3bba215acc4ea4be49afe1feebe072"
+  },
+  "split": "b57cf407230ade0f710c1680a073719cfef55956fc0ee73fa03434b78a8199a0",
+  "threshold": 4,
+  "width": 32
+}

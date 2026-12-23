@@ -1,0 +1,1883 @@
+{
+  "arms": [
+    "M0",
+    "C0",
+    "C1",
+    "M1",
+    "C2"
+  ],
+  "holdout": false,
+  "records": 6144,
+  "seal": "a20db0e26a9e6e2564404e66bdbc5761e9947bcbc281a43d34f6da4cd670290c",
+  "slices": {
+    "all": {
+      "contrasts": {
+        "C0": {
+          "left": 4726,
+          "losses": 6,
+          "n": 6144,
+          "rescues": 126,
+          "right": 4606,
+          "ties": 6012
+        },
+        "C2": {
+          "left": 4726,
+          "losses": 4,
+          "n": 6144,
+          "rescues": 48,
+          "right": 4682,
+          "ties": 6092
+        },
+        "M0": {
+          "left": 4726,
+          "losses": 273,
+          "n": 6144,
+          "rescues": 253,
+          "right": 4746,
+          "ties": 5618
+        },
+        "M1": {
+          "left": 4726,
+          "losses": 293,
+          "n": 6144,
+          "rescues": 181,
+          "right": 4838,
+          "ties": 5670
+        }
+      },
+      "details": {
+        "C0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 431,
+            "abstained": 6144,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 37607,
+            "calls": 319493,
+            "changed_next": 0,
+            "correct": 189292,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 36298,
+            "identified": 189292,
+            "lost_original": 0,
+            "n": 6144,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 4606,
+            "pickups": 25605,
+            "probes": 1160,
+            "rejected": 4921,
+            "streak_sum": 0,
+            "ticks": 262440,
+            "timeouts": 1538,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 4606
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/column/97"
+            ],
+            "worst": [
+              -0.5,
+              "confirm/column/440"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 4331,
+            "0": 757,
+            "1": 368,
+            "10": 7,
+            "11": 4,
+            "12": 3,
+            "13": 3,
+            "14": 1,
+            "2": 235,
+            "20": 1,
+            "3": 158,
+            "4": 80,
+            "5": 55,
+            "6": 46,
+            "7": 33,
+            "8": 26,
+            "9": 36
+          },
+          "mean_pickups": 4.16748046875,
+          "mean_ticks": 42.71484375,
+          "reasons": {
+            "none": 6144
+          },
+          "success_pct": 74.96744791666667,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "C1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.23521320495185694,
+          "counts": {
+            "absent": 431,
+            "abstained": 5417,
+            "added_ticks_on_winners": 43,
+            "after_win": 171,
+            "agreement_fires": 334,
+            "agreement_frames": 34342,
+            "calls": 310851,
+            "changed_next": 600,
+            "correct": 194747,
+            "delayed_original": 28,
+            "fired": 727,
+            "hits": 27131,
+            "identified": 194747,
+            "lost_original": 6,
+            "n": 6144,
+            "needless": 51,
+            "no_next": 0,
+            "original_wins": 4606,
+            "pickups": 26300,
+            "probes": 1178,
+            "rejected": 5037,
+            "streak_sum": 28841,
+            "ticks": 259968,
+            "timeouts": 1418,
+            "triggers_t": 5885,
+            "unknown_frames": 0,
+            "won": 4726
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/row/68"
+            ],
+            "worst": [
+              -0.375,
+              "confirm/column/412"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 4053,
+            "0": 757,
+            "1": 368,
+            "10": 7,
+            "11": 6,
+            "12": 5,
+            "13": 3,
+            "14": 4,
+            "15": 2,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 1,
+            "2": 235,
+            "20": 2,
+            "22": 3,
+            "23": 1,
+            "24": 3,
+            "25": 1,
+            "27": 3,
+            "28": 1,
+            "3": 291,
+            "30": 2,
+            "31": 2,
+            "33": 1,
+            "37": 1,
+            "38": 1,
+            "4": 126,
+            "41": 3,
+            "5": 92,
+            "50": 1,
+            "53": 1,
+            "54": 1,
+            "6": 67,
+            "7": 40,
+            "8": 23,
+            "9": 33
+          },
+          "mean_pickups": 4.280598958333333,
+          "mean_ticks": 42.3125,
+          "reasons": {
+            "left": 426,
+            "mapper": 301,
+            "none": 5417
+          },
+          "success_pct": 76.92057291666667,
+          "trigger_rate_on_original_wins": 0.01107251411202779
+        },
+        "C2": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.1746905089408528,
+          "counts": {
+            "absent": 431,
+            "abstained": 5417,
+            "added_ticks_on_winners": 61,
+            "after_win": 127,
+            "agreement_fires": 334,
+            "agreement_frames": 35817,
+            "calls": 314731,
+            "changed_next": 564,
+            "correct": 192711,
+            "delayed_original": 29,
+            "fired": 727,
+            "hits": 29773,
+            "identified": 192711,
+            "lost_original": 6,
+            "n": 6144,
+            "needless": 51,
+            "no_next": 0,
+            "original_wins": 4606,
+            "pickups": 26051,
+            "probes": 1177,
+            "rejected": 4981,
+            "streak_sum": 31290,
+            "ticks": 260839,
+            "timeouts": 1462,
+            "triggers_t": 5885,
+            "unknown_frames": 0,
+            "won": 4682
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/row/68"
+            ],
+            "worst": [
+              -0.5,
+              "confirm/row/214"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 4053,
+            "0": 757,
+            "1": 368,
+            "10": 7,
+            "11": 6,
+            "12": 5,
+            "13": 3,
+            "14": 4,
+            "15": 2,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 1,
+            "2": 235,
+            "20": 2,
+            "22": 3,
+            "23": 1,
+            "24": 3,
+            "25": 1,
+            "27": 3,
+            "28": 1,
+            "3": 291,
+            "30": 2,
+            "31": 2,
+            "33": 1,
+            "37": 1,
+            "38": 1,
+            "4": 126,
+            "41": 3,
+            "5": 92,
+            "50": 1,
+            "53": 1,
+            "54": 1,
+            "6": 67,
+            "7": 40,
+            "8": 23,
+            "9": 33
+          },
+          "mean_pickups": 4.240071614583333,
+          "mean_ticks": 42.454264322916664,
+          "reasons": {
+            "left": 727,
+            "none": 5417
+          },
+          "success_pct": 76.20442708333333,
+          "trigger_rate_on_original_wins": 0.01107251411202779
+        },
+        "M0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 6144,
+            "abstained": 6144,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 0,
+            "correct": 194505,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 24369,
+            "identified": 194505,
+            "lost_original": 0,
+            "n": 6144,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 4746,
+            "pickups": 26320,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 259118,
+            "timeouts": 1398,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 4746
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/99"
+            ],
+            "worst": [
+              0.0,
+              "confirm/column/0"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 6144
+          },
+          "mean_pickups": 4.283854166666667,
+          "mean_ticks": 42.174153645833336,
+          "reasons": {
+            "none": 6144
+          },
+          "success_pct": 77.24609375,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "M1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.2806652806652807,
+          "counts": {
+            "absent": 6144,
+            "abstained": 5663,
+            "added_ticks_on_winners": 43,
+            "after_win": 135,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 379,
+            "correct": 198819,
+            "delayed_original": 31,
+            "fired": 481,
+            "hits": 16971,
+            "identified": 198819,
+            "lost_original": 4,
+            "n": 6144,
+            "needless": 43,
+            "no_next": 0,
+            "original_wins": 4746,
+            "pickups": 26858,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 22150,
+            "ticks": 257243,
+            "timeouts": 1306,
+            "triggers_t": 3903,
+            "unknown_frames": 0,
+            "won": 4838
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/row/37"
+            ],
+            "worst": [
+              -0.125,
+              "confirm/column/412"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 5663,
+            "10": 6,
+            "11": 4,
+            "12": 9,
+            "13": 6,
+            "14": 4,
+            "15": 4,
+            "16": 1,
+            "17": 6,
+            "18": 1,
+            "19": 1,
+            "20": 3,
+            "21": 1,
+            "22": 3,
+            "23": 1,
+            "24": 3,
+            "25": 1,
+            "26": 1,
+            "27": 3,
+            "28": 1,
+            "29": 3,
+            "3": 152,
+            "30": 2,
+            "31": 2,
+            "32": 1,
+            "33": 4,
+            "37": 1,
+            "38": 2,
+            "39": 1,
+            "4": 76,
+            "40": 2,
+            "41": 4,
+            "47": 1,
+            "49": 2,
+            "5": 70,
+            "50": 1,
+            "53": 1,
+            "54": 1,
+            "55": 1,
+            "56": 1,
+            "6": 44,
+            "7": 27,
+            "8": 12,
+            "9": 11
+          },
+          "mean_pickups": 4.371419270833333,
+          "mean_ticks": 41.868977864583336,
+          "reasons": {
+            "left": 481,
+            "none": 5663
+          },
+          "success_pct": 78.74348958333333,
+          "trigger_rate_on_original_wins": 0.009060261272650654
+        }
+      },
+      "n": 6144
+    },
+    "blocked_agreement": {
+      "contrasts": {
+        "C0": {
+          "left": 21,
+          "losses": 0,
+          "n": 94,
+          "rescues": 21,
+          "right": 0,
+          "ties": 73
+        },
+        "C2": {
+          "left": 21,
+          "losses": 3,
+          "n": 94,
+          "rescues": 2,
+          "right": 22,
+          "ties": 89
+        },
+        "M0": {
+          "left": 21,
+          "losses": 11,
+          "n": 94,
+          "rescues": 16,
+          "right": 16,
+          "ties": 67
+        },
+        "M1": {
+          "left": 21,
+          "losses": 15,
+          "n": 94,
+          "rescues": 4,
+          "right": 32,
+          "ties": 75
+        }
+      },
+      "details": {
+        "C0": {
+          "calibration_when_identified": null,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 0,
+            "abstained": 94,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 5640,
+            "calls": 11280,
+            "changed_next": 0,
+            "correct": 0,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 5640,
+            "identified": 0,
+            "lost_original": 0,
+            "n": 94,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 0,
+            "pickups": 0,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 5640,
+            "timeouts": 94,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 0
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/98"
+            ],
+            "worst": [
+              -1.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 74,
+            "0": 19,
+            "2": 1
+          },
+          "mean_pickups": 0.0,
+          "mean_ticks": 60.0,
+          "reasons": {
+            "none": 94
+          },
+          "success_pct": 0.0,
+          "trigger_rate_on_original_wins": null
+        },
+        "C1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.22340425531914893,
+          "counts": {
+            "absent": 0,
+            "abstained": 0,
+            "added_ticks_on_winners": 0,
+            "after_win": 21,
+            "agreement_fires": 94,
+            "agreement_frames": 4211,
+            "calls": 9570,
+            "changed_next": 60,
+            "correct": 936,
+            "delayed_original": 0,
+            "fired": 94,
+            "hits": 4162,
+            "identified": 936,
+            "lost_original": 0,
+            "n": 94,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 0,
+            "pickups": 122,
+            "probes": 3,
+            "rejected": 25,
+            "streak_sum": 4008,
+            "ticks": 5271,
+            "timeouts": 73,
+            "triggers_t": 282,
+            "unknown_frames": 0,
+            "won": 21
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              1.0,
+              "confirm/row/51"
+            ],
+            "worst": [
+              -1.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "0": 19,
+            "2": 1,
+            "3": 74
+          },
+          "mean_pickups": 1.297872340425532,
+          "mean_ticks": 56.07446808510638,
+          "reasons": {
+            "left": 74,
+            "mapper": 20
+          },
+          "success_pct": 22.340425531914892,
+          "trigger_rate_on_original_wins": null
+        },
+        "C2": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.23404255319148937,
+          "counts": {
+            "absent": 0,
+            "abstained": 0,
+            "added_ticks_on_winners": 0,
+            "after_win": 22,
+            "agreement_fires": 94,
+            "agreement_frames": 4185,
+            "calls": 9503,
+            "changed_next": 59,
+            "correct": 927,
+            "delayed_original": 0,
+            "fired": 94,
+            "hits": 4149,
+            "identified": 927,
+            "lost_original": 0,
+            "n": 94,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 0,
+            "pickups": 124,
+            "probes": 3,
+            "rejected": 25,
+            "streak_sum": 4014,
+            "ticks": 5233,
+            "timeouts": 72,
+            "triggers_t": 282,
+            "unknown_frames": 0,
+            "won": 22
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              1.0,
+              "confirm/row/51"
+            ],
+            "worst": [
+              -1.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "0": 19,
+            "2": 1,
+            "3": 74
+          },
+          "mean_pickups": 1.3191489361702127,
+          "mean_ticks": 55.670212765957444,
+          "reasons": {
+            "left": 94
+          },
+          "success_pct": 23.404255319148938,
+          "trigger_rate_on_original_wins": null
+        },
+        "M0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 94,
+            "abstained": 94,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 0,
+            "correct": 697,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 4537,
+            "identified": 697,
+            "lost_original": 0,
+            "n": 94,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 16,
+            "pickups": 88,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 5348,
+            "timeouts": 78,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 16
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/98"
+            ],
+            "worst": [
+              0.0,
+              "confirm/column/100"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 94
+          },
+          "mean_pickups": 0.9361702127659575,
+          "mean_ticks": 56.8936170212766,
+          "reasons": {
+            "none": 94
+          },
+          "success_pct": 17.02127659574468,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "M1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.2236842105263158,
+          "counts": {
+            "absent": 94,
+            "abstained": 18,
+            "added_ticks_on_winners": 1,
+            "after_win": 17,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 51,
+            "correct": 1396,
+            "delayed_original": 1,
+            "fired": 76,
+            "hits": 3291,
+            "identified": 1396,
+            "lost_original": 0,
+            "n": 94,
+            "needless": 1,
+            "no_next": 0,
+            "original_wins": 16,
+            "pickups": 186,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 3215,
+            "ticks": 4959,
+            "timeouts": 62,
+            "triggers_t": 255,
+            "unknown_frames": 0,
+            "won": 32
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              1.0,
+              "confirm/row/81"
+            ],
+            "worst": [
+              0.0,
+              "confirm/column/120"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 18,
+            "29": 1,
+            "3": 74,
+            "4": 1
+          },
+          "mean_pickups": 1.9787234042553192,
+          "mean_ticks": 52.755319148936174,
+          "reasons": {
+            "left": 76,
+            "none": 18
+          },
+          "success_pct": 34.04255319148936,
+          "trigger_rate_on_original_wins": 0.0625
+        }
+      },
+      "n": 94
+    },
+    "blocked_agreement_mapper_win": {
+      "contrasts": {
+        "C0": {
+          "left": 5,
+          "losses": 0,
+          "n": 16,
+          "rescues": 5,
+          "right": 0,
+          "ties": 11
+        },
+        "C2": {
+          "left": 5,
+          "losses": 2,
+          "n": 16,
+          "rescues": 2,
+          "right": 5,
+          "ties": 12
+        },
+        "M0": {
+          "left": 5,
+          "losses": 11,
+          "n": 16,
+          "rescues": 0,
+          "right": 16,
+          "ties": 5
+        },
+        "M1": {
+          "left": 5,
+          "losses": 11,
+          "n": 16,
+          "rescues": 0,
+          "right": 16,
+          "ties": 5
+        }
+      },
+      "details": {
+        "C0": {
+          "calibration_when_identified": null,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 0,
+            "abstained": 16,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 960,
+            "calls": 1920,
+            "changed_next": 0,
+            "correct": 0,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 960,
+            "identified": 0,
+            "lost_original": 0,
+            "n": 16,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 0,
+            "pickups": 0,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 960,
+            "timeouts": 16,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 0
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              -1.0,
+              "confirm/row/62"
+            ],
+            "worst": [
+              -1.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "0": 15,
+            "2": 1
+          },
+          "mean_pickups": 0.0,
+          "mean_ticks": 60.0,
+          "reasons": {
+            "none": 16
+          },
+          "success_pct": 0.0,
+          "trigger_rate_on_original_wins": null
+        },
+        "C1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.3125,
+          "counts": {
+            "absent": 0,
+            "abstained": 0,
+            "added_ticks_on_winners": 0,
+            "after_win": 5,
+            "agreement_fires": 16,
+            "agreement_frames": 680,
+            "calls": 1589,
+            "changed_next": 5,
+            "correct": 213,
+            "delayed_original": 0,
+            "fired": 16,
+            "hits": 675,
+            "identified": 213,
+            "lost_original": 0,
+            "n": 16,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 0,
+            "pickups": 25,
+            "probes": 0,
+            "rejected": 5,
+            "streak_sum": 680,
+            "ticks": 908,
+            "timeouts": 11,
+            "triggers_t": 48,
+            "unknown_frames": 0,
+            "won": 5
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/62"
+            ],
+            "worst": [
+              -1.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "0": 15,
+            "2": 1
+          },
+          "mean_pickups": 1.5625,
+          "mean_ticks": 56.75,
+          "reasons": {
+            "mapper": 16
+          },
+          "success_pct": 31.25,
+          "trigger_rate_on_original_wins": null
+        },
+        "C2": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.3125,
+          "counts": {
+            "absent": 0,
+            "abstained": 0,
+            "added_ticks_on_winners": 0,
+            "after_win": 5,
+            "agreement_fires": 16,
+            "agreement_frames": 680,
+            "calls": 1566,
+            "changed_next": 5,
+            "correct": 190,
+            "delayed_original": 0,
+            "fired": 16,
+            "hits": 675,
+            "identified": 190,
+            "lost_original": 0,
+            "n": 16,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 0,
+            "pickups": 25,
+            "probes": 0,
+            "rejected": 5,
+            "streak_sum": 680,
+            "ticks": 885,
+            "timeouts": 11,
+            "triggers_t": 48,
+            "unknown_frames": 0,
+            "won": 5
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/25"
+            ],
+            "worst": [
+              -1.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "0": 15,
+            "2": 1
+          },
+          "mean_pickups": 1.5625,
+          "mean_ticks": 55.3125,
+          "reasons": {
+            "left": 16
+          },
+          "success_pct": 31.25,
+          "trigger_rate_on_original_wins": null
+        },
+        "M0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 16,
+            "abstained": 16,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 0,
+            "correct": 583,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 38,
+            "identified": 583,
+            "lost_original": 0,
+            "n": 16,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 16,
+            "pickups": 80,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 668,
+            "timeouts": 0,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 16
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/62"
+            ],
+            "worst": [
+              0.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 16
+          },
+          "mean_pickups": 5.0,
+          "mean_ticks": 41.75,
+          "reasons": {
+            "none": 16
+          },
+          "success_pct": 100.0,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "M1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 1.0,
+          "counts": {
+            "absent": 16,
+            "abstained": 15,
+            "added_ticks_on_winners": 1,
+            "after_win": 1,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 0,
+            "correct": 584,
+            "delayed_original": 1,
+            "fired": 1,
+            "hits": 39,
+            "identified": 584,
+            "lost_original": 0,
+            "n": 16,
+            "needless": 1,
+            "no_next": 0,
+            "original_wins": 16,
+            "pickups": 80,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 28,
+            "ticks": 669,
+            "timeouts": 0,
+            "triggers_t": 29,
+            "unknown_frames": 0,
+            "won": 16
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/62"
+            ],
+            "worst": [
+              0.0,
+              "confirm/column/127"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 15,
+            "29": 1
+          },
+          "mean_pickups": 5.0,
+          "mean_ticks": 41.8125,
+          "reasons": {
+            "left": 1,
+            "none": 15
+          },
+          "success_pct": 100.0,
+          "trigger_rate_on_original_wins": 0.0625
+        }
+      },
+      "n": 16
+    },
+    "column": {
+      "contrasts": {
+        "C0": {
+          "left": 3151,
+          "losses": 4,
+          "n": 4096,
+          "rescues": 48,
+          "right": 3107,
+          "ties": 4044
+        },
+        "C2": {
+          "left": 3151,
+          "losses": 2,
+          "n": 4096,
+          "rescues": 26,
+          "right": 3127,
+          "ties": 4068
+        },
+        "M0": {
+          "left": 3151,
+          "losses": 175,
+          "n": 4096,
+          "rescues": 161,
+          "right": 3165,
+          "ties": 3760
+        },
+        "M1": {
+          "left": 3151,
+          "losses": 187,
+          "n": 4096,
+          "rescues": 134,
+          "right": 3204,
+          "ties": 3775
+        }
+      },
+      "details": {
+        "C0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 286,
+            "abstained": 4096,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 23300,
+            "calls": 210843,
+            "changed_next": 0,
+            "correct": 128247,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 17770,
+            "identified": 128247,
+            "lost_original": 0,
+            "n": 4096,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 3107,
+            "pickups": 17322,
+            "probes": 709,
+            "rejected": 3325,
+            "streak_sum": 0,
+            "ticks": 174453,
+            "timeouts": 989,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 3107
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/column/97"
+            ],
+            "worst": [
+              -0.5,
+              "confirm/column/440"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 2888,
+            "0": 367,
+            "1": 268,
+            "10": 7,
+            "11": 3,
+            "12": 2,
+            "13": 3,
+            "14": 1,
+            "2": 177,
+            "3": 129,
+            "4": 72,
+            "5": 48,
+            "6": 46,
+            "7": 29,
+            "8": 22,
+            "9": 34
+          },
+          "mean_pickups": 4.22900390625,
+          "mean_ticks": 42.591064453125,
+          "reasons": {
+            "none": 4096
+          },
+          "success_pct": 75.8544921875,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "C1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.2051948051948052,
+          "counts": {
+            "absent": 286,
+            "abstained": 3711,
+            "added_ticks_on_winners": 34,
+            "after_win": 79,
+            "agreement_fires": 148,
+            "agreement_frames": 22241,
+            "calls": 207184,
+            "changed_next": 310,
+            "correct": 130328,
+            "delayed_original": 20,
+            "fired": 385,
+            "hits": 14416,
+            "identified": 130328,
+            "lost_original": 4,
+            "n": 4096,
+            "needless": 35,
+            "no_next": 0,
+            "original_wins": 3107,
+            "pickups": 17583,
+            "probes": 715,
+            "rejected": 3377,
+            "streak_sum": 14953,
+            "ticks": 173506,
+            "timeouts": 945,
+            "triggers_t": 3752,
+            "unknown_frames": 0,
+            "won": 3151
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/column/97"
+            ],
+            "worst": [
+              -0.375,
+              "confirm/column/412"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 2777,
+            "0": 367,
+            "1": 268,
+            "10": 4,
+            "11": 3,
+            "12": 5,
+            "13": 3,
+            "14": 4,
+            "15": 2,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 1,
+            "2": 177,
+            "20": 1,
+            "22": 3,
+            "23": 1,
+            "24": 2,
+            "25": 1,
+            "27": 3,
+            "28": 1,
+            "3": 158,
+            "30": 2,
+            "31": 2,
+            "38": 1,
+            "4": 97,
+            "41": 3,
+            "5": 64,
+            "50": 1,
+            "53": 1,
+            "54": 1,
+            "6": 60,
+            "7": 31,
+            "8": 18,
+            "9": 30
+          },
+          "mean_pickups": 4.292724609375,
+          "mean_ticks": 42.35986328125,
+          "reasons": {
+            "left": 204,
+            "mapper": 181,
+            "none": 3711
+          },
+          "success_pct": 76.9287109375,
+          "trigger_rate_on_original_wins": 0.01126488574187319
+        },
+        "C2": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.14285714285714285,
+          "counts": {
+            "absent": 286,
+            "abstained": 3711,
+            "added_ticks_on_winners": 52,
+            "after_win": 55,
+            "agreement_fires": 148,
+            "agreement_frames": 22950,
+            "calls": 209268,
+            "changed_next": 285,
+            "correct": 129162,
+            "delayed_original": 21,
+            "fired": 385,
+            "hits": 15854,
+            "identified": 129162,
+            "lost_original": 4,
+            "n": 4096,
+            "needless": 35,
+            "no_next": 0,
+            "original_wins": 3107,
+            "pickups": 17443,
+            "probes": 715,
+            "rejected": 3346,
+            "streak_sum": 16187,
+            "ticks": 173961,
+            "timeouts": 969,
+            "triggers_t": 3752,
+            "unknown_frames": 0,
+            "won": 3127
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/column/97"
+            ],
+            "worst": [
+              -0.375,
+              "confirm/column/412"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 2777,
+            "0": 367,
+            "1": 268,
+            "10": 4,
+            "11": 3,
+            "12": 5,
+            "13": 3,
+            "14": 4,
+            "15": 2,
+            "16": 1,
+            "17": 2,
+            "18": 1,
+            "19": 1,
+            "2": 177,
+            "20": 1,
+            "22": 3,
+            "23": 1,
+            "24": 2,
+            "25": 1,
+            "27": 3,
+            "28": 1,
+            "3": 158,
+            "30": 2,
+            "31": 2,
+            "38": 1,
+            "4": 97,
+            "41": 3,
+            "5": 64,
+            "50": 1,
+            "53": 1,
+            "54": 1,
+            "6": 60,
+            "7": 31,
+            "8": 18,
+            "9": 30
+          },
+          "mean_pickups": 4.258544921875,
+          "mean_ticks": 42.470947265625,
+          "reasons": {
+            "left": 385,
+            "none": 3711
+          },
+          "success_pct": 76.3427734375,
+          "trigger_rate_on_original_wins": 0.01126488574187319
+        },
+        "M0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 4096,
+            "abstained": 4096,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 0,
+            "correct": 130721,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 11873,
+            "identified": 130721,
+            "lost_original": 0,
+            "n": 4096,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 3165,
+            "pickups": 17635,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 172980,
+            "timeouts": 931,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 3165
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/column/99"
+            ],
+            "worst": [
+              0.0,
+              "confirm/column/0"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 4096
+          },
+          "mean_pickups": 4.305419921875,
+          "mean_ticks": 42.2314453125,
+          "reasons": {
+            "none": 4096
+          },
+          "success_pct": 77.2705078125,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "M1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.284,
+          "counts": {
+            "absent": 4096,
+            "abstained": 3846,
+            "added_ticks_on_winners": 33,
+            "after_win": 71,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 194,
+            "correct": 132348,
+            "delayed_original": 22,
+            "fired": 250,
+            "hits": 8728,
+            "identified": 132348,
+            "lost_original": 3,
+            "n": 4096,
+            "needless": 32,
+            "no_next": 0,
+            "original_wins": 3165,
+            "pickups": 17854,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 12240,
+            "ticks": 172113,
+            "timeouts": 892,
+            "triggers_t": 2482,
+            "unknown_frames": 0,
+            "won": 3204
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.25,
+              "confirm/column/93"
+            ],
+            "worst": [
+              -0.125,
+              "confirm/column/412"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 3846,
+            "10": 2,
+            "11": 1,
+            "12": 7,
+            "13": 5,
+            "14": 3,
+            "15": 4,
+            "16": 1,
+            "17": 3,
+            "18": 1,
+            "19": 1,
+            "20": 2,
+            "22": 3,
+            "23": 1,
+            "24": 2,
+            "25": 1,
+            "26": 1,
+            "27": 3,
+            "28": 1,
+            "29": 2,
+            "3": 36,
+            "30": 2,
+            "31": 2,
+            "32": 1,
+            "33": 3,
+            "38": 1,
+            "39": 1,
+            "4": 44,
+            "40": 1,
+            "41": 3,
+            "47": 1,
+            "5": 42,
+            "50": 1,
+            "53": 1,
+            "54": 1,
+            "56": 1,
+            "6": 29,
+            "7": 17,
+            "8": 10,
+            "9": 9
+          },
+          "mean_pickups": 4.35888671875,
+          "mean_ticks": 42.019775390625,
+          "reasons": {
+            "left": 250,
+            "none": 3846
+          },
+          "success_pct": 78.22265625,
+          "trigger_rate_on_original_wins": 0.010110584518167456
+        }
+      },
+      "n": 4096
+    },
+    "row": {
+      "contrasts": {
+        "C0": {
+          "left": 1575,
+          "losses": 2,
+          "n": 2048,
+          "rescues": 78,
+          "right": 1499,
+          "ties": 1968
+        },
+        "C2": {
+          "left": 1575,
+          "losses": 2,
+          "n": 2048,
+          "rescues": 22,
+          "right": 1555,
+          "ties": 2024
+        },
+        "M0": {
+          "left": 1575,
+          "losses": 98,
+          "n": 2048,
+          "rescues": 92,
+          "right": 1581,
+          "ties": 1858
+        },
+        "M1": {
+          "left": 1575,
+          "losses": 106,
+          "n": 2048,
+          "rescues": 47,
+          "right": 1634,
+          "ties": 1895
+        }
+      },
+      "details": {
+        "C0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 145,
+            "abstained": 2048,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 14307,
+            "calls": 108650,
+            "changed_next": 0,
+            "correct": 61045,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 18528,
+            "identified": 61045,
+            "lost_original": 0,
+            "n": 2048,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 1499,
+            "pickups": 8283,
+            "probes": 451,
+            "rejected": 1596,
+            "streak_sum": 0,
+            "ticks": 87987,
+            "timeouts": 549,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 1499
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.25,
+              "confirm/row/239"
+            ],
+            "worst": [
+              -0.5,
+              "confirm/row/214"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 1443,
+            "0": 390,
+            "1": 100,
+            "11": 1,
+            "12": 1,
+            "2": 58,
+            "20": 1,
+            "3": 29,
+            "4": 8,
+            "5": 7,
+            "7": 4,
+            "8": 4,
+            "9": 2
+          },
+          "mean_pickups": 4.04443359375,
+          "mean_ticks": 42.96240234375,
+          "reasons": {
+            "none": 2048
+          },
+          "success_pct": 73.193359375,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "C1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.26900584795321636,
+          "counts": {
+            "absent": 145,
+            "abstained": 1706,
+            "added_ticks_on_winners": 9,
+            "after_win": 92,
+            "agreement_fires": 186,
+            "agreement_frames": 12101,
+            "calls": 103667,
+            "changed_next": 290,
+            "correct": 64419,
+            "delayed_original": 8,
+            "fired": 342,
+            "hits": 12715,
+            "identified": 64419,
+            "lost_original": 2,
+            "n": 2048,
+            "needless": 16,
+            "no_next": 0,
+            "original_wins": 1499,
+            "pickups": 8717,
+            "probes": 463,
+            "rejected": 1660,
+            "streak_sum": 13888,
+            "ticks": 86462,
+            "timeouts": 473,
+            "triggers_t": 2133,
+            "unknown_frames": 0,
+            "won": 1575
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/row/68"
+            ],
+            "worst": [
+              -0.375,
+              "confirm/row/132"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 1276,
+            "0": 390,
+            "1": 100,
+            "10": 3,
+            "11": 3,
+            "2": 58,
+            "20": 1,
+            "24": 1,
+            "3": 133,
+            "33": 1,
+            "37": 1,
+            "4": 29,
+            "5": 28,
+            "6": 7,
+            "7": 9,
+            "8": 5,
+            "9": 3
+          },
+          "mean_pickups": 4.25634765625,
+          "mean_ticks": 42.2177734375,
+          "reasons": {
+            "left": 222,
+            "mapper": 120,
+            "none": 1706
+          },
+          "success_pct": 76.904296875,
+          "trigger_rate_on_original_wins": 0.01067378252168112
+        },
+        "C2": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.21052631578947367,
+          "counts": {
+            "absent": 145,
+            "abstained": 1706,
+            "added_ticks_on_winners": 9,
+            "after_win": 72,
+            "agreement_fires": 186,
+            "agreement_frames": 12867,
+            "calls": 105463,
+            "changed_next": 279,
+            "correct": 63549,
+            "delayed_original": 8,
+            "fired": 342,
+            "hits": 13919,
+            "identified": 63549,
+            "lost_original": 2,
+            "n": 2048,
+            "needless": 16,
+            "no_next": 0,
+            "original_wins": 1499,
+            "pickups": 8608,
+            "probes": 462,
+            "rejected": 1635,
+            "streak_sum": 15103,
+            "ticks": 86878,
+            "timeouts": 493,
+            "triggers_t": 2133,
+            "unknown_frames": 0,
+            "won": 1555
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/row/68"
+            ],
+            "worst": [
+              -0.5,
+              "confirm/row/214"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 1276,
+            "0": 390,
+            "1": 100,
+            "10": 3,
+            "11": 3,
+            "2": 58,
+            "20": 1,
+            "24": 1,
+            "3": 133,
+            "33": 1,
+            "37": 1,
+            "4": 29,
+            "5": 28,
+            "6": 7,
+            "7": 9,
+            "8": 5,
+            "9": 3
+          },
+          "mean_pickups": 4.203125,
+          "mean_ticks": 42.4208984375,
+          "reasons": {
+            "left": 342,
+            "none": 1706
+          },
+          "success_pct": 75.927734375,
+          "trigger_rate_on_original_wins": 0.01067378252168112
+        },
+        "M0": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": null,
+          "counts": {
+            "absent": 2048,
+            "abstained": 2048,
+            "added_ticks_on_winners": 0,
+            "after_win": 0,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 0,
+            "correct": 63784,
+            "delayed_original": 0,
+            "fired": 0,
+            "hits": 12496,
+            "identified": 63784,
+            "lost_original": 0,
+            "n": 2048,
+            "needless": 0,
+            "no_next": 0,
+            "original_wins": 1581,
+            "pickups": 8685,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 0,
+            "ticks": 86138,
+            "timeouts": 467,
+            "triggers_t": 0,
+            "unknown_frames": 0,
+            "won": 1581
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.0,
+              "confirm/row/99"
+            ],
+            "worst": [
+              0.0,
+              "confirm/row/0"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 2048
+          },
+          "mean_pickups": 4.24072265625,
+          "mean_ticks": 42.0595703125,
+          "reasons": {
+            "none": 2048
+          },
+          "success_pct": 77.197265625,
+          "trigger_rate_on_original_wins": 0.0
+        },
+        "M1": {
+          "calibration_when_identified": 1.0,
+          "completion_after_trigger": 0.27705627705627706,
+          "counts": {
+            "absent": 2048,
+            "abstained": 1817,
+            "added_ticks_on_winners": 10,
+            "after_win": 64,
+            "agreement_fires": 0,
+            "agreement_frames": 0,
+            "calls": 0,
+            "changed_next": 185,
+            "correct": 66471,
+            "delayed_original": 9,
+            "fired": 231,
+            "hits": 8243,
+            "identified": 66471,
+            "lost_original": 1,
+            "n": 2048,
+            "needless": 11,
+            "no_next": 0,
+            "original_wins": 1581,
+            "pickups": 9004,
+            "probes": 0,
+            "rejected": 0,
+            "streak_sum": 9910,
+            "ticks": 85130,
+            "timeouts": 414,
+            "triggers_t": 1421,
+            "unknown_frames": 0,
+            "won": 1634
+          },
+          "device_extremes_vs_mapper": {
+            "best": [
+              0.375,
+              "confirm/row/37"
+            ],
+            "worst": [
+              -0.125,
+              "confirm/row/28"
+            ]
+          },
+          "first_vs_mapper": {
+            "-1": 1817,
+            "10": 4,
+            "11": 3,
+            "12": 2,
+            "13": 1,
+            "14": 1,
+            "17": 3,
+            "20": 1,
+            "21": 1,
+            "24": 1,
+            "29": 1,
+            "3": 116,
+            "33": 1,
+            "37": 1,
+            "38": 1,
+            "4": 32,
+            "40": 1,
+            "41": 1,
+            "49": 2,
+            "5": 28,
+            "55": 1,
+            "6": 15,
+            "7": 10,
+            "8": 2,
+            "9": 2
+          },
+          "mean_pickups": 4.396484375,
+          "mean_ticks": 41.5673828125,
+          "reasons": {
+            "left": 231,
+            "none": 1817
+          },
+          "success_pct": 79.78515625,
+          "trigger_rate_on_original_wins": 0.006957621758380772
+        }
+      },
+      "n": 2048
+    }
+  }
+}
